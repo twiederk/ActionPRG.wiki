@@ -1,5 +1,5 @@
 # Requirements
-- Make an Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
++ Make an Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
 + add Git
 + add TDD
 
@@ -17,3 +17,5 @@
 
 
 # Ideas
+- watch all vidos of my [Godot list](https://www.youtube.com/playlist?list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC)
+- read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
