@@ -19,6 +19,6 @@
 # Ideas
 - watch all vidos of my [Godot list](https://www.youtube.com/playlist?list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC)
 - read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
-- add different final enemy to each level
-- each final enemy guards an magic item with special power for the player
+- add different final enemy (boss) to each level
+- each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
