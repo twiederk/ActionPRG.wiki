@@ -22,3 +22,6 @@
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
+- use animations of enemies in different colors to show different strength of enemies
+- add water to the game
+
