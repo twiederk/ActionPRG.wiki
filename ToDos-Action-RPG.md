@@ -1,11 +1,12 @@
 # Requirements
-+ Make an Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
+- Complete Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
 + add Git
 + add TDD
 
 
 
 # To-Dos
+- watch all videos of my [Godot list](https://www.youtube.com/playlist?list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC)
 
 
 
@@ -17,11 +18,17 @@
 
 
 # Ideas
-- watch all vidos of my [Godot list](https://www.youtube.com/playlist?list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC)
 - read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
-- use animations of enemies in different colors to show different strength of enemies
+- use animations of enemies in different colors and size (scale) to show different strength of enemies
+- display hit effect in red if player is hit
 - add water to the game
+- learn one editor for pixel art (asprite)
+- learn to release the game for android
+- learn to control the game for android
+- learn to restart the game
+- add game over to the game
+- learn to load different levels to the game
 
