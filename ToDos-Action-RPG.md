@@ -18,20 +18,23 @@
 
 
 # Ideas
+## Learning
 - read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
+- learn one editor for pixel art (asprite)
+- learn to release the game for android
+- learn to control the game for android
+- learn to load different levels to the game
+- learn to restart the game
+- learn Godot mocking
+- learn Godot dependency injection
+## Game
+- add game over to the game
+- Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
+- (Small tip) There is an empty template (drop down) when making new script, don't have to manually remove the comments and the start function every time :)
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
 - use animations of enemies in different colors and size (scale) to show different strength of enemies
 - display hit effect in red if player is hit
 - add water to the game
-- learn one editor for pixel art (asprite)
-- learn to release the game for android
-- learn to control the game for android
-- learn to restart the game
-- add game over to the game
-- learn Godot dependency injection
-- learn to load different levels to the game
-- Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
-- (Small tip) There is an empty template (drop down) when making new script, don't have to manually remove the comments and the start function every time :)
 
