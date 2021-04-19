@@ -30,6 +30,7 @@
 - learn to control the game for android
 - learn to restart the game
 - add game over to the game
+- learn Godot dependency injection
 - learn to load different levels to the game
 - Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
 - (Small tip) There is an empty template (drop down) when making new script, don't have to manually remove the comments and the start function every time :)
