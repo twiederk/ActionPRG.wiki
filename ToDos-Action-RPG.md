@@ -30,7 +30,6 @@
 ## Game
 - add game over to the game
 - Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
-- (Small tip) There is an empty template (drop down) when making new script, don't have to manually remove the comments and the start function every time :)
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
