@@ -27,6 +27,8 @@
 - learn to restart the game
 - learn Godot mocking
 - learn Godot dependency injection
+- ask Gudula about digital painting equipment
+- ask Tobias and Gudula about pixel art content to buy
 ## Game
 - add game over to the game
 - Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
