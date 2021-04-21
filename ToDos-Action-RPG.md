@@ -32,6 +32,7 @@
 ## Game
 - add game over to the game
 - Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
+  - You can put sprite.frame = rand_range(0, 4) in the _ready() function, so that when a bat spawns in it's starting animation frame is randomized. This makes it so that all the bats aren't in sync with eachother.
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
