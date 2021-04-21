@@ -39,4 +39,5 @@
 - use animations of enemies in different colors and size (scale) to show different strength of enemies
 - display hit effect in red if player is hit
 - add water to the game
+- remove warnings
 
