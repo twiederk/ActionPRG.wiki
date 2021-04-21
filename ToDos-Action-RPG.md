@@ -40,4 +40,9 @@
 - display hit effect in red if player is hit
 - add water to the game
 - remove warnings
+- add treasure chest
+  - chest can only be opened with key
+  - bat carries key for treasure chest
+- add healing potion
+
 
