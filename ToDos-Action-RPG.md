@@ -1,12 +1,13 @@
 # Requirements
-- Complete Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
++ Complete Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
 + add Git
 + add TDD
 
 
 
 # To-Dos
-- watch all videos of my [Godot list](https://www.youtube.com/playlist?list=PLqd33NMgrBvOQYPTHoCEaJ0CjwnOvETaC)
+- add DoD
+- release version 1.0
 
 
 
