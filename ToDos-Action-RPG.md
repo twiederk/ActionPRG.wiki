@@ -1,13 +1,17 @@
 # Requirements
-+ Complete Action RPG in Godot 3.2 (https://www.youtube.com/watch?v=mAbG8Oi-SvQ&t=718s)
-+ add Git
-+ add TDD
+- learn one editor for pixel art (asprite)
+- check touch control of other action rpgs in Android
+- add touch control for Android
+  - button for attack
+  - button for roll
+  - control for movement
+    - touch somewhere on the screen and player moves in this direction
 
 
 
 # To-Dos
-- add DoD
-- release version 1.0
+- check touch control of other action rpgs in Android
+- learn one editor for pixel art (asprite)
 
 
 
@@ -28,16 +32,13 @@
 
 # Ideas
 ## Learning
+- add DoD
 - read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
-- learn one editor for pixel art (asprite)
-- learn to release the game for android
-- learn to control the game for android
 - learn to load different levels to the game
 - learn to restart the game
 - learn Godot mocking
 - learn Godot dependency injection
 - ask Gudula about digital painting equipment
-- ask Tobias and Gudula about pixel art content to buy
 ## Game
 - add game over to the game
 - Using "randomize() and randi() % numFrames " functions in the _ready() would do it.
