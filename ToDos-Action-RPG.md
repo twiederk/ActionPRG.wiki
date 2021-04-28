@@ -28,6 +28,7 @@
   - https://kenney.nl/store
   - https://itch.io/game-assets/tag-pixel-art
 - Joystick Button (https://github.com/Gonkee/Gonkees-Shaders/blob/master/non-shaders/Joystick_Button.gd)
+- 10 Things About Godot We Wish We Knew Earlier - Godot Engine Tutorial (https://www.youtube.com/watch?v=UqnwfxaMxBU)
 
 
 # Backlog
@@ -54,5 +55,7 @@
   - chest can only be opened with key
   - bat carries key for treasure chest
 - add healing potion
+- add class name to GDScripts
+- add explicit types to parameters and return values of GDScripts
 
 
