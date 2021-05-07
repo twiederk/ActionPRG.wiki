@@ -4,7 +4,7 @@
 
 
 # To-Dos
-- check last minutes of [Hearbeat devlog](https://www.youtube.com/watch?v=LIs-kTWBv-g)
+
 
 
 # Know-How
