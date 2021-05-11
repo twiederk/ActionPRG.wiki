@@ -1,4 +1,5 @@
 # Requirements
+- fix Godot warnings
 - implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
 
 
