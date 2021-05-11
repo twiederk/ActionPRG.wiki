@@ -1,4 +1,6 @@
 # Requirements
+- reduce speed of bats
+- increase invincible time of player
 - fix Godot warnings
 - add class name to all classes
 - add DoR
