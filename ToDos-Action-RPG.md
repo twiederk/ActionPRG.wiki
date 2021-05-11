@@ -1,6 +1,10 @@
 # Requirements
 - fix Godot warnings
-- implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
+- add class name to all classes
+- add DoR
+- add DoD
+- add healing well
+- replace treasure chest with sword+1
 
 
 
@@ -12,17 +16,9 @@
 - https://www.gdquest.com/
 
 
-# Backlog
-## Learning
-- add DoD
-- read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
-- learn to load different levels to the game
-- learn to restart the game
-- learn Godot mocking
-- learn Godot dependency injection
-- ask Gudula about digital painting equipment
-- learn one editor for pixel art (asprite)
 
+
+# Backlog
 ## Game
 - check touch control of other action rpgs in Android
 - add touch control for Android
@@ -39,12 +35,23 @@
 - use animations of enemies in different colors and size (scale) to show different strength of enemies
 - display hit effect in red if player is hit
 - add water to the game
-- remove warnings
 - add treasure chest
   - chest can only be opened with key
   - bat carries key for treasure chest
 - add healing potion
-- add class name to GDScripts
 - add explicit types to parameters and return values of GDScripts
+- sound
+  - add sound to pick up a key
+  - add sound to open a door
+- add inventory
 
+## Learning
+- implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
+- read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
+- learn to load different levels to the game
+- learn to restart the game
+- learn Godot mocking
+- learn Godot dependency injection
+- ask Gudula about digital painting equipment
+- learn one editor for pixel art (asprite)
 
