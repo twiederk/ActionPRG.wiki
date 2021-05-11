@@ -42,8 +42,6 @@
 - add treasure chest
   - chest can only be opened with key
   - bat carries key for treasure chest
-- add colored door and key to game
-  - you need to pick up the proper key to open the according door
 - add healing potion
 - add class name to GDScripts
 - add explicit types to parameters and return values of GDScripts
