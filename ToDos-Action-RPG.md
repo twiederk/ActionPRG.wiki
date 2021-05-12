@@ -1,5 +1,5 @@
 # Requirements
-- add healing well
++ add healing well
 - replace treasure chest with sword+1
 - fix Godot warnings
 - add class name to all classes
@@ -9,9 +9,7 @@
 
 
 # To-Dos
-- add healing well
-  - add collision shape for healing
-  - use TDD to implement healing
+- use TDD to implement healing
 
 
 
