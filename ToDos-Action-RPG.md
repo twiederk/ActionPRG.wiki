@@ -1,16 +1,17 @@
 # Requirements
-- reduce speed of bats
-- increase invincible time of player
+- add healing well
+- replace treasure chest with sword+1
 - fix Godot warnings
 - add class name to all classes
 - add DoR
 - add DoD
-- add healing well
-- replace treasure chest with sword+1
 
 
 
 # To-Dos
+- add healing well
+  - add collision shape for healing
+  - use TDD to implement healing
 
 
 
