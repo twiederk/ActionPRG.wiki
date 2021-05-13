@@ -2,8 +2,7 @@
 + add healing well
 + fix Godot warnings
 + add class name to all classes
-- add Backlog
-- add Version
+- add DoD, DoR, Backlog, Version
 - replace treasure chest with sword+1
 
 
