@@ -14,6 +14,7 @@
 
 # Know-How
 - https://www.gdquest.com/
+- https://godotmarketplace.com/
 
 
 
