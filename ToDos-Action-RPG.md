@@ -2,13 +2,15 @@
 + add healing well
 + fix Godot warnings
 + add class name to all classes
++ replace treasure chest with sword+1
 - add DoD, DoR, Backlog, Version
-- replace treasure chest with sword+1
+
 
 
 
 # To-Dos
 - use TDD to implement healing
+
 
 
 
@@ -18,4 +20,7 @@
 
 
 
-
+# Ideas
+- replace damage of sword with a OOP solution
+  func _on_Sword_picked_up_sword():
+	swordHitbox.damage = 2
