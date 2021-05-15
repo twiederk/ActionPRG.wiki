@@ -1,0 +1,15 @@
+= Versions
+
+.Versions
+|===
+| Version | Features | Date   
+    
+|1.0.0
+a|* add sword +1
+* add healing well
+* fix Godot warnings
+* add class name to all classes
+* add DoD, DoR, Backlog, Version
+|15.05.2021
+
+|===
