@@ -24,6 +24,14 @@
   - add sound to pick up a key
   - add sound to open a door
 - add inventory
+- replace damage of sword with a OOP solution
+  func _on_Sword_picked_up_sword():
+	swordHitbox.damage = 2
+- healing well should glow while healing
+- put monster in first room of house
+- walls of house should be grey and solid
+- move player movement to separate class
+- test pickup of sword
 
 ## Learning
 - implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
