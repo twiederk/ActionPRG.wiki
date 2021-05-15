@@ -1,9 +1,4 @@
 # Requirements
-+ add healing well
-+ fix Godot warnings
-+ add class name to all classes
-+ replace treasure chest with sword+1
-- add DoD, DoR, Backlog, Version
 
 
 
