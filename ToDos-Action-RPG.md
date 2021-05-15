@@ -7,13 +7,7 @@
 
 
 
-
 # To-Dos
-- test healing of one point by pressing key 7
-  - move functionality form move_state to _physics_process
-- test pickup of sword
-
-
 
 
 
@@ -31,3 +25,4 @@
 - put monster in first room of house
 - walls of house should be grey and solid
 - move player movement to separate class
+- test pickup of sword
