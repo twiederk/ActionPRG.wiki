@@ -14,4 +14,6 @@
 
 
 # Ideas
-
+- can load/preload replaced with .new()?
+- create class without extends
+- check enum syntax. Each enum should have a name
