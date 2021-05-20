@@ -3,7 +3,13 @@
 .Versions
 |===
 | Version | Features | Date   
-    
+
+|1.1.0
+a|* start animation of bats with different frames
+* healing well should glow while healing
+* walls of house should be grey and solid
+|20.05.2021
+
 |1.0.0
 a|* add sword +1
 * add healing well
