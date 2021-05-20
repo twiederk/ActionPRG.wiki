@@ -15,7 +15,8 @@
 - put monster in first room of house
 - add sound to pick up a key
 - add sound to open a door
-
+- FloorTileSet should look like a real dungeon or house floor and should be uses at the floor of the house instead at the walls
+- background looks like being scaled and moved accidentically
 
 ### Technical
 - add explicit types to parameters and return values of GDScripts
@@ -24,6 +25,9 @@
 	swordHitbox.damage = 2
 - move player movement to separate class
 - test pickup of sword
+- can load/preload replaced with .new()?
+- create class without extends
+- check enum syntax. Each enum should have a name
 
 
 ### Android
