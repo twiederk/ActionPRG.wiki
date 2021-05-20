@@ -5,7 +5,6 @@
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
 - use animations of enemies in different colors and size (scale) to show different strength of enemies
-- display hit effect in red if player is hit
 - add water to the game
 - add treasure chest
   - chest can only be opened with key
@@ -15,7 +14,6 @@
 - put monster in first room of house
 - add sound to pick up a key
 - add sound to open a door
-- FloorTileSet should look like a real dungeon or house floor and should be uses at the floor of the house instead at the walls
 - background looks like being scaled and moved accidentically
 
 ### Technical
