@@ -11,7 +11,4 @@
 
 
 # Ideas
-- can load/preload replaced with .new()?
-- create class without extends
-- check enum syntax. Each enum should have a name
-- FloorTileSet should look like a real dungeon or house floor and should be uses at the floor of the house instead at the walls
+
