@@ -1,5 +1,7 @@
 # Backlog
 ## Game
+- FloorTileSet should look like a real dungeon or house floor and should be uses at the floor of the house instead at the walls
+- display hit effect in red if player is hit
 - add game over to the game
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
@@ -38,9 +40,7 @@
 
 ## Learning
 - implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
-- read [Godot step-by-step](https://docs.godotengine.org/de/stable/getting_started/step_by_step/index.html) docu
 - learn to load different levels to the game
-- learn to restart the game
 - learn Godot mocking
 - learn Godot dependency injection
 - ask Gudula about digital painting equipment
