@@ -3,6 +3,7 @@
 - FloorTileSet should look like a real dungeon or house floor and should be uses at the floor of the house instead at the walls
 - display hit effect in red if player is hit
 - add game over to the game
+- add restart of game
 - add different final enemy (boss) to each level
 - each boss guards an magic item with special power for the player
 - provide 7 levels, playable in any order, some levels need special powers
@@ -17,6 +18,11 @@
 - add sound to pick up a key
 - add sound to open a door
 - background looks like being scaled and moved accidentically
+- add furniture to area right of starting point (home of fox)
+- allow to zoom in and out
+- allow to pan he camera
+
+
 
 ### Technical
 - add explicit types to parameters and return values of GDScripts
