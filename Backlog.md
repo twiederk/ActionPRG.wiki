@@ -1,5 +1,12 @@
 # Backlog
 ## Game
+- add exp to the game to allow player to level up
+  - exp for killing enemies
+  - exp for finding treasure/items
+  - exp for solving quests
+  - level up
+    - increase hit points
+    - increase size of hit box
 - display hit effect in red if player is hit
 - add game over to the game
 - add restart of game
