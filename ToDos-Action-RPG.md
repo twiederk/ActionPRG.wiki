@@ -5,6 +5,8 @@
 
 
 # To-Dos
+* checkout wiki of Action RPG
+* add screen shot
 
 
 
