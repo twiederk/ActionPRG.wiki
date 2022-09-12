@@ -42,19 +42,10 @@
 - check enum syntax. Each enum should have a name
 
 
-### Android
-- check touch control of other action rpgs in Android
-- add touch control for Android
-  - button for attack
-  - button for roll
-  - control for movement
-    - touch somewhere on the screen and player moves in this direction
-
 ## Learning
 - implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
 - learn to load different levels to the game
-- learn Godot mocking
+- learn Gut mocking (https://github.com/bitwes/Gut/wiki/Doubles)
 - learn Godot dependency injection
-- ask Gudula about digital painting equipment
 - learn one editor for pixel art (asprite)
 
