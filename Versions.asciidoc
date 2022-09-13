@@ -1,7 +1,8 @@
 = Version 1.2.0 (13.09.2022)
 
-* Added floor to house of fox
-* Added barrier to block bats from entering the house of fox
+* Added screenshot to homepage of wiki
+* Added WoodTileSet as floor to house of fox
+* Added invisible barrier to block bats from entering house of fox
 
 
 = Version 1.1.0 (20.05.2021)
