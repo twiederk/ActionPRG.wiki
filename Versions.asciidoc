@@ -1,21 +1,21 @@
-= Versions
+= Version 1.2.0 (13.09.2022)
 
-.Versions
-|===
-| Version | Features | Date   
+* Added floor to house of fox
+* Added barrier to block bats from entering the house of fox
 
-|1.1.0
-a|* start animation of bats with different frames
+
+= Version 1.1.0 (20.05.2021)
+* start animation of bats with different frames
 * healing well should glow while healing
 * walls of house should be grey and solid
-|20.05.2021
 
-|1.0.0
-a|* add sword +1
+
+= Version 1.0.0 (15.05.2021)
+* add sword +1
 * add healing well
 * fix Godot warnings
 * add class name to all classes
 * add DoD, DoR, Backlog, Version
-|15.05.2021
+
 
 |===
