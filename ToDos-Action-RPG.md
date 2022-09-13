@@ -12,7 +12,7 @@
   * func _on_Sword_picked_up_sword():
 	* swordHitbox.damage = 2
 * test pickup of sword
-* can load/preload replaced with .new()?
+* [DONE] replace load new()
 
 
 
