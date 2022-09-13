@@ -21,7 +21,6 @@
 
 ### Technical
 * move player movement to separate class
-* check enum syntax. Each enum should have a name
 
 
 # Learning
