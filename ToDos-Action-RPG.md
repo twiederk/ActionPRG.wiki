@@ -27,7 +27,7 @@ Instead the player should carry a weapon.
 This weapon should be changed when the sword is picked up.
 
 Weapon can be a base class (extends Object)
-The weapon has an damage
+The weapon has a damage value
 The weapon can be extended by existing weapons
 * WoodSword, IronSword, AdamantSword, MithrilSword, RubinSword, DiamondSword
 * BatClaw
