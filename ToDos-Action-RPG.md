@@ -9,15 +9,19 @@
 
 ## Technical
 * replace damage of sword with a OOP solution
-  * func _on_Sword_picked_up_sword():
-	* swordHitbox.damage = 2
 * test pickup of sword
 * [DONE] replace load new()
 
 
 
 # To-Dos
-* DoR
+* replace damage of sword with a OOP solution
+Currently the SwordHitbox (Area2D) has an damage value.
+This damage value is increase when the sword is picked up
+```
+func _on_Sword_picked_up_sword():
+    swordHitbox.damage = 2
+```
 
 
 # Know-How
