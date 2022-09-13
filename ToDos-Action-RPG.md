@@ -38,8 +38,8 @@ The hp are stored in a class called Stats.
 PlayerStats is a singleton which extends Stats.
 Bats also use Stats
 
-1. Add Weapon, WoodSword and IronSword using TDD
-2. Retrieve damage of Weapon in _on_Sword_picked_up_sword()
+1. [DONE] Add WoodSword and IronSword using TDD
+2. [DONE] Retrieve damage of Weapon in _on_Sword_picked_up_sword()
 3. Add weapon to player when sword is picked up, starting with WoodSword
 3. Use weapon of player in SwordHitbox
 4. Do the same for bats, they use BatClaw as weapon
