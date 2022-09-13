@@ -9,6 +9,6 @@
   - remove -SNAPSHOT from version in Project Settings > General > Application > Config > Description
 - pushed to GitHub
 - deleted feature branch
-- turned requirements into features of version
-- move ideas to backlog
+- turned requirements into features of [version](https://github.com/twiederk/ActionPRG/wiki/Versions)
+- move ideas to [backlog](https://github.com/twiederk/ActionPRG/wiki/Backlog)
 - send Know-How links to OnlineKnowHowList project
