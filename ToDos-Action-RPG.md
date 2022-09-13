@@ -16,6 +16,7 @@
 
 # To-Dos
 * try to replace "res://addons/gut/test.gd" with GutTest on Desktop
+* check upper and lowercase of door.png
 * remove damage from Hitbox
 
 
