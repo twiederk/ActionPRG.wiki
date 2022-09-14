@@ -30,9 +30,10 @@
 
 
 # Learning
-* implement [Godot step-by-step Your first game](https://docs.godotengine.org/en/stable/getting_started/step_by_step/your_first_game.html)
-* learn to load different levels to the game
-* learn Gut mocking (https://github.com/bitwes/Gut/wiki/Doubles)
-* learn Godot dependency injection
-* learn one editor for pixel art (asprite)
+* learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
+* learn pixel art
+  * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
+  * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
+* continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
+  
 
