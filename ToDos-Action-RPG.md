@@ -8,6 +8,9 @@
 
 
 # To-Dos
+* ask family about next feature
+  * put features on notes
+  * let them prioritsize, maybe of how often they would use it (see talk of KKonf 2022)
 
 
 
