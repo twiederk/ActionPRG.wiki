@@ -1,9 +1,7 @@
 # Requirements
 ## Business
-* treasure chest can only be opened with key
-  * add key to house of fox
-
-
+* [DONE] treasure chest can only be opened with key
+  * [DONE] add key to house of fox
 
 
 
