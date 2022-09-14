@@ -1,5 +1,10 @@
-= Version 1.2.0 (13.09.2022)
+= Version 1.3.0 (14.09.2022)
 
+* Added OOP solution for damage of sword
+* Added copper key to open treasure chest
+
+
+= Version 1.2.0 (13.09.2022)
 * Added screenshot to homepage of wiki
 * Added WoodTileSet as floor to house of fox
 * Added invisible barrier to block bats from entering house of fox
