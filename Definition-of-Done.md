@@ -1,7 +1,7 @@
 # Definition of Done
 
 - all code committed to VCS
-- Tests passed: 3 of 3 tests
+- Tests passed: 12 of 12 tests
 - Godot debugger warnings: 0
 - squashed to one commit
 - merged into master branch
