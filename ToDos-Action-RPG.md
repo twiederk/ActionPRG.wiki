@@ -18,6 +18,6 @@
 
 
 
-# Ideas
 
-  
+# Ideas
+* show in Discord channel of Heartbeast
