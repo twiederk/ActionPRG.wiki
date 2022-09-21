@@ -16,7 +16,10 @@
 
 # Know-How
 * [Godot 3 Recipes](http://kidscancode.org/godot_recipes/3.x/)
-
+* [IntelliJ IDEA Pro Tips: Using Git Interactive Rebase](https://www.youtube.com/watch?v=bPX9VHjviEM)
+* [IntelliJ IDEA: Resolving Merge Conflicts in Git](https://www.youtube.com/watch?v=WgipWkaU2MM)
+* [IntelliJ IDEA Pro Tips: In Editor Diffs for Git]Annotations (https://www.youtube.com/watch?v=VnWFFweUWP8)
+* [Git & IntelliJ IDEA - 5 tricks you should know](https://www.youtube.com/watch?v=Ase_X9p6exw)
 
 
 
