@@ -15,6 +15,7 @@
 
 
 # Know-How
+* [Godot 3 Recipes](http://kidscancode.org/godot_recipes/3.x/)
 
 
 
