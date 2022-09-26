@@ -1,4 +1,5 @@
 # Game
+* add Player Two
 * show in Discord channel of Heartbeast
 * Use World and UI node
   * Node "Main" ([main.gd](http://main.gd/))
