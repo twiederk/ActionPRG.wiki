@@ -1,4 +1,9 @@
 # Game
+* show in Discord channel of Heartbeast
+* Use World and UI node
+  * Node "Main" ([main.gd](http://main.gd/))
+    * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
+    * Control "GUI" ([gui.gd](http://gui.gd/))
 * display picked up keys on HUD (upper right corner)
 * inform player somehow which key he is missing to perform the action
   * opening the door (gold key)
