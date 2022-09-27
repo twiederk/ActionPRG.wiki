@@ -1,11 +1,6 @@
 # Game
-* add Player Two
 * show in Discord channel of Heartbeast
-* Use World and UI node
-  * Node "Main" ([main.gd](http://main.gd/))
-    * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
-    * Control "GUI" ([gui.gd](http://gui.gd/))
-* display picked up keys on HUD (upper right corner)
+
 * inform player somehow which key he is missing to perform the action
   * opening the door (gold key)
   * opening treasure chest (copper key)
@@ -34,7 +29,11 @@
 
 ### Technical
 * move player movement to separate class
-
+* Use World and UI node
+  * Node "Main" ([main.gd](http://main.gd/))
+    * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
+    * Control "GUI" ([gui.gd](http://gui.gd/))
+* display picked up keys on HUD (upper right corner)
 
 # Learning
 * learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
