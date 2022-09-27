@@ -24,7 +24,7 @@
     * increase hit points
     * increase size of hit box
 * add player two
-
+* display picked up keys on HUD (upper right corner)
 
 
 ### Technical
@@ -33,7 +33,7 @@
   * Node "Main" ([main.gd](http://main.gd/))
     * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
     * Control "GUI" ([gui.gd](http://gui.gd/))
-* display picked up keys on HUD (upper right corner)
+
 
 # Learning
 * learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
