@@ -28,6 +28,7 @@
   * level up
     * increase hit points
     * increase size of hit box
+* add player two
 
 
 
