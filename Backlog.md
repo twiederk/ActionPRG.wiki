@@ -1,30 +1,30 @@
 # Game
 * show in Discord channel of Heartbeast
-
-* inform player somehow which key he is missing to perform the action
-  * opening the door (gold key)
-  * opening treasure chest (copper key)
-* arrange items differently in world
+* **add HUD (upper right corner)**
+  * display picked up keys on 
+  * inform player somehow which key he is missing to perform the action
+    * opening the door (gold key)
+    * opening treasure chest (copper key)
+* **arrange items differently in world**
   * replace sword with copper key
   * the sword is in the chest
-* add game over to the game
-* add restart of game
-* add different final enemy (boss) to each level
-* each boss guards an magic item with special power for the player
-* provide 7 levels, playable in any order, some levels need special powers
-* put monster in first room of house
-* add sound to pick up a key
-* add sound to open a door
-* add furniture to house of fox
-* add exp to the game to allow player to level up
+* **add game over to the game**
+  * add restart of game
+* **add different final enemy (boss) to each level**
+  * put monster in first room of house
+  * each boss guards an magic item with special power for the player
+* **add exp to the game to allow player to level up**
   * exp for killing enemies
   * exp for finding treasure/items
   * exp for solving quests
   * level up
     * increase hit points
     * increase size of hit box
+* add sound to pick up a key
+* add sound to open a door
+* add furniture to house of fox
 * add player two
-* display picked up keys on HUD (upper right corner)
+* provide 7 levels, playable in any order, some levels need special powers
 
 
 ### Technical
