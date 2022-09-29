@@ -1,9 +1,18 @@
 # Requirements
 ## Business
+* show in Discord channel of Heartbeast
+* **open chest**
+  * replace closed chest with open chest
+  * display items which are in the chest
+  * add animation of items which jump out of the chest
 
 
 
 ## Technical
+* Use World and UI node
+  * Node "Main" ([main.gd](http://main.gd/))
+    * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
+    * Control "GUI" ([gui.gd](http://gui.gd/))
 
 
 
