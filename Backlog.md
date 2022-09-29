@@ -1,5 +1,9 @@
 # Game
 * show in Discord channel of Heartbeast
+* **open chest**
+  * replace closed chest with open chest
+  * display items which are in the chest
+  * add animation of items which jump out of the chest
 * **add HUD (upper right corner)**
   * display picked up keys on 
   * inform player somehow which key he is missing to perform the action
