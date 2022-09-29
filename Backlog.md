@@ -17,6 +17,8 @@
 * **add different final enemy (boss) to each level**
   * put monster in first room of house
   * each boss guards an magic item with special power for the player
+  * scale 1.5
+  * damage 2
 * **add exp to the game to allow player to level up**
   * exp for killing enemies
   * exp for finding treasure/items
