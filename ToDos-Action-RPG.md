@@ -13,13 +13,12 @@
   * Node "Main" ([main.gd](http://main.gd/))
     * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
     * Control "GUI" ([gui.gd](http://gui.gd/))
-
+* learn shortcuts
 
 
 # To-Dos
-* ask family about next feature
-  * put features on notes
-  * let them prioritsize, maybe of how often they would use it (see talk of KKonf 2022)
+* select [shortcuts](https://docs.godotengine.org/en/stable/tutorials/editor/default_key_mapping.html) to learn
+
 
 
 
