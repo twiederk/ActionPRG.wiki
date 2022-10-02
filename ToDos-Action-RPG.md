@@ -9,16 +9,12 @@
 
 
 ## Technical
-* Use World and UI node
-  * Node "Main"
-    * Node/Spatial "World"
-    * Control "GUI"
+* [DONE] Use best practice structrue of nodes: Main, World, GUI
+* [DONE] Remove keyboard scene
 * learn [shortcuts](https://github.com/twiederk/ActionPRG/wiki/Godot-Shortcuts)
 
 
 # To-Dos
-* select [shortcuts](https://docs.godotengine.org/en/stable/tutorials/editor/default_key_mapping.html) to learn
-
 
 
 
