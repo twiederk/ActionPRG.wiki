@@ -10,9 +10,9 @@
 
 ## Technical
 * Use World and UI node
-  * Node "Main" ([main.gd](http://main.gd/))
-    * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
-    * Control "GUI" ([gui.gd](http://gui.gd/))
+  * Node "Main"
+    * Node/Spatial "World"
+    * Control "GUI"
 * learn [shortcuts](https://github.com/twiederk/ActionPRG/wiki/Godot-Shortcuts)
 
 
@@ -33,3 +33,4 @@
 
 
 # Ideas
+* remove Keyboard from game
