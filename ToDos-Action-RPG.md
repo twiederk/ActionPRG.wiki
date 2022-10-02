@@ -13,7 +13,7 @@
   * Node "Main" ([main.gd](http://main.gd/))
     * Node/Spatial "World" ([game_world.gd](http://game_world.gd/))
     * Control "GUI" ([gui.gd](http://gui.gd/))
-* learn shortcuts
+* learn [shortcuts](https://github.com/twiederk/ActionPRG/wiki/Godot-Shortcuts)
 
 
 # To-Dos
