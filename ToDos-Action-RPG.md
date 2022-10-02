@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* show in Discord channel of Heartbeast
+* [DONE] show in Discord channel of Heartbeast
 * **open chest**
   * replace closed chest with open chest
   * display items which are in the chest
