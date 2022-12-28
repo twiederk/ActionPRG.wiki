@@ -6,7 +6,6 @@
     * opening treasure chest (copper key)
 * **arrange items differently in world**
   * replace sword with copper key
-  * the sword is in the chest
 * **add game over to the game**
   * add restart of game
 * **add different final enemy (boss) to each level**
@@ -28,7 +27,7 @@
 * add README.md and LICENCE
 
 
-### Technical
+# Technical
 * move player movement to separate class
 
 
