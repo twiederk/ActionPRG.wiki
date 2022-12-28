@@ -13,7 +13,6 @@
 | History Previous   | Alt + Left Arrow         |
 | History Next       | Alt + Right Arrow        |
 | Close              | Ctrl + W                 |
-| Delete Line        | Ctrl + Shift + K         |
 | Next Script        | Ctrl + Shift + .         |
 | Previous Script    | Ctrl + Shift + ,         |
 | Move Up            | Shift + Alt + Up Arrow   |
