@@ -15,8 +15,12 @@
 | Close              | Ctrl + W                 |
 | Next Script        | Ctrl + Shift + .         |
 | Previous Script    | Ctrl + Shift + ,         |
-| Move Up            | Shift + Alt + Up Arrow   |
-| Move Down          | Shift + Alt + Down Arrow |
+|                    |                          |
+| Add line below     | Ctrl + ENTER             |
+| Add line above     | Ctrl + Shift + ENTER     |
+| Toggle breakpoint  | F9                       |
+| Trim trailing white spaces | Ctrl + Alt + T   |
+| Search functions   | Ctrl + Alt + F           |
 |                    |                          |
 | Play               | F5                       |
 | Play Scene         | F6                       |
