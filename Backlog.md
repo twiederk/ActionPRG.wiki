@@ -1,5 +1,5 @@
 # User Feedback
-* Action RPG: larger Level to play longer (UF)
+* larger Level to play longer (UF)
 
 # Game
 * **add HUD (upper right corner)**
