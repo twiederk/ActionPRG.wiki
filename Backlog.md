@@ -1,5 +1,8 @@
 # User Feedback
 * larger Level to play longer (UF)
+* more items to collect (UF)
+* move bats to fight against (UF)
+* giant bat (UF)
 
 # Game
 * **add HUD (upper right corner)**
