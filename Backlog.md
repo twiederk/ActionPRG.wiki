@@ -27,7 +27,6 @@
 * add furniture to house of fox
 * add player two
 * provide 7 levels, playable in any order, some levels need special powers
-* add README.md and LICENCE
 
 
 # Technical
