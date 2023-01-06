@@ -1,6 +1,5 @@
 # User Feedback
 * larger Level to play longer (UF)
-* more bats to fight against (UF)
 * giant bat (UF)
 
 # Game
