@@ -1,6 +1,7 @@
 # Requirements
 ## Business
 * more items to collect (UF)
+* more bats to fight against (UF)
 
 
 
