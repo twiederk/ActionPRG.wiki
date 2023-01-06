@@ -1,7 +1,6 @@
 # User Feedback
 * larger Level to play longer (UF)
-* more items to collect (UF)
-* move bats to fight against (UF)
+* more bats to fight against (UF)
 * giant bat (UF)
 
 # Game
@@ -10,8 +9,6 @@
   * inform player somehow which key he is missing to perform the action
     * opening the door (gold key)
     * opening treasure chest (copper key)
-* **arrange items differently in world**
-  * replace sword with copper key
 * **add game over to the game**
   * add restart of game
 * **add different final enemy (boss) to each level**
