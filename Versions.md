@@ -1,36 +1,35 @@
-= Version 1.5.0 (07.01.2023)
+# Version 1.5.0 (07.01.2023)
 * Improved level design
-* Added giant bat Added licence
+* Added giant bat
+* Added licence
 
-= Version 1.4.0 (28.12.2022)
+
+# Version 1.4.0 (28.12.2022)
 * Added sword as content of the treasure chest
 * Added best practice structrue of nodes: Main, World, GUI
 * Removed keyboard from game
 
 
-= Version 1.3.0 (14.09.2022)
-
+# Version 1.3.0 (14.09.2022)
 * Added OOP solution for damage of sword
 * Added copper key to open treasure chest
 
 
-= Version 1.2.0 (13.09.2022)
+# Version 1.2.0 (13.09.2022)
 * Added screenshot to homepage of wiki
 * Added WoodTileSet as floor to house of fox
 * Added invisible barrier to block bats from entering house of fox
 
 
-= Version 1.1.0 (20.05.2021)
+# Version 1.1.0 (20.05.2021)
 * start animation of bats with different frames
 * healing well should glow while healing
 * walls of house should be grey and solid
 
 
-= Version 1.0.0 (15.05.2021)
+# Version 1.0.0 (15.05.2021)
 * add sword +1
 * add healing well
 * fix Godot warnings
 * add class name to all classes
 * add DoD, DoR, Backlog, Version
-
-
