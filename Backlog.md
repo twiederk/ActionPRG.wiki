@@ -1,6 +1,6 @@
 # User Feedback
 * larger Level to play longer (UF)
-* giant bat (UF)
+
 
 # Game
 * **add HUD (upper right corner)**
