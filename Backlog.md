@@ -23,9 +23,10 @@
     * increase size of hit box
 * add sound to pick up a key
 * add sound to open a door
-* add furniture to house of fox
-* add player two
 * provide 7 levels, playable in any order, some levels need special powers
+* **add level completed GUI**
+  * display number of killed bats
+  * display number of collected items
 
 
 # Technical
