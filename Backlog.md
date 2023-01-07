@@ -1,5 +1,6 @@
 # User Feedback
 * larger Level to play longer (UF)
+* more items to collect (UF)
 
 
 # Game
