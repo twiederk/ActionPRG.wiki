@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* more bats to fight against (UF)
-* giant bat (UF)
+* [DONE] more bats to fight against (UF)
+* [DONE] giant bat (UF)
 
 
 
