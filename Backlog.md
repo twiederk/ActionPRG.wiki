@@ -32,6 +32,9 @@
 
 # Technical
 * move player movement to separate class
+* update to GUT 7.3.0 and use shotcuts to run tests
+* Create directory for assets with sub dirs for audio and graphic
+* Clean root directory from scripts and scenes
 
 
 
