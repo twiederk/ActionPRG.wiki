@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* more items to collect (UF)
 * more bats to fight against (UF)
+* giant bat (UF)
 
 
 
@@ -12,12 +12,6 @@
 
 
 # To-Dos
-* DoR
-* mockup of landscape
-  * move well out of house
-  * remove part of fox house
-* add items from Dungeon Crawler to game
-
 
 
 
