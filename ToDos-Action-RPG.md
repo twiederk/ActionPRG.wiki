@@ -12,8 +12,7 @@
 
 
 # To-Dos
-* Add items from Dungeon Crawler
-* Replace keys be items from Dungeon Crawler
+* Implement Item as Resource
 
 
 
