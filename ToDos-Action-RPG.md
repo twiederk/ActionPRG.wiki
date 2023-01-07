@@ -6,8 +6,7 @@
 
 
 ## Technical
-* add README.md and LICENCE
-* fix missing image in Wiki Home
+* [DONE] add README.md and LICENCE
 
 
 
