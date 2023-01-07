@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* Bug: Bat activate healing of player if the collide with healing well
 * Implement Item as Resource
 
 
