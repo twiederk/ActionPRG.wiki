@@ -1,3 +1,9 @@
+# Version 1.6.0 (08.01.2023)
+* Added ItemResource it is inherited by KeyResource, PotionResource and WeaponResource.
+* Created Assets dir and moved Sounds and Graphics to it
+* Updated to GUT 7.4.1
+
+
 # Version 1.5.0 (07.01.2023)
 * Improved level design
 * Added giant bat
