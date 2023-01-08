@@ -17,7 +17,7 @@
 
 
 # Know-How
-
+* Store stats of bats and giant bats in Resource
 
 
 # Ideas
