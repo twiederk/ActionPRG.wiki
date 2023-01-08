@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Add larger level to play longer (UF)
 * [DONE] Add houses done by kids (UF)
-* Bug: Bat activate healing of player if the collide with healing well
+* [DONE] Bug: Bat activate healing of player if the collide with healing well
 * add sound to pick up a key
 
 
@@ -21,5 +21,6 @@
 
 
 # Ideas
+* Check if bats can pick up icons
 * Store stats of bats and giant bats in Resource
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
