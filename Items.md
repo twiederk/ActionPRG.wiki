@@ -1,7 +1,7 @@
-Items.png
-Size: 16x128
+* Items.png
+* Size: 16x128
 
-# Frame Coords
+## Frame Coords
 | Item       |  x |   y |
 |------------|----|-----|
 | CopperKey  |  4 |  31 |
