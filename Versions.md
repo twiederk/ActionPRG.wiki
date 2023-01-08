@@ -1,3 +1,9 @@
+# Version 1.7.0 (08.01.2023)
+* Added three new houses with bats and items
+* Added ArmorResource. Added SamuraiArmor to 3rd House
+* Added KeyPickedSound
+
+
 # Version 1.6.0 (08.01.2023)
 * Added ItemResource it is inherited by KeyResource, PotionResource and WeaponResource.
 * Created Assets dir and moved Sounds and Graphics to it
