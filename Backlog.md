@@ -1,10 +1,3 @@
-* Add larger level to play longer (UF)
-* Add houses done by kids (UF)
-* Bug: Bat activate healing of player if the collide with healing well
-* Replace Weapon._onready() by a Teen created by the treasure chest
-* add sound to pick up a key
-
-
 # User Feedback
 * Add more items to collect (UF)
 * Add names to bats (see [Making a Health Bar in 5 Minutes](https://www.youtube.com/watch?v=Ih5YKdUiK2E) and [Using Our Knowledge to Make Character Health](https://www.youtube.com/watch?v=ixz32TyZI64)) (UF)
