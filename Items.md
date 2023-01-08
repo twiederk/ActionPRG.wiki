@@ -1,4 +1,4 @@
-* Items.png
+# Items.png
 * Size: 16x128
 
 ## Frame Coords
