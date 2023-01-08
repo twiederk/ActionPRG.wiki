@@ -1,5 +1,6 @@
-# Items.png
-* Size: 16x128
+# Textures
+* Items.png
+* Size: 16 x 128
 
 ## Frame Coords
 | Item       |  x |   y |
