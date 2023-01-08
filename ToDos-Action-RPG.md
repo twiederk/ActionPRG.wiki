@@ -1,19 +1,18 @@
 # Requirements
 ## Business
+* Add larger level to play longer (UF)
+* Add houses done by kids (UF)
+* Bug: Bat activate healing of player if the collide with healing well
+* add sound to pick up a key
 
 
 
 ## Technical
-* [DONE] Update to GUT 7.3.0 and use shotcuts to run tests
-* [DONE] Create directory for assets with sub dirs for audio and graphic
-* [DONE] Clean root directory from scripts and scenes
-* [DONE] Implement Resource based inventory system
+* Replace Weapon._onready() by a Teen created by the treasure chest
 
 
 
 # To-Dos
-* DoD
-
 
 
 
