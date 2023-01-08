@@ -1,14 +1,16 @@
-# User Feedback
-* larger Level to play longer (UF)
+* Add larger level to play longer (UF)
 * Add houses done by kids (UF)
+* Bug: Bat activate healing of player if the collide with healing well
+* Replace Weapon._onready() by a Teen created by the treasure chest
+* add sound to pick up a key
+
+
+# User Feedback
 * Add more items to collect (UF)
 * Add names to bats (see [Making a Health Bar in 5 Minutes](https://www.youtube.com/watch?v=Ih5YKdUiK2E) and [Using Our Knowledge to Make Character Health](https://www.youtube.com/watch?v=ixz32TyZI64)) (UF)
 
 
-
 # Game
-* Bug: Bat activate healing of player if the collide with healing well
-* Replace Weapon._onready() by a Teen created by the treasure chest
 * add HUD (upper right corner)
   * display picked up keys on 
   * inform player somehow which key he is missing to perform the action
@@ -19,15 +21,9 @@
 * add restart of game
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
-* add sound to pick up a key
 * add sound to open a door
 * provide 7 levels, playable in any order, some levels need special powers
-
-
-
-# Technical
 * move player movement to separate class
-
 
 
 # Learning
