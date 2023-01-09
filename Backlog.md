@@ -4,15 +4,7 @@
 
 
 # Game
-* Replace Weapon._onready() by a Teen created by the treasure chest
-* Check if bats can pick up potions, armor, weapon
-* Store stats of bats and giant bats in Resource
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
-* add HUD (upper right corner)
-  * display picked up keys on 
-  * inform player somehow which key he is missing to perform the action
-    * opening the door (gold key)
-    * opening treasure chest (copper key)
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
@@ -29,6 +21,7 @@
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
 * Read about Tweens
+* Read GDScript Basics
 * Review Godot code examples  
 * learn pixel art
   * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
