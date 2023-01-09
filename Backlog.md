@@ -4,6 +4,8 @@
 
 
 # Game
+* Play sound when item (weapon, armour, ...) Is picked up
+* Display weapon and armour in HUD
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
