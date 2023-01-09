@@ -17,7 +17,6 @@
 
 # To-Dos
 * Extract in separate method: `PlayerStats.key_copper == true and treasure_state == TreasureState.CLOSE:`
-* Fix bug with add_child by using deferred_call
 * Move key and chest back to original positions in game
 
 
