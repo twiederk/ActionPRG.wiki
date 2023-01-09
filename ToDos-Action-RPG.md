@@ -10,7 +10,7 @@
 
 ## Technical
 * Replace Weapon._onready() by a Teen created by the treasure chest
-* Check if bats can pick up potions, armor, weapon
+* [DONE] Check if bats can pick up potions, armor, weapon
 * Store stats of bats and giant bats in Resource
 
 
