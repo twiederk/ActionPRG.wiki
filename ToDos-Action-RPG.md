@@ -1,13 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Add display of keys in HUD
 
 
 
 ## Technical
-* [DONE] Check if bats can pick up potions, armor, weapon
-* [DONE] Store stats of bats and giant bats in Resource
-* [DONE] Replace AnimationPlayer in Weapon witch by a tween created by the treasure chest
 
 
 
