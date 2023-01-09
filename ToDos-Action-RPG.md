@@ -16,8 +16,10 @@
 
 
 # To-Dos
-
-
+* how to create HUD (see [Action RPG - Player Hearts UI](https://www.youtube.com/watch?v=7A4EPIr-6Sc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=18) and [Resource Based Inventory (P2 Item Stacking)](https://www.youtube.com/watch?v=l28ui3KfeS0))
+* increase number of keys when picked up
+* decrease number keys when door opened
+* display animation when key is missing (rotating key)
 
 # Know-How
 
