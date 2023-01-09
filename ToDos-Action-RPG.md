@@ -18,8 +18,13 @@
 # To-Dos
 * Extract in separate method: `PlayerStats.key_copper == true and treasure_state == TreasureState.CLOSE:`
 * Find better solution of delay of pick up of sword. The property pickable should not be part of Weapon
+  * disable collision sphere
+  * enabled collision sphere with tween_deferred 
 * Extract Tween operaton in separate method
+* Fix bug with add_child by using deferred_call
 * Move key and chest back to original positions in game
+
+
 
 
 # Know-How
