@@ -10,14 +10,12 @@
 
 ## Technical
 * [DONE] Check if bats can pick up potions, armor, weapon
+* [DONE] Store stats of bats and giant bats in Resource
 * Replace Weapon._onready() by a Teen created by the treasure chest
-* Store stats of bats and giant bats in Resource
 
 
 
 # To-Dos
-* Error calling method from signal 'finished': 'AudioStreamPlayer(PlayerHurtSound.gd)::_on_PlayerHurtSound_finished': Method not found..
-
 
 
 
@@ -26,3 +24,4 @@
 
 
 # Ideas
+* Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds
