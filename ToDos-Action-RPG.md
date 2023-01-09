@@ -24,4 +24,4 @@
 
 
 # Ideas
-* Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds
+* Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
