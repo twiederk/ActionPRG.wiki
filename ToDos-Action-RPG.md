@@ -11,14 +11,11 @@
 ## Technical
 * [DONE] Check if bats can pick up potions, armor, weapon
 * [DONE] Store stats of bats and giant bats in Resource
-* Replace Weapon._onready() by a Teen created by the treasure chest
+* [DONE] Replace AnimationPlayer in Weapon witch by a tween created by the treasure chest
 
 
 
 # To-Dos
-* Extract in separate method: `PlayerStats.key_copper == true and treasure_state == TreasureState.CLOSE:`
-* Move key and chest back to original positions in game
-
 
 
 
