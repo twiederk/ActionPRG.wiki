@@ -1,3 +1,9 @@
+# Version 1.8.0 (09.01.2023)
+* Added KeyUI
+* Added Tween to animate sword from treasure chest
+* Added EnemieResource to hold health points
+
+
 # Version 1.7.0 (08.01.2023)
 * Added three new houses with bats and items
 * Added ArmorResource. Added SamuraiArmor to 3rd House
