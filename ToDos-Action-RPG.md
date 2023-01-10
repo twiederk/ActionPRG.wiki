@@ -22,4 +22,5 @@
 
 
 # Ideas
+* Rename method getDamage => get_damage
 
