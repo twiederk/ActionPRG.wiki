@@ -13,6 +13,7 @@
 
 
 
+
 # To-Dos
 
 
@@ -23,4 +24,4 @@
 
 # Ideas
 * Rename method getDamage => get_damage
-
+* Display opened doors different from closed doors
