@@ -1,14 +1,20 @@
 # Requirements
 ## Business
+* Add names to bats (see [Making a Health Bar in 5 Minutes](https://www.youtube.com/watch?v=Ih5YKdUiK2E) and [Using Our Knowledge to Make Character Health](https://www.youtube.com/watch?v=ixz32TyZI64)) (UF)
+  * Gerda, Hildegard
+* Play sound to open a door
+* Play sound when door or chest missing a key
 
 
 
 ## Technical
+* Rename method getDamage => get_damage
+* Remove KeyMaterial script with enum and use it like this: TreasureChest.TreasureState.OPEN
 
 
 
 # To-Dos
-
+* DoR
 
 
 # Know-How
