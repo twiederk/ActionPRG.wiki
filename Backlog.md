@@ -1,8 +1,11 @@
 # User Feedback
 * Add more items to collect (UF)
 
-
 # Game
+* Play sound to open a door
+* Play sound when door or chest missing a key
+* Use Scene inheritance for items
+* Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Display opened doors different from closed doors
 * Display weapon and armour in HUD
 * Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
@@ -17,7 +20,6 @@
 * provide 7 levels, playable in any order, some levels need special powers
 * move player movement to separate class
 * Migrate to Godot 4
-
 
 # Learning
 * Learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
