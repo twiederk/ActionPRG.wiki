@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Bug: Keys are decreased more than once for an already opened door. (UF)
-* _Somehow you think there are keys (UF)_
+* [DONE] _Somehow you think there are keys (UF)_
 * inform player which key he is missing to perform the action (rotating key)
   * opening the door (gold key)
   * opening treasure chest (copper key)
