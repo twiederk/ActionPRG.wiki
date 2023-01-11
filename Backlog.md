@@ -4,6 +4,10 @@
   * Gerda, Hildegard
 
 # Game
+* Rename method getDamage => get_damage
+* Display opened doors different from closed doors
+* Migrate to Godot 4
+* Remove KeyMaterial script with enum and use it like this: TreasureChest.TreasureState.OPEN
 * Play sound when item (weapon, armour, ...) is picked up
 * Play sound to open a door
 * Display weapon and armour in HUD
