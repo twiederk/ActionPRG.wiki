@@ -1,5 +1,5 @@
 * all code committed to VCS
-* Tests passed: 8 of 8 tests
+* Tests passed: 18 of 18 tests
 * Godot debugger warnings: 0
 * squashed to one commit
 * merged into master branch
