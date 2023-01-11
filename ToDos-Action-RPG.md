@@ -19,6 +19,7 @@
 
 # Know-How
 * [DaFont](https://www.dafont.com/de/)
+* [Godot 3.0: Inheritance](http://kidscancode.org/blog/2018/01/godot3_inheritance/)
 
 
 # Ideas
