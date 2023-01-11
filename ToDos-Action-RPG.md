@@ -29,4 +29,5 @@
 * Play sound when door or chest missing a key
 * Use Scene inheritance for items
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
+* Create a theme to use same font in labels of KeyUI und GiantBat
 
