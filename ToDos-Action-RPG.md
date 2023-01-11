@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* Fix: initialize_theme: Error loading custom font 'res://Assets/Themes/DefaultTheme.tres'
 
 
 
