@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Fix: initialize_theme: Error loading custom font 'res://Assets/Themes/DefaultTheme.tres'
 
 
 
@@ -30,5 +29,4 @@
 * Play sound when door or chest missing a key
 * Use Scene inheritance for items
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
-* Create a theme to use same font in labels of KeyUI und GiantBat (see [Make Text Look Pretty With Themes](https://www.youtube.com/watch?v=a3Yf7f42BdM))
 
