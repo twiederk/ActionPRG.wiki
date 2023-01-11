@@ -1,3 +1,9 @@
+# Version 1.10.0 (11.01.2023)
+* Added inheritance to Bat and GiantBat
+* Added HealthBar and NameLabel to Bat and GiantBat
+* Replaced KeyMaterial script with Key enum
+
+
 # Version 1.9.0 (11.01.2023)
 * Added blink effect when key is missing
 * Fixed bug already opened door consumes key again vor opening
