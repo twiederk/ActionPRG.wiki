@@ -28,3 +28,4 @@
 * Display opened doors different from closed doors
 * Migrate to Godot 4
 * Add tests to TreasureChest.can_be_opend
+* Remove KeyMaterial script with enum and use it like this: TreasureChest.TreasureState.OPEN
