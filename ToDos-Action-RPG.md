@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* add tests for Door.is_missing_key
 * add tests for TreasurChest.is_missing_key
 
 
