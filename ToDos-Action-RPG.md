@@ -21,7 +21,17 @@
 * [Your first 2D game - Heads up display](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/06.heads_up_display.html)
 * [Making a Health Bar in 5 Minutes](https://www.youtube.com/watch?v=Ih5YKdUiK2E)
 * [Using Our Knowledge to Make Character Health](https://www.youtube.com/watch?v=ixz32TyZI64)
-
+* Music and SFX
+  * https://www.kenney.nl/assets?q=3d (Click on Audio section)
+  * https://incompetech.com
+  * https://musopen.org
+  * https://freesound.org
+  * http://teknoaxe.com/Home.php
+  * https://abstractionmusic.com
+  * https://timberfestival.org.uk/soundsoftheforest
+  * https://wordpress.org/openverse
+  * https://ww.fesliyanstudios.com
+  * https://sonniss.com
 
 
 # Ideas
