@@ -25,3 +25,5 @@
 # Ideas
 * Rename method getDamage => get_damage
 * Display opened doors different from closed doors
+* Migrate to Godot 4
+* Add tests to TreasureChest.can_be_opend
