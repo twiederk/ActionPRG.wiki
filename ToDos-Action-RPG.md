@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add names to bats 
-* Add health bar to bats
+* [DONE] Add health bar to bats
 
 
 
