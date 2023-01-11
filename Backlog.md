@@ -1,15 +1,22 @@
 # User Feedback
 * Add more items to collect (UF)
+* Display HealthBar only at GiantBat
+* Bug: HealthBar overlays NameLabel of GiantBat
+
 
 # Game
+* Bug: KeyUI is not totally visible to the right
 * Play sound to open a door
 * Play sound when door or chest missing a key
+* Play sound when item (weapon, armour, ...) is picked up
 * Use Scene inheritance for items
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Display opened doors different from closed doors
+* Add blue bat which moves faster then red bat
+* Reduce height of HealthBar
+* Reduce Knockback of GiantBat
 * Display weapon and armour in HUD
 * Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
-* Play sound when item (weapon, armour, ...) is picked up
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * add game over to the game
