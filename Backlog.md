@@ -1,7 +1,7 @@
 # User Feedback
+* Display HealthBar only at GiantBat (UF)
+* Bug: HealthBar overlays NameLabel of GiantBat (UF)
 * Add more items to collect (UF)
-* Display HealthBar only at GiantBat
-* Bug: HealthBar overlays NameLabel of GiantBat
 
 
 # Game
