@@ -7,7 +7,7 @@
 
 ## Technical
 * [DONE] Rename method getDamage => get_damage
-* Remove KeyMaterial script with enum and use it like this: TreasureChest.TreasureState.OPEN
+* [DONE] Remove KeyMaterial script with enum
 
 
 
