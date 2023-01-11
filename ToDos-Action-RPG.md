@@ -1,8 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add names to bats 
-* Play sound to open a door
-* Play sound when door or chest missing a key
+* Add health bar to bats
 
 
 
@@ -13,7 +12,6 @@
 
 
 # To-Dos
-* Inherit GiantBat from Bat (see [Godot 3.0: Inheritance](http://kidscancode.org/blog/2018/01/godot3_inheritance/))
 
 
 
@@ -27,6 +25,8 @@
 
 
 # Ideas
+* Play sound to open a door
+* Play sound when door or chest missing a key
 * Use Scene inheritance for items
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 
