@@ -14,7 +14,8 @@
 
 
 # To-Dos
-* DoR
+* Inherit GiantBat from Bat (see [Godot 3.0: Inheritance](http://kidscancode.org/blog/2018/01/godot3_inheritance/))
+
 
 
 # Know-How
