@@ -1,3 +1,9 @@
+# Version 1.9.0 (11.01.2023)
+# Added blink effect when key is missing
+# Fixed bug already opened door consumes key again vor opening
+# Replaced Stats and PlayerStats scenes with PlayerStats script
+
+
 # Version 1.8.0 (09.01.2023)
 * Added KeyUI
 * Added Tween to animate sword from treasure chest
