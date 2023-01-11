@@ -1,17 +1,12 @@
 # User Feedback
 * Add more items to collect (UF)
-* Add names to bats (see [Making a Health Bar in 5 Minutes](https://www.youtube.com/watch?v=Ih5YKdUiK2E) and [Using Our Knowledge to Make Character Health](https://www.youtube.com/watch?v=ixz32TyZI64)) (UF)
-  * Gerda, Hildegard
+
 
 # Game
-* Rename method getDamage => get_damage
 * Display opened doors different from closed doors
-* Migrate to Godot 4
-* Remove KeyMaterial script with enum and use it like this: TreasureChest.TreasureState.OPEN
-* Play sound when item (weapon, armour, ...) is picked up
-* Play sound to open a door
 * Display weapon and armour in HUD
 * Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
+* Play sound when item (weapon, armour, ...) is picked up
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * add game over to the game
@@ -21,6 +16,7 @@
 * add level up (increase hit points, increase size of hit box)
 * provide 7 levels, playable in any order, some levels need special powers
 * move player movement to separate class
+* Migrate to Godot 4
 
 
 # Learning
