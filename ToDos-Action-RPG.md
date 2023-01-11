@@ -9,7 +9,7 @@
 
 
 ## Technical
-* Clear entanglement between PlayerStats and Stats. Have bats everything of PlayerStats, for example keys
+* [DONE] Clear entanglement between PlayerStats and Stats. Have bats everything of PlayerStats, for example keys
 
 
 
