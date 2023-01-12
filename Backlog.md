@@ -3,6 +3,7 @@
 
 
 # Game
+* Remove unused sounds (*.wav)
 * Find better solution for area.get_damage
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Display opened doors different from closed doors
@@ -19,6 +20,11 @@
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
 * provide 7 levels, playable in any order, some levels need special powers
+* create a castle the player must enter
+* add a river with bridge
+* doors/chests could require more than one key
+* doors in buildings could be closed by other keys
+* chest could contain traps
 * move player movement to separate class
 * Migrate to Godot 4
 * Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
