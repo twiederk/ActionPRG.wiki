@@ -18,7 +18,7 @@
 * write test for KeyResource.action and WeaponResource.action
 * Add sound for picking up armor, weapon and potion
   * sound should be the same for each item category
-* Rename KeyEvents to UIEvents
+
 
 
 
@@ -29,3 +29,4 @@
 
 # Ideas
 * When stats of the player changes who should be informed? Player or PlayerStats
+* Rename KeyEvents to UIEvents
