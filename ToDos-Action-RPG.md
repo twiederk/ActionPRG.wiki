@@ -16,6 +16,7 @@
 
 # To-Dos
 * Derive Key scene from Item scene
+* Move all Items to World/Items dir
 * Add sound for picking up armor, weapon and potion
 * Rename KeyEvents to UIEvents
 * Rename AudioEvents.picked_up to play_sound
