@@ -17,8 +17,7 @@
 # To-Dos
 * Use only one pick_up method for all kinds of items (see Weapon and Key)
   * pass the complete resource as argument
-* Move _pickable from Weapon to Item
-* Missing sound when sword is picked up
+* write test for KeyResource.action and WeaponResource.action
 * Add sound for picking up armor, weapon and potion
   * sound should be the same for each item category
 * Rename KeyEvents to UIEvents
