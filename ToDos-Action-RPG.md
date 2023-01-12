@@ -23,6 +23,7 @@
 * Rename AudioEvents.picked_up to play_sound
 * Move _pickable from Weapon to Item
 * Use only one pick_up method for all kinds of items (see Weapon and Key)
+  * pass the complete resource as argument
 
 
 
