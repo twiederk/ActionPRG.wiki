@@ -10,7 +10,7 @@
 * Add blue bat which moves faster then red bat
 * Reduce Knockback of GiantBat
 * Display weapon and armour in HUD
-* Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
+* Replace PlayerHurtSound by GlobalAudioStreamPlayer
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * add game over to the game
