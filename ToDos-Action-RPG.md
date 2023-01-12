@@ -15,7 +15,11 @@
 
 
 # To-Dos
-* DoR
+* Derive Weapon, Potion and Key scene from Item scene
+* Add sound for picking up armor, weapon and potion
+* Rename KeyEvents to UIEvents
+* Rename AudioEvents.picked_up to play_sound
+
 
 
 # Know-How
