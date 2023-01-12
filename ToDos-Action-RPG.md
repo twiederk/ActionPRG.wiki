@@ -19,7 +19,7 @@
 * Add sound for picking up armor, weapon and potion
   * sound should be the same for each item category
 * Rename KeyEvents to UIEvents
-* Rename AudioEvents.picked_up to play_sound
+
 
 
 
