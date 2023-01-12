@@ -7,7 +7,6 @@
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Display opened doors different from closed doors
 * Add blue bat which moves faster then red bat
-* Reduce height of HealthBar
 * Reduce Knockback of GiantBat
 * Display weapon and armour in HUD
 * Replace PlayerHurtSound and KeyPickedSound scene with one scene which can play different sounds (maybe using the Global Signal Bus pattern)
