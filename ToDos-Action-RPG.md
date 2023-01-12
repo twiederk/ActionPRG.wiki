@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Display HealthBar only at GiantBat (UF)
 * [DONE] Bug: HealthBar overlays NameLabel of GiantBat (UF)
-* Bug: KeyUI is not totally visible to the right
+* [DONE] Bug: KeyUI is not totally visible to the right
 * Play sound to open a door
 * Play sound when door or chest missing a key
 * Play sound when item (weapon, armour, ...) is picked up
