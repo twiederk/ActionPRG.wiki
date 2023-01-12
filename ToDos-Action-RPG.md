@@ -18,10 +18,12 @@
 * Derive Key scene from Item scene
 * Move all Items to World/Items dir
 * Add sound for picking up armor, weapon and potion
+  * sound should be the same for each item category
 * Rename KeyEvents to UIEvents
 * Rename AudioEvents.picked_up to play_sound
 * Move _pickable from Weapon to Item
 * Use only one pick_up method for all kinds of items (see Weapon and Key)
+
 
 
 # Know-How
