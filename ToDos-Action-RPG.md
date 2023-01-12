@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Use only one pick_up method for all kinds of items (see Weapon and Key)
-  * pass the complete resource as argument
 * write test for KeyResource.action and WeaponResource.action
 * Add sound for picking up armor, weapon and potion
   * sound should be the same for each item category
