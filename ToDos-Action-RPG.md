@@ -32,3 +32,4 @@
 
 
 # Ideas
+* When stats of the player changes who should be informed? Player or PlayerStats
