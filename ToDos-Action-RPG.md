@@ -16,6 +16,7 @@
 
 # To-Dos
 * Derive Key scene from Item scene
+* Remove KeyPickedSoundPlayer
 * Move all Items to World/Items dir
 * Add sound for picking up armor, weapon and potion
   * sound should be the same for each item category
