@@ -5,6 +5,7 @@
 
 
 # Game
+* Find better solution for area.get_damage
 * Bug: KeyUI is not totally visible to the right
 * Play sound to open a door
 * Play sound when door or chest missing a key
@@ -22,11 +23,14 @@
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
+* create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, Strenght +1 => damage +1, Armor: 1 => damage -1, Red Potion is healing potion, blue potion is strength +1, One hard stands for 10 hp
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
 * provide 7 levels, playable in any order, some levels need special powers
 * move player movement to separate class
 * Migrate to Godot 4
+* Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
+* Try GitHub copilot with Godot
 
 # Learning
 * Learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
