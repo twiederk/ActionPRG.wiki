@@ -10,7 +10,7 @@
 
 
 ## Technical
-* Use Scene inheritance for items
+* [DONE] Use Scene inheritance for items
 
 
 
