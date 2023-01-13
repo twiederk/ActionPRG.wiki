@@ -1,19 +1,13 @@
 # Requirements
 ## Business
-* [DONE] Display weapon and armour in HUD
-* [DONE] Reduce Knockback of GiantBat
 
 
 
 ## Technical
-* [DONE] UI should be updated in always the same way (UIEvents?). Check HealthUI vs KeyUI
-* [DONE] Remove unused sounds (*.wav)
-* [DONE] Replace PlayerHurtSound by GlobalAudioStreamPlayer
 
 
 
 # To-Dos
-* DoD
 
 
 
