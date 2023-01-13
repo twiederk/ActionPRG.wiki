@@ -14,11 +14,12 @@
 
 # To-Dos
 * Add weapon to hud to display
-  * Create InventoryUI
+  * place weapon sprite properly, sword touches screen at the moment
+  
 * Add armor to hud to display
   * add to InventoryUI
   * add armor to PlayerStats
-
+* Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 
 
 # Know-How
