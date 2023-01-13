@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Reduce size of KeyUI
 * Add weapon to hud to display
   * Create InventoryUI
 * Add armor to hud to display
