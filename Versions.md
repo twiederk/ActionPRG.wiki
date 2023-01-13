@@ -1,3 +1,8 @@
+# Version 1.11.0 (13.01.2023)
+* Added inheritance to Items
+* Added sounds for all actions
+
+
 # Version 1.10.0 (11.01.2023)
 * Added inheritance to Bat and GiantBat
 * Added HealthBar and NameLabel to Bat and GiantBat
