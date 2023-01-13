@@ -15,6 +15,7 @@
 # To-Dos
 * Add weapon to hud to display
   * place weapon sprite properly, sword touches screen at the moment
+  * use setget for weapon!?
   
 * Add armor to hud to display
   * add to InventoryUI
