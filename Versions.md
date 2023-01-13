@@ -1,3 +1,11 @@
+# Version 1.12.0 (13.01.2023)
+* Added InventoryUI
+* Added pickup of armor
+* Added knockback_factor to enemie resource
+* Removed unused sound resources
+* Deleted PlayerHurtSound
+
+
 # Version 1.11.0 (13.01.2023)
 * Added inheritance to Items
 * Added sounds for all actions
