@@ -30,3 +30,6 @@
 # Ideas
 * When stats of the player changes who should be informed? Player or PlayerStats
 * Rename KeyEvents to UIEvents
+* PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
+* UI should be updated in always the same way (UIEvents?). Check HealthUI vs KeyUI
+* Player should receive signals and update PlayerStats
