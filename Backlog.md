@@ -3,21 +3,23 @@
 
 
 # Features
-* Make PlayerStats key_copper and key_gold private
+* Add blue bat which moves faster then red bat
+* Add pick up of potions: Red Potion is healing potion, blue potion is strength +1,
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for area.get_damage
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
+* Make PlayerStats key_copper and key_gold private
+* PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Display opened doors different from closed doors
-* Add blue bat which moves faster then red bat
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Rename KeyEvents to UIEvents
-* PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
+* add start screen
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
-* create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, Strenght +1 => damage +1, Armor: 1 => damage -1, Red Potion is healing potion, blue potion is strength +1, One hard stands for 10 hp
+* create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, Strenght +1 => damage +1, Armor: 1 => damage -1, Red Potion is healing potion, blue potion is strength +1, One heart stands for 10 hp
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
 * provide 7 levels, playable in any order, some levels need special powers
