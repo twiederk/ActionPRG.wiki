@@ -14,7 +14,6 @@
 
 # To-Dos
 * Add tests
-  * ArmorResource.action
   * InventoryUI
   * PlayerStats. Rethink about setget
 * DoD
