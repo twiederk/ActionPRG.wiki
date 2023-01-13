@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* write test for KeyResource.action and WeaponResource.action
 * DoD
 
 
