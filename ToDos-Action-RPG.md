@@ -13,8 +13,6 @@
 
 
 # To-Dos
-* Add tests
-  * PlayerStats. Rethink about setget
 * DoD
 
 
