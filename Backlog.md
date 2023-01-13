@@ -4,7 +4,8 @@
 
 # Features
 * Add blue bat which moves faster then red bat
-* Add pick up of potions: Red Potion is healing potion, blue potion is strength +1,
+* Add pick up of potions: Red Potion is healing potion, blue potion is strength +1
+* Add armor to game system (reduces damage by armor class)
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for area.get_damage
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
