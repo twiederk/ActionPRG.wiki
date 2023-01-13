@@ -12,7 +12,10 @@
 * Display weapon and armour in HUD
 * Replace PlayerHurtSound by GlobalAudioStreamPlayer
 * Treasure chest should hold array of content which is distributed around the chest when opened
-* Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
+* Rename KeyEvents to UIEvents
+* Player should receive signals and update PlayerStats
+* PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
+* UI should be updated in always the same way (UIEvents?). Check HealthUI vs KeyUI
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
@@ -24,6 +27,7 @@
 * add a river with bridge
 * doors/chests could require more than one key
 * doors in buildings could be closed by other keys
+* Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * chest could contain traps
 * move player movement to separate class
 * Migrate to Godot 4
