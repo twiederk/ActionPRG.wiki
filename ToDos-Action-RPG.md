@@ -7,7 +7,7 @@
 
 ## Technical
 * UI should be updated in always the same way (UIEvents?). Check HealthUI vs KeyUI
-* Remove unused sounds (*.wav)
+* [DONE] Remove unused sounds (*.wav)
 * Replace PlayerHurtSound by GlobalAudioStreamPlayer
 
 
