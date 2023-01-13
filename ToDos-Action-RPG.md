@@ -14,7 +14,6 @@
 
 # To-Dos
 * Add tests
-  * InventoryUI
   * PlayerStats. Rethink about setget
 * DoD
 
