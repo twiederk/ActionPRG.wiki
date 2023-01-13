@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Display weapon and armour in HUD
-* Reduce Knockback of GiantBat
+* [DONE] Reduce Knockback of GiantBat
 
 
 
@@ -21,3 +21,4 @@
 
 
 # Ideas
+* SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
