@@ -1,8 +1,14 @@
 # User Feedback
 * Add more items to collect (UF)
+* Add sound to healing well (UF)
+* Continue level at path (UF)
+* Add functionality to potions (UF)
+* Add treasure chest protected by two giant bats (UF)
+* Add treasure chest containin blue diamont (UF)
 
 
 # Features
+* Improve pick up sound of potion
 * Add blue bat which moves faster then red bat
 * Add pick up of potions: Red Potion is healing potion, blue potion is strength +1
 * Add armor to game system (reduces damage by armor class)
