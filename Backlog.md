@@ -2,20 +2,15 @@
 * Add more items to collect (UF)
 
 
-# Game
-* Remove unused sounds (*.wav)
-* Find better solution for area.get_damage
-* Create separate scene for key_label and key_texture and use it in KeyUI scene
+# Features
 * Display opened doors different from closed doors
 * Add blue bat which moves faster then red bat
-* Reduce Knockback of GiantBat
-* Display weapon and armour in HUD
-* Replace PlayerHurtSound by GlobalAudioStreamPlayer
+* Find better solution for area.get_damage
+* Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Rename KeyEvents to UIEvents
 * Player should receive signals and update PlayerStats
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
-* UI should be updated in always the same way (UIEvents?). Check HealthUI vs KeyUI
 * add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
