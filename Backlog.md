@@ -19,8 +19,6 @@
 
 
 # Level Design
-* Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
-* Add blue bat which moves faster then red bat
 * Display opened doors different from closed doors
 * provide 7 levels, playable in any order, some levels need special powers
 * create a castle the player must enter
@@ -34,7 +32,6 @@
 # Technical
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
-* Make PlayerStats key_copper and key_gold private
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
@@ -44,9 +41,8 @@
 * move player movement to separate class
 * Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
 * Try GitHub copilot with Godot
-* Migrate to Godot 4
-* Build release artifact (see [Exporting projects](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html))
 * Decrease file size of HealingWellHeal.ogg
+* Migrate to Godot 4
 
 
 
