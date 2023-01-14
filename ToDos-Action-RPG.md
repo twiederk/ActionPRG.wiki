@@ -1,9 +1,13 @@
 # Requirements
 ## Business
+* Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
+* Add blue bat which moves faster then red bat
 
 
 
 ## Technical
+* Make PlayerStats key_copper and key_gold private
+* Build release artifact (see [Exporting projects](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html))
 
 
 
