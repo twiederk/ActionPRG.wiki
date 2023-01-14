@@ -2,7 +2,9 @@
 ## Business
 * [DONE] Add sound to healing well (UF)
 * [DONE] Improve pick up sound of potion
-* Add pick up of potions: Red Potion is healing potion, blue potion is strength +1 (UF)
+* Add pick up of potions
+  * [DONE] Red Potion is healing potion
+  * Blue potion is strength +1 (UF)
 
 
 
