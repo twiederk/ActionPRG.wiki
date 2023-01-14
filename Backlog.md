@@ -1,8 +1,6 @@
 # User Feedback
 * Add more items to collect (UF)
-* Add sound to healing well (UF)
 * Continue level at path (UF)
-* Add functionality to potions (UF)
 * Add treasure chest protected by two giant bats (UF)
 * Add treasure chest containin blue diamont (UF)
 
@@ -10,7 +8,6 @@
 # Features
 * Improve pick up sound of potion
 * Add blue bat which moves faster then red bat
-* Add pick up of potions: Red Potion is healing potion, blue potion is strength +1
 * Add armor to game system (reduces damage by armor class)
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for area.get_damage
@@ -18,8 +15,8 @@
 * Make PlayerStats key_copper and key_gold private
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
-* Display opened doors different from closed doors
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
+* Display opened doors different from closed doors
 * Treasure chest should hold array of content which is distributed around the chest when opened
 * Rename KeyEvents to UIEvents
 * add start screen
