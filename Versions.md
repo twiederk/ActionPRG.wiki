@@ -1,3 +1,12 @@
+# Version 1.13.0 (14.01.2023)
+* Added sound to healing well
+* Added heal and strength potion
+* Added strength to damage
+* Added armor class to armor
+* Added damage to EnemieResource
+* Moved game logic from Player to PlayerStats
+
+
 # Version 1.12.0 (13.01.2023)
 * Added InventoryUI
 * Added pickup of armor
