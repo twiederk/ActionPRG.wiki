@@ -4,7 +4,7 @@
 * [DONE] Improve pick up sound of potion
 * [DONE] Red Potion is healing potion (health +1)
 * [DONE] Blue potion is strength potion (strength +1) (UF)
-* Add armor to game system (reduces damage by armor class)
+* [DONE] Add armor to game system (reduces damage by armor class)
 
 
 
