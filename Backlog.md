@@ -38,6 +38,7 @@
 * Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
 * Try GitHub copilot with Godot
 * Migrate to Godot 4
+* Build release artifact (see [Exporting projects](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html))
 
 # Learning
 * Learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
