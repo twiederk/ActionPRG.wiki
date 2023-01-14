@@ -7,9 +7,7 @@
 
 # Features
 * Add blue bat which moves faster then red bat
-* Add armor to game system (reduces damage by armor class)
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
-* Find better solution for area.get_damage
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
 * Make PlayerStats key_copper and key_gold private
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
