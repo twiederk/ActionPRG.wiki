@@ -5,11 +5,11 @@
 * [DONE] Red Potion is healing potion (health +1)
 * [DONE] Blue potion is strength potion (strength +1) (UF)
 * [DONE] Add armor to game system (reduces damage by armor class)
+* [DONE] Add damage to enemies
 
 
 
 ## Technical
-* Find better solution for area.get_damage
 
 
 
