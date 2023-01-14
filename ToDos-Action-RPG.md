@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
+* [DONE] Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
 * Add blue bat which moves faster then red bat
 
 
