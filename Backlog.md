@@ -4,6 +4,7 @@
 * Add treasure chest protected by two giant bats (UF)
 * Add treasure chest containin blue diamont (UF)
 
+
 # Game Design
 * add start screen
 * add game over to the game
@@ -12,6 +13,10 @@
 * create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, one heart stands for 10 hp
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
+* Add background music
+* Add duration to strength potion so it is limited in time
+* Add fog of war
+
 
 # Level Design
 * Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
@@ -23,6 +28,8 @@
 * doors/chests could require more than one key
 * doors in buildings could be closed by other keys
 * chest could contain traps
+
+
 
 # Technical
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
@@ -39,6 +46,9 @@
 * Try GitHub copilot with Godot
 * Migrate to Godot 4
 * Build release artifact (see [Exporting projects](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html))
+* Decrease file size of HealingWellHeal.ogg
+
+
 
 # Learning
 * Learn Gut mocking ([Doubles](https://github.com/bitwes/Gut/wiki/Doubles), [Stubbing](https://github.com/bitwes/Gut/wiki/Stubbing))
