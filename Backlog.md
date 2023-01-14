@@ -6,7 +6,6 @@
 
 
 # Features
-* Improve pick up sound of potion
 * Add blue bat which moves faster then red bat
 * Add armor to game system (reduces damage by armor class)
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
