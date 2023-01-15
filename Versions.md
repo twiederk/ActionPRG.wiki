@@ -1,3 +1,8 @@
+# Version 1.14.0 (15.01.2023)
+* New starting position for player with new equipment
+* Added blue bats to the world
+
+
 # Version 1.13.0 (14.01.2023)
 * Added sound to healing well
 * Added heal and strength potion
