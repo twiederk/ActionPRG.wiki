@@ -26,6 +26,7 @@
 * doors/chests could require more than one key
 * doors in buildings could be closed by other keys
 * chest could contain traps
+* Add secret doors (textures that look like colliding textures, but could be passed)
 
 
 
