@@ -23,6 +23,7 @@
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
+* Add stairs in church to go down to crypt below church
 
 
 
