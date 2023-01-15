@@ -1,3 +1,10 @@
+# Version 1.15.0 (15.01.2023)
+* Added church
+* Extended Bat scene and script. GiantBat is not necessary anymore
+* Added application icon 
+* Added red texture for GiantBats
+
+
 # Version 1.14.0 (15.01.2023)
 * New starting position for player with new equipment
 * Added blue bats to the world
