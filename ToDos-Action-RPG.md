@@ -28,3 +28,4 @@
 # Ideas
 * Create script to export project to create release artifact
 * Add own icon to release artifact
+* Is the class GiantBat required?
