@@ -17,7 +17,7 @@
 
 
 # Know-How
-
+* [Create ico files (Windows Icons) - GIMP 2.8 Tutorial](https://www.youtube.com/watch?v=fkuZqJCFaog)
 
 
 # Ideas
