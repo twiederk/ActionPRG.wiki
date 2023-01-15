@@ -31,6 +31,10 @@
 
 
 # Technical
+* Create script to export project to create release artifact
+* Create icon for release artifact (see [Changing application icon for Windows](https://docs.godotengine.org/en/stable/tutorials/export/changing_application_icon_for_windows.html))
+* Add own icon to release artifact
+* Is the class GiantBat required?
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
