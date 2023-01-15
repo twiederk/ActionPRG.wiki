@@ -1,11 +1,9 @@
 # User Feedback
 * Add more items to collect (UF)
-* Add treasure chest containing blue diamont (UF)
+
 
 
 # Game Design
-* add start screen
-* add game over to the game
 * add level completed GUI (display number of killed bats, display number of collected items)
 * add restart of game
 * create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, one heart stands for 10 hp
@@ -35,7 +33,6 @@
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
-* Treasure chest should hold array of content which is distributed around the chest when opened
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * Rename KeyEvents to UIEvents
 * move player movement to separate class
