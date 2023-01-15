@@ -28,7 +28,7 @@
 
 # Ideas
 * Create script to export project to create release artifact
-* Create icon for release artifact (Player.png, frame = 0)
+* Create icon for release artifact (see [Changing application icon for Windows](https://docs.godotengine.org/en/stable/tutorials/export/changing_application_icon_for_windows.html))
 * Add own icon to release artifact
 * Is the class GiantBat required?
 
