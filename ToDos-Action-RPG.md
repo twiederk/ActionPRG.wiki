@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Player should start in its room without weapon (hands) and shirt as armor. The room is filled with cloth and knife as first equiment.
-* Add blue bat which moves faster then red bat
+* [DONE] Add blue bat which moves faster then red bat
 
 
 
@@ -12,12 +12,7 @@
 
 
 # To-Dos
-* Add blue bat which moves faster then red bat
-  * Add texture to EnemieResource
-  * Add blue bat to World
-  * Increase speed of blue bat
-  * set health to 1 of blue bat
-  * Add more blue bats to the world
+* DoD
 
 
 
