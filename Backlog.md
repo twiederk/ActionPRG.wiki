@@ -52,6 +52,10 @@
   * [Gut: Mocking Input and Double Jumping](https://www.youtube.com/watch?v=cRKppa9R7ZQ)
   * [VSCode GUT Extension](https://www.youtube.com/watch?v=pqcA8A52CMs)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
+  * Ruler
+  * var2str, str2var
+  * is_instance_valid
+  * Vector.LEFT, Vector.RIGHT, Vector.UP, Vector.DOWN, Vector.ZERO
 * Read GDScript Basics
 * Review Godot code examples  
 * learn pixel art
