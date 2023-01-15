@@ -22,10 +22,13 @@
 
 
 # Know-How
+* [Built-in GDScript functions](https://docs.godotengine.org/de/stable/classes/class_@gdscript.html)
 
 
 
 # Ideas
 * Create script to export project to create release artifact
+* Create icon for release artifact (Player.png, frame = 0)
 * Add own icon to release artifact
 * Is the class GiantBat required?
+
