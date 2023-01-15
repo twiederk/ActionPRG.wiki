@@ -1,7 +1,6 @@
 # User Feedback
 * Add more items to collect (UF)
 * Add treasure chest containing blue diamont (UF)
-* Start with knife and cloth already equipped (UF)
 
 
 # Game Design
