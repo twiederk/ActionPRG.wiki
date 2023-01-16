@@ -12,7 +12,10 @@
 
 
 # To-Dos
-* DoR
+* support scences for all item_resources 
+* calculate target_position for teen
+  * requires dictionary of directions
+
 
 
 # Know-How
