@@ -20,7 +20,7 @@
 * Create start screen with screenshot of game and display version of game
 * Add lighting to tilemap
 * 2nd level crypt below church
-  * fog of war
+  * fog of war (godot fog of war 2d)
   * black background
   * dungeon tileset
 
