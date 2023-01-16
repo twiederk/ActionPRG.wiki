@@ -15,6 +15,7 @@
 * Add background music
 * Add duration to strength potion so it is limited in time
 * Add fog of war
+* Add pause game
 
 
 # Level Design
