@@ -1,5 +1,8 @@
 # User Feedback
 * Add more items to collect (UF)
+* Add overview map (UF)
+* Add min 1 damage per hit (UF)
+
 
 
 
@@ -41,6 +44,7 @@
 * Try GitHub copilot with Godot
 * Decrease file size of HealingWellHeal.ogg
 * Migrate to Godot 4
+* Godot and Intellij: Search for `godot intelliJ`
 
 
 
