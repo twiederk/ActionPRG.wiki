@@ -12,7 +12,12 @@
 
 
 # To-Dos
-
+* How should the start screen look like (Mockup)?
+    * Display title of the game
+    * Display start button
+    * World and HUD is not visible
+* How should the game over screen look like?
+  * Just write Game Over across the screen
 
 
 
