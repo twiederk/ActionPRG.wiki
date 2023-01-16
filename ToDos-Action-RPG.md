@@ -16,6 +16,13 @@
 
 
 # Know-How
+* Create a list of Godot tips videos and name the tips in contained in the video
+* Create start screen with screenshot of game and display version of game
+* Add lighting to tilemap
+* 2nd level crypt below church
+  * fog of war
+  * black background
+  * dungeon tileset
 
 
 
