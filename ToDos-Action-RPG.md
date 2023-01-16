@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add treasure chest containing blue diamont (UF)
+* [DONE] Add treasure chest containing blue diamont (UF)
 * add start screen
 * add game over to the game
 
@@ -12,13 +12,15 @@
 
 
 # To-Dos
-* support scences for all item_resources 
-* calculate target_position for teen
-  * requires dictionary of directions
+
 
 
 
 # Know-How
+
+
+
+# Ideas
 * Create a list of Godot tips videos and name the tips in contained in the video
 * Create start screen with screenshot of game and display version of game
 * Add lighting to tilemap
@@ -26,9 +28,6 @@
   * fog of war (godot fog of war 2d)
   * black background
   * dungeon tileset
-
-
-
-# Ideas
+* Add pick up sound for gems
 
 
