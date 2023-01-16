@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Treasure chest should hold array of content which is distributed around the chest when opened
+* [DONE] Treasure chest should hold array of content which is distributed around the chest when opened
 
 
 
