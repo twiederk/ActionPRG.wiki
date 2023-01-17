@@ -1,9 +1,8 @@
+
 # User Feedback
 * Add more items to collect (UF)
 * Add overview map (UF)
 * Add min 1 damage per hit (UF)
-
-
 
 
 # Game Design
@@ -16,6 +15,9 @@
 * Add duration to strength potion so it is limited in time
 * Add fog of war
 * Add pause game
+* Add lighting to tilemap
+* Add pick up sound for gems
+* Add quit button to GameStartUI
 
 
 # Level Design
@@ -27,8 +29,10 @@
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
-* Add stairs in church to go down to crypt below church
-
+* Add stairs in church to go down to crypt below church (2nd level)
+  * fog of war (godot fog of war 2d)
+  * black background
+  * dungeon tileset
 
 
 # Technical
@@ -46,7 +50,8 @@
 * Decrease file size of HealingWellHeal.ogg
 * Migrate to Godot 4
 * Godot and Intellij: Search for `godot intelliJ`
-
+* Create a list of Godot tips videos and name the tips in contained in the video
+* Rename project to Fuchsspiel
 
 
 # Learning
