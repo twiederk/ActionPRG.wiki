@@ -4,16 +4,15 @@
 
 
 # Game Design
-* add level completed GUI (display number of killed bats, display number of collected items)
-* add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
-* add level up (increase hit points, increase size of hit box)
+* Add level completed GUI (display number of killed bats, display number of collected items)
+* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
+* Add level up (increase hit points, increase size of hit box)
 * Add background music
 * Add duration to strength potion so it is limited in time
 * Add fog of war
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
-* Add quit button to GameStartUI
 
 
 # Level Design
@@ -25,18 +24,10 @@
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
-* Add stairs in church to go down to crypt below church (2nd level)
-  * fog of war (godot fog of war 2d)
-  * black background
-  * dungeon tileset
 
 
 # Technical
-* Replace _key_copper, _key_gold variables with array or dictionary
 * Is static Die.roll() a good solution?* Create script to export project to create release artifact
-* SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
-* Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
-* PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
