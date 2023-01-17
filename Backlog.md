@@ -1,14 +1,10 @@
-
 # User Feedback
 * Add more items to collect (UF)
 * Add overview map (UF)
-* Add min 1 damage per hit (UF)
 
 
 # Game Design
 * add level completed GUI (display number of killed bats, display number of collected items)
-* add restart of game
-* create new HP system. Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, one heart stands for 10 hp
 * add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * add level up (increase hit points, increase size of hit box)
 * Add background music
