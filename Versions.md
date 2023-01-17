@@ -1,3 +1,9 @@
+# Version 1.16.0 (17.01.2023)
+*  Add treasure chest containing gems
+* Added GameStartUI
+* Added GameOverUI
+
+
 # Version 1.15.0 (15.01.2023)
 * Added church
 * Extended Bat scene and script. GiantBat is not necessary anymore
