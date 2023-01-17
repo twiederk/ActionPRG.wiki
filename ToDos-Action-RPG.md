@@ -28,4 +28,5 @@
   * dungeon tileset
 * Add pick up sound for gems
 * Add quit button to GameStartUI
+* Rename project to Fuchsspiel
 
