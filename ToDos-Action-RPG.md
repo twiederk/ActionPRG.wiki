@@ -16,5 +16,4 @@
 
 
 # Ideas
-* Replace _key_copper, _key_gold variables with array or dictionary
-* Is static Die.roll() a good solution?
+
