@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * [DONE] Add treasure chest containing blue diamont (UF)
-* add start screen
-* add game over screen
+* [DONE] add start screen
+* [DONE] add game over screen
 
 
 
@@ -12,9 +12,6 @@
 
 
 # To-Dos
-* How should the game over screen look like?
-  * Just write Game Over across the screen
-  * half-transparent background
 
 
 
