@@ -1,5 +1,8 @@
 # Requirements
 ## Business
+* add restart of game
+* Add min 1 damage per hit (UF)
+* create new HP system. Purle Bat 5 HP. Knife: 1-4 damage, Sword: 1-6 damage, Longword: 1-8 damage, one heart stands for 10 hp
 
 
 
