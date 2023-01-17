@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Add treasure chest containing blue diamont (UF)
 * add start screen
-* add game over to the game
+* add game over screen
 
 
 
