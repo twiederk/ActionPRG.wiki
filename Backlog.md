@@ -32,7 +32,8 @@
 
 
 # Technical
-* Create script to export project to create release artifact
+* Replace _key_copper, _key_gold variables with array or dictionary
+* Is static Die.roll() a good solution?* Create script to export project to create release artifact
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
 * PlayerStats should not be an Autoload, because it is hard to test and can't be set as a type. PlayerStats is a domain Object and easy to test
