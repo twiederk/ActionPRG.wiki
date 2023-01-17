@@ -35,5 +35,5 @@
   * black background
   * dungeon tileset
 * Add pick up sound for gems
-
+* Add quit button to GameStartUI
 
