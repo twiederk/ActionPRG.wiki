@@ -15,8 +15,8 @@
 
 
 # To-Dos
-* export project to create release
 * check assets for 2nd level
+* DoR?
 
 # Know-How
 
