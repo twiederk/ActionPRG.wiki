@@ -1,5 +1,11 @@
+# Version 1.17.0 (17.01.2023)
+* Added a least one point of damage
+* Added restart to game
+* Created new game system with more hit points and different damage dies
+
+
 # Version 1.16.0 (17.01.2023)
-*  Add treasure chest containing gems
+* Add treasure chest containing gems
 * Added GameStartUI
 * Added GameOverUI
 
