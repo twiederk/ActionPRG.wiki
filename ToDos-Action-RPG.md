@@ -11,7 +11,8 @@
 
 
 # To-Dos
-
+* fix health bar
+* Is static Die.roll() a good solution?
 
 
 # Know-How
