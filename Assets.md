@@ -14,8 +14,8 @@
 |  24 | RPG Worlds Snowy Lands                 | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
 |  25 | RPG Inventory Icons V1                 | ![Screenshot](images/RPGInventoryIconsV1.png)              | Tileset   |                             | NO      |
 |  26 | RPG Worlds Houses and Interiors        | ![Screenshot](images/RPGWorldsHousesAndInteriors.png)      | Tileset   |                             | NO      |
-|  27 | 7Soul's RPG Graphics - Dungeon Tileset | ![Screenshot](images/7SoulsRPGGraphicsDungeonTileset.png)  | Tileset   |                             | NO      |
-|  29 | 7Soul's RPG Graphics - Cave Tileset    | ![Screenshot](images/7SoulsRPGGraphicsCaveTileset.png)     | Tileset   |                             | NO      |
+|  27 | 7Soul's RPG Graphics - Dungeon Tileset | ![Screenshot](images/7SoulsRPGGraphicsDungeonTileset.png)  | Tileset   |                             | YES     |
+|  29 | 7Soul's RPG Graphics - Cave Tileset    | ![Screenshot](images/7SoulsRPGGraphicsCaveTileset.png)     | Tileset   |                             | YES     |
 |   5 | Medieval Technology & Skill Icons      | ![Screenshot](images/MedievalTechnologyAndSkillIcons.png)  | Icons     |                             | NO      |
 |   6 | Swords & Shields                       | ![Screenshot](images/SwordsAndShields.png)                 | Icons     |                             | NO      |
 |  15 | RPG Items Set V3                       | ![Screenshot](images/RPGItemsSetV3.png)                    | Icons     |                             | NO      |
