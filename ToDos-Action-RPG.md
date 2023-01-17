@@ -12,10 +12,6 @@
 
 
 # To-Dos
-* How should the start screen look like (Mockup)?
-  * Display title of the game
-  * Display start button
-  * half-transparent background
 * How should the game over screen look like?
   * Just write Game Over across the screen
   * half-transparent background
