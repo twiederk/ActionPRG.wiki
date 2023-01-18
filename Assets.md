@@ -1,7 +1,7 @@
 |   Nr | Name                                   | Image                                                      | Type      | Notes                       | Checked |
 |-----:|:---------------------------------------|------------------------------------------------------------|-----------|-----------------------------|---------|
-|  [1] | Snow Forest Tilesets                   | ![Screenshot](images/SnowForestTilesets.png)               | Tileset   |                             | NO      |
-|    3 | Tropical Island Game Assets            | ![Screenshot](images/TropicalIslandGameAssets.png)         | Tileset   |                             | NO      |
+|  [1] | Snow Forest Tilesets                   | ![Screenshot](images/SnowForestTilesets.png)               | Tileset   | Tent and bridges            | Yes     |
+|  [3] | Tropical Island Game Assets            | ![Screenshot](images/TropicalIslandGameAssets.png)         | Tileset   | Contains docs for RPGMaker  | Yes     |
 |    4 | Isometric Tiles                        | ![Screenshot](images/IsometricTiles.png)                   | Tileset   |                             | NO      |
 |    8 | Pixel House & Furnies                  | ![Screenshot](images/PixelHouseAndFurnies.png)             | Tileset   |                             | NO      |
 |    9 | Omega Modern Graphics Pack             | ![Screenshot](images/OmegaModernGraphicsPack.png)          | Tileset   |                             | NO      |
@@ -12,10 +12,10 @@
 |   17 | Medieval RPG Pack                      | ![Screenshot](images/MedievalRPGPack.png)                  | Tileset   |                             | NO      |
 |   20 | RPG Worlds Marshland                   | ![Screenshot](images/PRGWorldsMarshland.png)               | Tileset   |                             | NO      |
 |   24 | RPG Worlds Snowy Lands                 | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
-|   25 | RPG Inventory Icons V1                 | ![Screenshot](images/RPGInventoryIconsV1.png)              | Tileset   |                             | NO      |
 |   26 | RPG Worlds Houses and Interiors        | ![Screenshot](images/RPGWorldsHousesAndInteriors.png)      | Tileset   |                             | NO      |
 | [27] | 7Soul's RPG Graphics - Dungeon Tileset | ![Screenshot](images/7SoulsRPGGraphicsDungeonTileset.png)  | Tileset   | Contains stairs             | YES     |
 | [29] | 7Soul's RPG Graphics - Cave Tileset    | ![Screenshot](images/7SoulsRPGGraphicsCaveTileset.png)     | Tileset   |                             | YES     |
+| [25] | RPG Inventory Icons V1                 | ![Screenshot](images/RPGInventoryIconsV1.png)              | Icons     | Detailed icons              | YES     |
 |    5 | Medieval Technology & Skill Icons      | ![Screenshot](images/MedievalTechnologyAndSkillIcons.png)  | Icons     |                             | NO      |
 |    6 | Swords & Shields                       | ![Screenshot](images/SwordsAndShields.png)                 | Icons     |                             | NO      |
 |   15 | RPG Items Set V3                       | ![Screenshot](images/RPGItemsSetV3.png)                    | Icons     |                             | NO      |
@@ -33,6 +33,8 @@
 
 
 [1]: https://www.gamedevmarket.net/asset/snow-forest-tilesets/
+[3]: https://www.gamedevmarket.net/asset/tropical-island-game-assets/
+[25]: https://www.gamedevmarket.net/asset/rpg-inventory-icons-v-1/
 [27]: https://www.gamedevmarket.net/asset/7souls-rpg-graphics-tiles-dungeon-1977/
 [29]: https://www.gamedevmarket.net/asset/7souls-rpg-graphics-tiles-cave-2853/
 [30]: https://www.gamedevmarket.net/asset/segel-2d-characters-bundle/
