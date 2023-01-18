@@ -40,9 +40,9 @@
 [10]: https://www.gamedevmarket.net/asset/rpg-worlds-grass-land/
 [12]: https://www.gamedevmarket.net/asset/winter-village-game-assets/
 [13]: https://www.gamedevmarket.net/asset/rpg-worlds-decorative-props/
-[14] https://www.gamedevmarket.net/asset/rpg-buildings-houses/
+[14]: https://www.gamedevmarket.net/asset/rpg-buildings-houses/
 [17]: https://www.gamedevmarket.net/asset/medieval-rpg-pack/
-[20]:https://www.gamedevmarket.net/asset/rpg-worlds-marshland/
+[20]: https://www.gamedevmarket.net/asset/rpg-worlds-marshland/
 [24]: https://www.gamedevmarket.net/asset/rpg-worlds-snowy-lands/
 [25]: https://www.gamedevmarket.net/asset/rpg-inventory-icons-v-1/
 [26]: https://www.gamedevmarket.net/asset/rpg-worlds-houses-and-interiors/
