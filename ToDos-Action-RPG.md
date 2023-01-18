@@ -25,7 +25,7 @@
 * Save tileset separately
 * Switch from World/Village scene to Cave scene
   * What happens to AudioPlayer, Camera, Player etc (Check Remote)
-* Read scene organisation again
+* Search: "godot scene changer demo"
 
 
 
