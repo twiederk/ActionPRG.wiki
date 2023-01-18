@@ -8,7 +8,7 @@
 | [10] | RPG Worlds Grassland                   | ![Screenshot](images/RPGWorldsGrassland.png)               | Tileset   |                             | NO      |
 | [12] | Winter Village Game Assets             | ![Screenshot](images/WinterVillageGameAssets.png)          | Tileset   |                             | NO      |
 | [13] | RPG Worlds Decorative Props            | ![Screenshot](images/RPGWorldsDecorativeProps.png)         | Tileset   |                             | NO      |
-| [14] | RPG Buildings Houses                   | ![Screenshot](images/RPGBuildingHouses.png)                | Tileset   |                             | NO      |
+| [14] | RPG Buildings Houses                   | ![Screenshot](images/RPGBuildingsHouses.png)               | Tileset   |                             | NO      |
 | [17] | Medieval RPG Pack                      | ![Screenshot](images/MedievalRPGPack.png)                  | Tileset   |                             | NO      |
 | [20] | RPG Worlds Marshland                   | ![Screenshot](images/RPGWorldsMarshland.png)               | Tileset   |                             | NO      |
 | [24] | RPG Worlds Snowy Lands                 | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
