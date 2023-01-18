@@ -10,7 +10,7 @@
 | [13] | RPG Worlds Decorative Props            | ![Screenshot](images/RPGWorldsDecorativeProps.png)         | Tileset   |                             | NO      |
 | [14] | RPG Buildings Houses                   | ![Screenshot](images/RPGBuildingHouses.png)                | Tileset   |                             | NO      |
 | [17] | Medieval RPG Pack                      | ![Screenshot](images/MedievalRPGPack.png)                  | Tileset   |                             | NO      |
-| [20] | RPG Worlds Marshland                   | ![Screenshot](images/PRGWorldsMarshland.png)               | Tileset   |                             | NO      |
+| [20] | RPG Worlds Marshland                   | ![Screenshot](images/RPGWorldsMarshland.png)               | Tileset   |                             | NO      |
 | [24] | RPG Worlds Snowy Lands                 | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
 | [26] | RPG Worlds Houses and Interiors        | ![Screenshot](images/RPGWorldsHousesAndInteriors.png)      | Tileset   |                             | NO      |
 | [27] | 7Soul's RPG Graphics - Dungeon Tileset | ![Screenshot](images/7SoulsRPGGraphicsDungeonTileset.png)  | Tileset   | Contains stairs             | YES     |
