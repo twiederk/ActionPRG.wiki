@@ -15,12 +15,19 @@
 
 
 # To-Dos
-* check assets for 2nd level
-* DoR?
 * Search: godot tilemap bitmask
 * 2x2 = 15 tiles
 * 3x3 (minimal) = 47 tiles
 * 3x3 = 256 tiles (needed for diagonals)
+* Create a Cave scene
+* Add tilemap node
+* Add tileset
+* Save tileset separately
+* Switch from World/Village scene to Cave scene
+  * What happens to AudioPlayer, Camera, Player etc (Check Remote)
+* Read scene organisation again
+
+
 
 # Know-How
 * [Godot TileMap Autotile Tutorial](https://www.youtube.com/watch?v=ZNExTqswbCY)
