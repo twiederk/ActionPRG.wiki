@@ -5,14 +5,14 @@
 |  [4] | Isometric Tiles                        | ![Screenshot](images/IsometricTiles.png)                   | Tileset   |                             | NO      |
 |  [8] | Pixel House & Furnies                  | ![Screenshot](images/PixelHouseAndFurnies.png)             | Tileset   |                             | NO      |
 |  [9] | Omega Modern Graphics Pack             | ![Screenshot](images/OmegaModernGraphicsPack.png)          | Tileset   |                             | NO      |
-| [10] | RPG Worlds Grassland                   | ![Screenshot](images/RPGWorldsGrassland.png)               | Tileset   |                             | NO      |
 | [12] | Winter Village Game Assets             | ![Screenshot](images/WinterVillageGameAssets.png)          | Tileset   |                             | NO      |
-| [13] | RPG Worlds Decorative Props            | ![Screenshot](images/RPGWorldsDecorativeProps.png)         | Tileset   |                             | NO      |
-| [14] | RPG Buildings Houses                   | ![Screenshot](images/RPGBuildingsHouses.png)               | Tileset   |                             | NO      |
 | [17] | Medieval RPG Pack                      | ![Screenshot](images/MedievalRPGPack.png)                  | Tileset   |                             | NO      |
-| [20] | RPG Worlds Marshland                   | ![Screenshot](images/RPGWorldsMarshland.png)               | Tileset   |                             | NO      |
-| [24] | RPG Worlds Snowy Lands                 | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
-| [26] | RPG Worlds Houses and Interiors        | ![Screenshot](images/RPGWorldsHousesAndInteriors.png)      | Tileset   |                             | NO      |
+| [14] | RPG Buildings Houses                   | ![Screenshot](images/RPGBuildingsHouses.png)               | Tileset   |                             | NO      |
+| [13] | RPG Worlds - Decorative Props          | ![Screenshot](images/RPGWorldsDecorativeProps.png)         | Tileset   |                             | NO      |
+| [10] | RPG Worlds - Grassland                 | ![Screenshot](images/RPGWorldsGrassland.png)               | Tileset   |                             | NO      |
+| [20] | RPG Worlds - Marshland                 | ![Screenshot](images/RPGWorldsMarshland.png)               | Tileset   |                             | NO      |
+| [24] | RPG Worlds - Snowy Lands               | ![Screenshot](images/RPGWorldsSnowyLands.png)              | Tileset   |                             | NO      |
+| [26] | RPG Worlds - Houses and Interiors      | ![Screenshot](images/RPGWorldsHousesAndInteriors.png)      | Tileset   |                             | NO      |
 | [27] | 7Soul's RPG Graphics - Dungeon Tileset | ![Screenshot](images/7SoulsRPGGraphicsDungeonTileset.png)  | Tileset   | Contains stairs             | YES     |
 | [29] | 7Soul's RPG Graphics - Cave Tileset    | ![Screenshot](images/7SoulsRPGGraphicsCaveTileset.png)     | Tileset   |                             | YES     |
 | [25] | RPG Inventory Icons V1                 | ![Screenshot](images/RPGInventoryIconsV1.png)              | Icons     | Detailed icons              | YES     |
