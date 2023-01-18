@@ -18,6 +18,9 @@
 * check assets for 2nd level
 * DoR?
 * Search: godot tilemap bitmask
+* 2x2 = 15 tiles
+* 3x3 (minimal) = 47 tiles
+* 3x3 = 256 tiles (needed for diagonals)
 
 # Know-How
 * [Godot TileMap Autotile Tutorial](https://www.youtube.com/watch?v=ZNExTqswbCY)
