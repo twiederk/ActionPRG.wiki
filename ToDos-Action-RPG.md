@@ -15,6 +15,12 @@
 
 
 # To-Dos
+* Fix Camera is not working anymore
+  * Start again to create village scene and always check the camera!!
+  * Extract World in separate scene
+  * Rename this scene to village
+  * Create Cave scene
+  * Switch from Village to Cave scene
 * Switch from World/Village scene to Cave scene
   * What happens to AudioPlayer, Camera, Player etc (Check Remote)
 * Search: godot tilemap bitmask
