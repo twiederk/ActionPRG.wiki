@@ -17,6 +17,7 @@
 # To-Dos
 * check assets for 2nd level
 * DoR?
+* Search: godot tilemap bitmask
 
 # Know-How
 [Godot TileMap Autotile Tutorial](https://www.youtube.com/watch?v=ZNExTqswbCY)
