@@ -12,7 +12,8 @@
 
 
 # To-Dos
-* Learn godot texture atlas (Search: godot texture atlas)
+* Give names to all Autotiles in tilemap
+* Put everthing in one TileSet Resource
 * Add single tile of plain floor to CaveFloorTileSet
 * Design Cave scene
   * Mockup
