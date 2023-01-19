@@ -12,8 +12,8 @@
 
 
 # To-Dos
+* Learn godot texture atlas (Search: godot texture atlas)
 * Add single tile of plain floor to CaveFloorTileSet
-* Learn godot texture atlas
 * Design Cave scene
   * Mockup
   * Walls
