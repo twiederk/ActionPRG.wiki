@@ -1,17 +1,13 @@
 # Requirements
 ## Business
 * [DONE] Switch from village to cave level
-* Add entry to cave (2nd level)
-  * black background
-  * cave level (tilemap, tileset, bats, treasure)
+* Add cave level
 * Add quit button to GameStartUI
 
 
 
 ## Technical
 * Find better solution for Item._ready: var player = get_node("/root/Main/World/YSort/Player")
-* Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
-* SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 
 
 
@@ -24,6 +20,7 @@
   * Bats
   * Treasure
 * Replace portal with cave entry to cave level
+* Set clear color to black to get black background for cave
 
 
 
@@ -41,4 +38,6 @@
 
 # Ideas
 * Add stairs in church to go down to crypt below church (2nd level)
+* Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
+* SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 
