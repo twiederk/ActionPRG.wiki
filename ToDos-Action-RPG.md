@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Switch from World/Village scene to Cave scene
-  * What happens to Camera, Player etc (Check Remote)
 * Search: godot tilemap bitmask
 * 2x2 = 15 tiles
 * 3x3 (minimal) = 47 tiles
