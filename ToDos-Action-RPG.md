@@ -16,6 +16,7 @@
 * Try to draw example with CaveTileSet
   * Add single tile of plain floor to CaveTileSet
   * Add Atlas for tiles of same category
+  * Rails should lead in another room
   * Bats
   * Treasure
 * Replace portal with cave entry to cave level
