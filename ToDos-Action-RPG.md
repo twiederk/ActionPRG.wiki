@@ -12,8 +12,8 @@
 
 
 # To-Dos
-* Read [Autotiling in Godot 3.0](https://michagamedev.wordpress.com/2018/02/24/181/)
-* Create Autotile for Wall
+* Add single tile of plain floor to CaveFloorTileSet
+* Learn godot texture atlas
 * Design Cave scene
   * Mockup
   * Walls
