@@ -12,12 +12,10 @@
 
 
 # To-Dos
-* Give names to all Autotiles in tilemap
-* Put everthing in one TileSet Resource
-* Add single tile of plain floor to CaveFloorTileSet
 * Design Cave scene
-  * Mockup
-  * Walls
+* Try to draw example with CaveTileSet
+  * Add single tile of plain floor to CaveTileSet
+  * Add Atlas for tiles of same category
   * Bats
   * Treasure
 * Replace portal with cave entry to cave level
