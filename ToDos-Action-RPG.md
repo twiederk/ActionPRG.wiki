@@ -1,9 +1,10 @@
 # Requirements
 ## Business
-* Add quit button to GameStartUI
-* Add stairs in church to go down to crypt below church (2nd level)
+* [DONE] Switch from village to cave level
+* Add entry to cave (2nd level)
   * black background
-  * dungeon tileset
+  * cave level (tilemap, tileset, bats, treasure)
+* Add quit button to GameStartUI
 
 
 
@@ -15,9 +16,14 @@
 
 
 # To-Dos
-* Create a Cave scene
-
-
+* Read [Autotiling in Godot 3.0](https://michagamedev.wordpress.com/2018/02/24/181/)
+* Create Autotile for Wall
+* Design Cave scene
+  * Mockup
+  * Walls
+  * Bats
+  * Treasure
+* Replace portal with cave entry to cave level
 
 
 
@@ -34,4 +40,5 @@
 
 
 # Ideas
+* Add stairs in church to go down to crypt below church (2nd level)
 
