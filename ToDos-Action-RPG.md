@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Switch from village to cave level
-* Add cave level
+* [DONE] Add cave level
 * Add quit button to GameStartUI
 
 
@@ -12,9 +12,7 @@
 
 
 # To-Dos
-* Bug: Player doesn't lose hit points in cave
-  * Signals: no_health, max_health_changed and health_changed are not connected to GUI and Player anymore
-* Add healing potion to cave
+* Improve tests for heal(), total_heal() and hurt() to check for emitted signals
 * Replace portal with cave entry to cave level
 
 
@@ -35,4 +33,7 @@
 * Add stairs in church to go down to crypt below church (2nd level)
 * Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
+* Allow bats to attack player on bridge in cave
+  * compare collision layer with healing well
+  * remove collision from tiles and add add static body instead (see on of the first videos of Action RPG)
 
