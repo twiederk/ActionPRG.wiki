@@ -12,8 +12,8 @@
 
 
 # To-Dos
-* Design Cave scene
-* Add healing potion to cave => Fix Item._ready: var player = get_node("/root/Main/Village/YSort/Player")
+* Bug: Player doesn't lose hit points in cave
+* Add healing potion to cave
 * Replace portal with cave entry to cave level
 
 
