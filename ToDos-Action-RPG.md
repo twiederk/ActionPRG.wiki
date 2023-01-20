@@ -13,6 +13,7 @@
 
 # To-Dos
 * Bug: Player doesn't lose hit points in cave
+  * Signals: no_health, max_health_changed and health_changed are not connected to GUI and Player anymore
 * Add healing potion to cave
 * Replace portal with cave entry to cave level
 
