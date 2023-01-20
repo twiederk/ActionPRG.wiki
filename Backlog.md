@@ -48,6 +48,8 @@
   * var2str, str2var
   * is_instance_valid
   * Vector.LEFT, Vector.RIGHT, Vector.UP, Vector.DOWN, Vector.ZERO
+  * Search: `godot csv reader/parser`
+  * [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
 * Read GDScript Basics
 * Review Godot code examples  
 * learn pixel art
