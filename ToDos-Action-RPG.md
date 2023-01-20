@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* Village is base level where the player can always return to.
-* Place player below portal
 
 
 # Know-How
