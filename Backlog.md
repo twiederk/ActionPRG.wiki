@@ -13,7 +13,7 @@
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
-* Village is base level where the player can always return to. Player node must be moved from one level to another. Village must be hidden instead of unload.
+* Village is base level where the player can always return to. Village must be hidden instead of unload. Player node must be moved from one level to another. 
 
 
 # Level Design
@@ -43,6 +43,8 @@
 * Create a list of Godot tips videos and name the tips in contained in the video
 * Rename project to Fuchsspiel
 * Is it possible to save SpriteFrame Resource as separte file?
+* Create one TileSet Resource for all Autotiles of Village
+* Fill walls of HouseTileSet with FloorTileSet
 
 
 # Learning
