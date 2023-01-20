@@ -13,10 +13,12 @@
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
-* Village is base level where the player can always return to. Village must be hidden instead of unload. Player node must be moved from one level to another. 
 
 
 # Level Design
+* Add more mine tunnels to cave
+* Replace portal with cave entry to cave level
+* Add stairs in church to go down to crypt below church (3rd level)
 * Display opened doors different from closed doors
 * provide 7 levels, playable in any order, some levels need special powers
 * create a castle the player must enter
@@ -61,5 +63,6 @@
 * learn pixel art
   * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
+  * Draw new monster together with kids
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
