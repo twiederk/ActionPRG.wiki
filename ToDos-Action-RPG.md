@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Rename goto_scene to goto_level
 * Bug: HealthUI isn't updated after restart
 * export project to create release
 * publish know-how to homepage
