@@ -11,7 +11,7 @@
 
 
 ## Technical
-* Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
+* [DONE] Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
 * SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 
 
@@ -19,7 +19,7 @@
 # To-Dos
 * export project to create release
 * publish know-how to homepage
-* DoR
+
 
 
 
