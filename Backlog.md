@@ -45,6 +45,7 @@
 * Is it possible to save SpriteFrame Resource as separte file?
 * Create one TileSet Resource for all Autotiles of Village
 * Fill walls of HouseTileSet with FloorTileSet
+* Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
 
 
 # Learning
