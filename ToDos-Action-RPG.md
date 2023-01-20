@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Switch back from cave to village (UF)
+* [DONE] Switch back from cave to village (UF)
 * [DONE] Allow bats to attack player on bridge in cave
 
 
