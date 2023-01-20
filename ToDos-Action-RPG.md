@@ -1,9 +1,6 @@
 # Requirements
 ## Business
 * Switch back from cave to village (UF)
-  * Village is base level where the player can always return to.
-  * Village must be hidden instead of unload.
-  * Player node must be moved from one level to another. 
 * [DONE] Allow bats to attack player on bridge in cave
 
 
@@ -15,8 +12,8 @@
 
 
 # To-Dos
-* Bug: HealthUI isn't updated after restart
-
+* Village is base level where the player can always return to.
+* Place player below portal
 
 
 # Know-How
