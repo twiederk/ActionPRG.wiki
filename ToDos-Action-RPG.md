@@ -18,8 +18,9 @@
 
 # To-Dos
 * export project to create release
+* publish know-how to homepage
 * DoR
-* sent Know-How links to OnlineKnowHowList project
+
 
 
 
