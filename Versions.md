@@ -1,4 +1,4 @@
-# Version 2.1.0 (20.01.2023
+# Version 2.1.0 (20.01.2023)
 * Added portal leading back from cave to village
 * Bats can fly across abyss while player can't
 * Fixed bug: Update UI when game restarts
