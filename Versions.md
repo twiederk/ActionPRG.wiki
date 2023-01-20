@@ -1,3 +1,10 @@
+# Version 2.0.0 (20.01.2023)
+* Added Cave scene (2nd level)
+* Created CaveTileset 
+* Added Portal scene
+* Added quit button
+
+
 # Version 1.17.0 (17.01.2023)
 * Added a least one point of damage
 * Added restart to game
