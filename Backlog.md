@@ -27,7 +27,8 @@
 
 
 # Technical
-* Is static Die.roll() a good solution?* Create script to export project to create release artifact
+* Is static Die.roll() a good solution?
+* Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
@@ -40,6 +41,7 @@
 * Godot and Intellij: Search for `godot intelliJ`
 * Create a list of Godot tips videos and name the tips in contained in the video
 * Rename project to Fuchsspiel
+* Is it possible to save SpriteFrame Resource as separte file?
 
 
 # Learning
