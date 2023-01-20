@@ -9,6 +9,9 @@
 
 # To-Dos
 * export project to create release
+* moved ideas to [backlog](https://github.com/twiederk/ActionPRG/wiki/Backlog)
+* sent Know-How links to OnlineKnowHowList project
+
 
 
 # Know-How
