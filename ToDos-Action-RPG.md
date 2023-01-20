@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Switch from village to cave level
 * [DONE] Add cave level
-* Add quit button to GameStartUI
+* [DONE] Add quit button to GameStartUI
 
 
 
