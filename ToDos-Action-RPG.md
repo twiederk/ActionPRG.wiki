@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Find better solution for Item._ready: var player = get_node("/root/Main/Village/YSort/Player")
+* [DONE] Find better solution for Item._ready: var player = get_node("/root/Main/Village/YSort/Player")
 
 
 
