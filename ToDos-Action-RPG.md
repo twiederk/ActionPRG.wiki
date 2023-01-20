@@ -23,9 +23,6 @@
 * [Godot Tutorial: How do I structure my project scenes? Main scene + global autoload](https://www.youtube.com/watch?v=a0UQ-t-vuzY)
 * [Autotiling in Godot 3.0](https://michagamedev.wordpress.com/2018/02/24/181/)
 * [New Tileset Editor in Godot 3.1: Preview and Tutorial](https://www.youtube.com/watch?v=F6VerW98gEc)
-* 2x2 = 15 tiles
-* 3x3 (minimal) = 47 tiles
-* 3x3 = 256 tiles (needed for diagonals)
 
 
 
@@ -38,3 +35,4 @@
   * remove collision from tiles and add add static body instead (see on of the first videos of Action RPG)
 * Switch back from cave to village
 * Add more mine tunnels to cave
+* Draw new monster together with kids
