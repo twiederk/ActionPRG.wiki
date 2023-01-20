@@ -16,10 +16,6 @@
 
 # To-Dos
 * Bug: HealthUI isn't updated after restart
-* export project to create release
-* publish know-how to homepage
-
-
 
 
 
