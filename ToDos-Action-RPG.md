@@ -36,4 +36,5 @@
 * Allow bats to attack player on bridge in cave
   * compare collision layer with healing well
   * remove collision from tiles and add add static body instead (see on of the first videos of Action RPG)
-
+* Switch back from cave to village
+* Add more mine tunnels to cave
