@@ -13,14 +13,8 @@
 
 # To-Dos
 * Design Cave scene
-* Try to draw example with CaveTileSet
-  * Add single tile of plain floor to CaveTileSet
-  * Add Atlas for tiles of same category
-  * Rails should lead in another room
-  * Bats
-  * Treasure
+* Add healing potion to cave => Fix Item._ready: var player = get_node("/root/Main/Village/YSort/Player")
 * Replace portal with cave entry to cave level
-* Set clear color to black to get black background for cave
 
 
 
