@@ -13,6 +13,9 @@
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
+* Already cleared levels should have no enemies and items anymore
+* Already visited levels should remove already killed enemies and collected items
+
 
 
 # Level Design
@@ -48,6 +51,8 @@
 * Create one TileSet Resource for all Autotiles of Village
 * Fill walls of HouseTileSet with FloorTileSet
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
+* Inflicted Damage should influnce knockback of bats
+
 
 
 # Learning
