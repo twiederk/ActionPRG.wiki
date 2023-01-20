@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* Improve tests for heal(), total_heal() and hurt() to check for emitted signals
-* Replace portal with cave entry to cave level
 
 
 
@@ -36,3 +34,4 @@
 * Switch back from cave to village
 * Add more mine tunnels to cave
 * Draw new monster together with kids
+* Replace portal with cave entry to cave level
