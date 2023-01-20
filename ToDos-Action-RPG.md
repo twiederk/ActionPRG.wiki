@@ -4,9 +4,7 @@
   * Village is base level where the player can always return to.
   * Village must be hidden instead of unload.
   * Player node must be moved from one level to another. 
-* Allow bats to attack player on bridge in cave
-  * compare collision layer with healing well
-  * remove collision from tiles and add add static body instead (see on of the first videos of Action RPG)
+* [DONE] Allow bats to attack player on bridge in cave
 
 
 
@@ -17,6 +15,7 @@
 
 
 # To-Dos
+* Bug: Restart button must use goto_scene to add scene properly to scene tree
 * export project to create release
 * publish know-how to homepage
 
