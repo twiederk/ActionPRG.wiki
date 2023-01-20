@@ -15,7 +15,7 @@
 
 
 # To-Dos
-* Bug: Restart button must use goto_scene to add scene properly to scene tree
+* Rename goto_scene to goto_level
 * Bug: HealthUI isn't updated after restart
 * export project to create release
 * publish know-how to homepage
