@@ -1,25 +1,29 @@
 # Requirements
 ## Business
+* Switch back from cave to village (UF)
+  * Village is base level where the player can always return to.
+  * Village must be hidden instead of unload.
+  * Player node must be moved from one level to another. 
+* Allow bats to attack player on bridge in cave
+  * compare collision layer with healing well
+  * remove collision from tiles and add add static body instead (see on of the first videos of Action RPG)
 
 
 
 ## Technical
+* Replace PlayerStats._key_copper, _key_gold variables with array or dictionary
+* SwordHitBox should not contain knockback_vector and get_damage. Also replace knockback_factor with some kind of weight from EnemieResource when knockback_vector is refactored.
 
 
 
 # To-Dos
 * export project to create release
-* moved ideas to [backlog](https://github.com/twiederk/ActionPRG/wiki/Backlog)
+* DoR
 * sent Know-How links to OnlineKnowHowList project
 
 
 
 # Know-How
-* [Godot TileMap Autotile Tutorial](https://www.youtube.com/watch?v=ZNExTqswbCY)
-* [Godot 3.2 Tutorial - Autotiles (2x2 and 3x3 Minimal)](https://www.youtube.com/watch?v=ZDghWCd_1k8)
-* [Godot Tutorial: How do I structure my project scenes? Main scene + global autoload](https://www.youtube.com/watch?v=a0UQ-t-vuzY)
-* [Autotiling in Godot 3.0](https://michagamedev.wordpress.com/2018/02/24/181/)
-* [New Tileset Editor in Godot 3.1: Preview and Tutorial](https://www.youtube.com/watch?v=F6VerW98gEc)
 
 
 
