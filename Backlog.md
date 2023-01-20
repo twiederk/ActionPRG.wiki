@@ -13,6 +13,7 @@
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
+* Village is base level where the player can always return to. Player node must be moved from one level to another. Village must be hidden instead of unload.
 
 
 # Level Design
