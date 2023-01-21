@@ -1,16 +1,20 @@
-# User Feedback
-* Allow to enter lorry and drive around (UF)
 * The portal is to small and hard to collide with (UF)
 * Fix layout of HealthUI (UF)
+* Already visited levels should remove already killed enemies and collected items
+* check randomize
+
+_!!!Add new feature at the top of lists!!!_
+
+# User Feedback
+* Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
 
 
-
-
-
-
 # Game Design
+* Support critical hit => show red hit animation
+* Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
+* Add quests like: Bring me an item from the cave.
 * Add level completed GUI (display number of killed bats, display number of collected items)
 * Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * Add level up (increase hit points, increase size of hit box)
@@ -21,15 +25,11 @@
 * Add lighting to tilemap
 * Add pick up sound for gems
 * Already cleared levels should have no enemies and items anymore
-* Already visited levels should remove already killed enemies and collected items
-* Support critical hit => show red hit animation
-* Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
-* Add quests like: Bring me an item from the cave.
-
-
+* Inflicted Damage should influnce knockback of bats
 
 
 # Level Design
+* Add graphics created by kids to game (christmas tree, bat with crown, flower)
 * Add more mine tunnels to cave
 * Replace portal with cave entry to cave level
 * Add stairs in church to go down to crypt below church (3rd level)
@@ -44,7 +44,6 @@
 
 
 # Technical
-* check randomize
 * Is static Die.roll() a good solution?
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
@@ -63,7 +62,6 @@
 * Create one TileSet Resource for all Autotiles of Village
 * Fill walls of HouseTileSet with FloorTileSet
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
-* Inflicted Damage should influnce knockback of bats
 
 
 
