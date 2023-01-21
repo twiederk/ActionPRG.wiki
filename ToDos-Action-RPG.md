@@ -1,14 +1,18 @@
 # Requirements
 ## Business
+* The portal is to small and hard to collide with (UF)
+* Fix layout of HealthUI (UF)
+* Already visited levels should remove already killed enemies and collected items (UF)
 
 
 
 ## Technical
+* check randomize
 
 
 
 # To-Dos
-
+* DoR
 
 
 # Know-How
