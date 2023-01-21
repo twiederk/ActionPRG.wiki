@@ -3,6 +3,8 @@
 * [DONE] The portal is to small and hard to collide with (UF)
 * Fix layout of HealthUI (UF)
 * Already visited levels should remove already killed enemies and collected items (UF)
+  * Speichere NodePath von Monster, items, geöffnete Truhen in Liste.
+  * Diese Liste beim erneuten laden des Level durchgehen und alle nodes löschen.
 
 
 
