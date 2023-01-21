@@ -8,8 +8,11 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Already cleared levels should have no enemies and items anymore
+* Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
+* Boss monster should drop treasure
 * Add quests like: Bring me an item from the cave.
 * Add level completed GUI (display number of killed bats, display number of collected items)
 * Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
@@ -20,9 +23,6 @@ _!!!Add new feature at the top of lists!!!_
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
-* Already cleared levels should have no enemies and items anymore
-* Inflicted Damage should influnce knockback of bats
-* Boss monster should drop treasure
 
 
 # Level Design
