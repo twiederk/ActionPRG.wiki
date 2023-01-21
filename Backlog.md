@@ -1,5 +1,6 @@
 _!!!Add new feature at the top of lists!!!_
 
+
 # User Feedback
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -21,6 +22,7 @@ _!!!Add new feature at the top of lists!!!_
 * Add pick up sound for gems
 * Already cleared levels should have no enemies and items anymore
 * Inflicted Damage should influnce knockback of bats
+* Boss monster should drop treasure
 
 
 # Level Design
@@ -57,7 +59,7 @@ _!!!Add new feature at the top of lists!!!_
 * Create one TileSet Resource for all Autotiles of Village
 * Fill walls of HouseTileSet with FloorTileSet
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
-
+* Do we still need Camera and RemoteTransform2D solution?
 
 
 # Learning
