@@ -1,5 +1,5 @@
 # User Feedback
-* * Allow to enter lorry and drive around (UF)
+* Allow to enter lorry and drive around (UF)
 * The portal is to small and hard to collide with (UF)
 * Fix layout of HealthUI (UF)
 * Add more items to collect (UF)
