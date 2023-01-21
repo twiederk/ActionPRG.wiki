@@ -7,12 +7,11 @@
 
 
 ## Technical
-* check randomize
 
 
 
 # To-Dos
-* DoR
+
 
 
 # Know-How
