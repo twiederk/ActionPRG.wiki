@@ -1,6 +1,13 @@
 # User Feedback
+* * Allow to enter lorry and drive around (UF)
+* The portal is to small and hard to collide with (UF)
+* Fix layout of HealthUI (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
+
+
+
+
 
 
 # Game Design
@@ -15,6 +22,10 @@
 * Add pick up sound for gems
 * Already cleared levels should have no enemies and items anymore
 * Already visited levels should remove already killed enemies and collected items
+* Support critical hit => show red hit animation
+* Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
+* Add quests like: Bring me an item from the cave.
+
 
 
 
@@ -33,6 +44,7 @@
 
 
 # Technical
+* check randomize
 * Is static Die.roll() a good solution?
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
