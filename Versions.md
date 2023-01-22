@@ -1,3 +1,8 @@
+# Version 2.2.0 (22.01.2023)
+* Added Levelstats to store visited items, bats, treasure chests and doors
+* Added HealthUI to displays up to 20 hit points in two rows
+
+
 # Version 2.1.0 (20.01.2023)
 * Added portal leading back from cave to village
 * Bats can fly across abyss while player can't
