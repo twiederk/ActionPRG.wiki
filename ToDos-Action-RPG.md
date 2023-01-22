@@ -2,9 +2,7 @@
 ## Business
 * [DONE] The portal is to small and hard to collide with (UF)
 * [DONE] Fix layout of HealthUI (UF)
-* Already visited levels should remove already killed enemies and collected items (UF)
-  * Speichere NodePath von Monster, items, geöffnete Truhen und Türen in Liste.
-  * Diese Liste beim erneuten laden des Level durchgehen und alle nodes löschen.
+* [DONE] Already visited levels should remove already killed enemies and collected items (UF)
 
 
 
@@ -13,7 +11,7 @@
 
 
 # To-Dos
-* Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
+
 
 
 # Know-How
@@ -22,3 +20,4 @@
 
 
 # Ideas
+* Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
