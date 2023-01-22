@@ -8,7 +8,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Already cleared levels should have no enemies and items anymore
 * Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
@@ -41,6 +40,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
 * Is static Die.roll() a good solution?
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
