@@ -13,7 +13,7 @@
 
 
 # To-Dos
-
+* Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
 
 
 # Know-How
