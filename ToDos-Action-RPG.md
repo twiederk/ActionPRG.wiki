@@ -20,3 +20,4 @@
 
 
 # Ideas
+* Understand IgnoreBits for tilesets and uses them in cave tileset
