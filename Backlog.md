@@ -38,6 +38,8 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Understand IgnoreBits for tilesets and uses them in cave tileset
+* Use village tileset for all tilemaps of village
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
