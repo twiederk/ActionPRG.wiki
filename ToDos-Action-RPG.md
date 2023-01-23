@@ -3,7 +3,7 @@
 * Add pause game
 * Add a new Monster
 * Add graphics created by kids to game (christmas tree, bat with crown, flower)
-* Fix Restart game
+* [DONE] Fix Restart game
 
 
 
