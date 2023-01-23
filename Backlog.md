@@ -16,21 +16,19 @@ _!!!Add new feature at the top of lists!!!_
 * Add level completed GUI (display number of killed bats, display number of collected items)
 * Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * Add level up (increase hit points, increase size of hit box)
-* Add background music
 * Add duration to strength potion so it is limited in time
 * Add fog of war
 * Add pause game
 * Add lighting to tilemap
 * Add pick up sound for gems
+* Add a new Monster
 
 
 # Level Design
 * Add graphics created by kids to game (christmas tree, bat with crown, flower)
 * Add more mine tunnels to cave
-* Replace portal with cave entry to cave level
 * Add stairs in church to go down to crypt below church (3rd level)
 * Display opened doors different from closed doors
-* provide 7 levels, playable in any order, some levels need special powers
 * create a castle the player must enter
 * add a river with bridge
 * doors/chests could require more than one key
@@ -40,8 +38,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
-* Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
-* Is static Die.roll() a good solution?
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
@@ -54,9 +50,6 @@ _!!!Add new feature at the top of lists!!!_
 * Migrate to Godot 4
 * Godot and Intellij: Search for `godot intelliJ`
 * Create a list of Godot tips videos and name the tips in contained in the video
-* Rename project to Fuchsspiel
-* Is it possible to save SpriteFrame Resource as separte file?
-* Create one TileSet Resource for all Autotiles of Village
 * Fill walls of HouseTileSet with FloorTileSet
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
 * Do we still need Camera and RemoteTransform2D solution?
