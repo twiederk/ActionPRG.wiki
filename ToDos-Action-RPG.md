@@ -3,12 +3,13 @@
 * Add pause game
 * Add a new Monster
 * Add graphics created by kids to game (christmas tree, bat with crown, flower)
+* Fix Restart game
 
 
 
 ## Technical
 * Fill walls of HouseTileSet with FloorTileSet
-* Add pick up sound for gems
+* [DONE] Add pick up sound for gems
 
 
 
