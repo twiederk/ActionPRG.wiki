@@ -1,6 +1,5 @@
 _!!!Add new feature at the top of lists!!!_
 
-
 # User Feedback
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -18,14 +17,10 @@ _!!!Add new feature at the top of lists!!!_
 * Add level up (increase hit points, increase size of hit box)
 * Add duration to strength potion so it is limited in time
 * Add fog of war
-* Add pause game
 * Add lighting to tilemap
-* Add pick up sound for gems
-* Add a new Monster
 
 
 # Level Design
-* Add graphics created by kids to game (christmas tree, bat with crown, flower)
 * Add more mine tunnels to cave
 * Add stairs in church to go down to crypt below church (3rd level)
 * Display opened doors different from closed doors
@@ -52,7 +47,6 @@ _!!!Add new feature at the top of lists!!!_
 * Migrate to Godot 4
 * Godot and Intellij: Search for `godot intelliJ`
 * Create a list of Godot tips videos and name the tips in contained in the video
-* Fill walls of HouseTileSet with FloorTileSet
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
 * Do we still need Camera and RemoteTransform2D solution?
 
