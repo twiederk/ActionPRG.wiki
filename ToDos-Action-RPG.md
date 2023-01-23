@@ -7,7 +7,7 @@
 
 ## Technical
 * [DONE] Try yield(yield_frames(1), YIELD) instead of Camera2D._physics_process
-* Create one TileSet Resource for all Autotiles of Village
+* [DONE] Create one TileSet Resource for all Autotiles of Village
 
 
 
@@ -21,3 +21,4 @@
 
 # Ideas
 * Understand IgnoreBits for tilesets and uses them in cave tileset
+* Use village tileset for all tilemaps of village
