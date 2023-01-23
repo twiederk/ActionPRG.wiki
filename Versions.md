@@ -1,3 +1,9 @@
+# Version 2.3.0 (23.01.2023)
+* Added cave entry to village
+* Added background music
+* Created Village tileset
+
+
 # Version 2.2.0 (22.01.2023)
 * Added Levelstats to store visited items, bats, treasure chests and doors
 * Added HealthUI to displays up to 20 hit points in two rows
