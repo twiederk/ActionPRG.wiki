@@ -13,8 +13,7 @@
 
 
 # To-Dos
-* Publish release at Github
-* Ask Frank, Mischa, Markus, Enrico for Feedback
+
 
 
 # Know-How
@@ -22,3 +21,5 @@
 
 
 # Ideas
+* Publish release at Github
+* Ask Frank, Mischa, Markus, Enrico for Feedback
