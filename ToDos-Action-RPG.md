@@ -1,8 +1,8 @@
 # Requirements
 ## Business
-* Remove background music (UF)
 * Add a new Monster
 * Add graphics created by kids to game (christmas tree, bat with crown, flower)
+* [DONE] Remove background music (UF)
 * [DONE] Add pause game
 * [DONE] Fix Restart game
 
