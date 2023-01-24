@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* Remove background music (UF)
 * Add a new Monster
 * Add graphics created by kids to game (christmas tree, bat with crown, flower)
 * [DONE] Add pause game
@@ -14,6 +15,12 @@
 
 
 # To-Dos
+* [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
+  * Exercise draw base shapes
+  * Exercise draw tree
+  * Exercise create palette
+* Draw new monster together with kids
+
 
 
 
