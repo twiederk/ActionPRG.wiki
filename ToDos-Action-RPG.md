@@ -32,3 +32,4 @@
 * Publish release at Github
 * Ask Frank, Mischa, Markus, Enrico for Feedback
 * Add load and save game
+* Trap: When player triggers the trap an arrow is shot
