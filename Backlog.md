@@ -30,6 +30,7 @@ _!!!Add new feature at the top of lists!!!_
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
+  * Draw new monster together with kids
 
 
 # Technical
@@ -49,6 +50,7 @@ _!!!Add new feature at the top of lists!!!_
 * Create a list of Godot tips videos and name the tips in contained in the video
 * Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
 * Do we still need Camera and RemoteTransform2D solution?
+* continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
 
 # Learning
@@ -59,11 +61,6 @@ _!!!Add new feature at the top of lists!!!_
   * Vector.LEFT, Vector.RIGHT, Vector.UP, Vector.DOWN, Vector.ZERO
   * Search: `godot csv reader/parser`
   * [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
-* Read [GDScript Basics](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
-* Review Godot code examples  
 * learn pixel art
-  * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
-  * Draw new monster together with kids
-* continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
