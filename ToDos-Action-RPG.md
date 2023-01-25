@@ -15,6 +15,9 @@
 
 
 # To-Dos
+* Display Shadow
+* Wyvern must fly above the ground (expand sprite)
+* Extend Hitbox
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * Exercise draw base shapes
   * Exercise draw tree
