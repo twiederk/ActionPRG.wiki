@@ -24,7 +24,7 @@
 |hitbox_position  | use flying_altitude | Vector2 | (0, -14) | (3, -19) |
 |hitbox_radius    | use texture_size    | float   | r: 4     | r: 15    |
 |hurtbox_position | use flying_altitude | Vector2 | (0, -13) | (0, -25) | 
-|hurtbox_size     | use texture_size    |         | r: 7, h: 6 | r: 7, h 6|
+|hurtbox_size     | use texture_size    |         | r: 7, h: 6 | r: 15, h 6|
 |collision_position | use texture_size  | Vector2 | (0, 0)   | (0, 0) |
 |collision_size   | use texture_size    | float   | r: 4,12  | r: 4,12 |
 |health_bar_rect  | use flying_altitude + texture_size | Vector2 | (-9, -27) | (-9, -50) |
