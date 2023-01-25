@@ -26,11 +26,11 @@
 |hurtbox_position | use flying_altitude | Vector2 | (0, -13)   | (3, -19) | 
 |hurtbox_size     | use texture_size    |         | r: 7, h: 6 | r: 15, h 6|
 |collision_position | use texture_size  | Vector2 | (0, 0)     | (0, 0) |
-|collision_size   | use texture_size    | float   | r: 4,12    | r: 4,12 |
+|collision_radius | use texture_size    | float   | r: 4,12    | r: 10 |
 |health_bar_rect  | use flying_altitude + texture_size | Vector2 | (-9, -27) | (-9, -50) |
 |name_label_position | use flying_altitude + texture_size | Vector 2 | (-50, -38) | (-50, -60) |
 |soft_collision_position | use texture_size | Vector 2 | (0, 0) | (0, 0) |
-|soft_collision_size | use texture_size | float | r: 5 | r: 5 | 
+|soft_collision_radius | use texture_size | float | r: 5 | r: 10 | 
 
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * Exercise draw base shapes
