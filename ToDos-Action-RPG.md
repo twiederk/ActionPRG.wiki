@@ -25,7 +25,19 @@
 
 
 # Know-How
+1. Draw basic shapes in black to create silhouette of creature
+1. Carve out basic shapes to get more details
+1. Use negative space to check proportions of image
+1. Create color palette
+   1. Use only a few color, maybe three
+   1. Create lighter, normal and darker color for each color
+1. Draw colors on the silhouette
 
+
+* Color palette
+  * Use Hue to get warmer and cooler color
+  * Use Saturation to get brighter or more grey colors
+  * Use Value to get ligher ord darker colors
 
 
 # Ideas
