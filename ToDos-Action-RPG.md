@@ -49,8 +49,16 @@
     * Tail
     * Base
     * Far Wing
-  * Shift to extend selection
+  * Press Shift to extend selection
   * Add pixels to the new layers, so the creature doesn't break by moving parts around, mostly on the Base layer
+  * Flip wings
+    * Close Wing, same with Far Wing which flips the creature back again
+      * Select wing
+      * Cut (Ctrl + X)
+      * Sprite -> Rotate Canvas -> Flip Horizontally
+      * Paste (Ctrl + Y)
+      * Rotate wing by 180°
+      * Move wing in proper position
 
 
 
