@@ -32,6 +32,7 @@
    1. Use only a few color, maybe three
    1. Create lighter, normal and darker color for each color
 1. Draw colors on the silhouette
+1. (Draw the hightlights where the light hits the creature)
 
 
 * Color palette
