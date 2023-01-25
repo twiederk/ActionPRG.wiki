@@ -40,6 +40,8 @@
   * Use Value to get ligher ord darker colors
 
 * Flying bird animation
+  * Lesson [Bonus Lecture: Layers and a Flying Animation in Aseprite](https://heartbeast-gamedev-school.teachable.com/courses/85113/lectures/1230163)
+    * Animation starts at 15:30
   * Layers
     * Close Wing
     * Close Claw
