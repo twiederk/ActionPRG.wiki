@@ -21,8 +21,8 @@
 |texture          |$Sprite.texture      | Texture | 80 x 16    | 240 x 48 | = texture  |
 |shadow           |$ShadowSprite.texture| Texture | Small      | Large    | = shadow   |
 |center           |$Sprite.position     | Vector2 | (0, -12)   | (3, -19) | = center   |
-|hitbox_position  |$Hitbox.position     | Vector2 | (0, -12)   | (3, -19) | = center   |
-|hitbox_radius    |$Hitbox.set_radius   | float   | r: 4       | r: 15    |
+|hitbox_position  |$Hitbox.set_position | Vector2 | (0, -12)   | (3, -19) | = center   |
+|hitbox_radius    |$Hitbox.set_radius   | float   | r: 4       | r: 6    | = abs(center.y / 3) |
 |hurtbox_position |$Hurtbox.position    | Vector2 | (0, -13)   | (3, -19) | 
 |hurtbox_size     |$Hurtbox.set_radius  | Vector2 | r: 7, h: 6 | r: 15, h:6 |
 |collision_radius |$Collision.set_radius| float   | r: 4,12    | r: 10    |
