@@ -18,11 +18,11 @@
 
 |Resource Property|Scene Property       | Type    |Bat       | Wyvern   |
 |-----------------|---------------------|---------|----------|----------|
-|texture          |$Sprite.texture      | Texture | 80 x 24<br>80 x 16  | 240 x 48 |
+|texture          |$Sprite.texture      | Texture | 80 x 16  | 240 x 48 |
 |flying_altitude  |$Sprite.position     | Vector2 | (0, -12) | (0, -24) |
-|shadow_sprite    |$ShadowSprite.texture| Texture | SmallShadow | LargeShadow |
+|shadow_sprite    |$ShadowSprite.texture| Texture | Small    | Large    |
 |hitbox_position  | use flying_altitude | Vector2 | (0, -14) | (0, -26) |
-|hitbox_size      | use texture_size    | float   | r: 4,12  | r: 11, h: 14 |
+|hitbox_radius    | use texture_size    | float   | r: 4     | r: 15    |
 |hurtbox_position | use flying_altitude | Vector2 | (0, -13) | (0, -25) | 
 |hurtbox_size     | use texture_size    |         | r: 7, h: 6 | r: 7, h 6|
 |collision_position | use texture_size  | Vector2 | (0, 0)   | (0, 0) |
