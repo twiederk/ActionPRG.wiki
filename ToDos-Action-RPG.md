@@ -16,6 +16,12 @@
 
 # To-Dos
 * Display Shadow
+* Use editable children and duplicate
+  * pro: see proper texture
+  * con: edit children
+* Use Resource and code
+  * pro: no edit children
+  * con: wrong texture
 * Wyvern must fly above the ground (expand sprite) or use a hovering_size (fly_height) and remove ground from bats?
 * changed for Wyvern
   * Sprite: Position
