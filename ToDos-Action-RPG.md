@@ -16,12 +16,12 @@
 
 # To-Dos
 
-|Resource Property|Scene Property       | Type    |Bat         | Wyvern   | Formula |
-|-----------------|---------------------|---------|------------|----------|---------|
-|texture          |$Sprite.texture      | Texture | 80 x 16    | 240 x 48 |
-|center           |$Sprite.position     | Vector2 | (0, -12)   | (0, -24) |
-|shadow_sprite    |$ShadowSprite.texture| Texture | Small      | Large    |
-|hitbox_position  |$Hitbox.position     | Vector2 | (0, -14)   | (3, -19) | 
+|Resource Property|Scene Property       | Type    |Bat         | Wyvern   | Formula    |
+|-----------------|---------------------|---------|------------|----------|------------|
+|texture          |$Sprite.texture      | Texture | 80 x 16    | 240 x 48 | = texture  |
+|shadow           |$ShadowSprite.texture| Texture | Small      | Large    | = shadow   |
+|center           |$Sprite.position     | Vector2 | (0, -12)   | (3, -19) | = center   |
+|hitbox_position  |$Hitbox.position     | Vector2 | (0, -12)   | (3, -19) | = center   |
 |hitbox_radius    |$Hitbox.set_radius   | float   | r: 4       | r: 15    |
 |hurtbox_position |$Hurtbox.position    | Vector2 | (0, -13)   | (3, -19) | 
 |hurtbox_size     |$Hurtbox.set_radius  | Vector2 | r: 7, h: 6 | r: 15, h:6 |
