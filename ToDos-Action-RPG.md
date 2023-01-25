@@ -16,9 +16,9 @@
 
 # To-Dos
 
-|Resource Property|Scene Property       | Type    |Bat       | Wyvern |
-|-----------------|---------------------|---------|----------|--------|
-|texture          |$Sprite.texture      | Texture |
+|Resource Property|Scene Property       | Type    |Bat       | Wyvern   |
+|-----------------|---------------------|---------|----------|----------|
+|texture          |$Sprite.texture      | Texture | 80 x 24<br>80 x 16  | 240 x 48 |
 |flying_altitude  |$Sprite.position     | Vector2 | (0, -12) |
 |shadow_sprite    |$ShadowSprite.texture| Texture | SmallShadow | LargeShadow |
 |hitbox_size      | use texture_size
