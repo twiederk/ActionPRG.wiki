@@ -34,11 +34,22 @@
 1. Draw colors on the silhouette
 1. (Draw the hightlights where the light hits the creature)
 
-
 * Color palette
   * Use Hue to get warmer and cooler color
   * Use Saturation to get brighter or more grey colors
   * Use Value to get ligher ord darker colors
+
+* Flying bird animation
+  * Layers
+    * Close Wing
+    * Close Claw
+    * Head
+    * Tail
+    * Base
+    * Far Wing
+  * Shift to extend selection
+  * Add pixels to the new layers, so the creature doesn't break by moving parts around, mostly on the Base layer
+
 
 
 # Ideas
