@@ -24,8 +24,8 @@
 |hitbox_position  |$Hitbox.set_position | Vector2 | (0, -12)   | (3, -19) | = center   |
 |hitbox_radius    |$Hitbox.set_radius   | float   | r: 12      | r: 19    | = abs(center.y) |
 |hurtbox_position |$Hurtbox.set_position| Vector2 | (0, -12)   | (3, -19) | = center   |
-|hurtbox_size     |$Hurtbox.set_radius  | Vector2 | r: 7, h: 6 | r: 15, h:6 |
-|collision_radius |$Collision.set_radius| float   | r: 4,12    | r: 10    |
+|hurtbox_size     |$Hurtbox.set_radius  | Vector2 | r: 12      | r: 19    | = abs(center.y) |
+|collision_radius |$Collision.shape.radius| float   | r: 5       | r: 10    | = abs(center.y / 2) |
 |health_bar_rect  |$HealthBar.set_position| Vector2 | (-9, -27) | (-9, -50) |
 |name_label_position | $NameLabel_set_position | Vector 2 | (-50, -38) | (-50, -60) |
 |soft_collision_radius | $SoftCollision.set_radius | float | r: 5 | r: 10 | 
