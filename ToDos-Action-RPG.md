@@ -45,3 +45,4 @@
 * Ask Frank, Mischa, Markus, Enrico for Feedback
 * Add load and save game
 * Trap: When player triggers the trap an arrow is shot
+* Structure images in Assests/Graphics directory
