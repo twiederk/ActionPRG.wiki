@@ -16,8 +16,16 @@
 
 # To-Dos
 * Display Shadow
-* Wyvern must fly above the ground (expand sprite)
-* Extend Hitbox
+* Wyvern must fly above the ground (expand sprite) or use a hovering_size (fly_height) and remove ground from bats?
+* changed for Wyvern
+  * Sprite: Position
+  * Shadow Sprite: Large Shadow
+  * Hitbox - Collision Shape: Size and Position
+  * Hurtbox - Collision Shape: Size and Position
+  * Collision Shape: Size
+  * SoftCollision - Collision Shape: Size
+  * HealthBar: Position
+  * NameLabel: Position
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * Exercise draw base shapes
   * Exercise draw tree
