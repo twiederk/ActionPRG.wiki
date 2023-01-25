@@ -16,21 +16,19 @@
 
 # To-Dos
 
-|Resource Property|Scene Property       | Type    |Bat         | Wyvern   |
-|-----------------|---------------------|---------|------------|----------|
+|Resource Property|Scene Property       | Type    |Bat         | Wyvern   | Formula |
+|-----------------|---------------------|---------|------------|----------|---------|
 |texture          |$Sprite.texture      | Texture | 80 x 16    | 240 x 48 |
 |flying_altitude  |$Sprite.position     | Vector2 | (0, -12)   | (0, -24) |
 |shadow_sprite    |$ShadowSprite.texture| Texture | Small      | Large    |
-|hitbox_position  | use flying_altitude | Vector2 | (0, -14)   | (3, -19) |
-|hitbox_radius    | use texture_size    | float   | r: 4       | r: 15    |
-|hurtbox_position | use flying_altitude | Vector2 | (0, -13)   | (3, -19) | 
-|hurtbox_size     | use texture_size    |         | r: 7, h: 6 | r: 15, h 6|
-|collision_position | use texture_size  | Vector2 | (0, 0)     | (0, 0) |
-|collision_radius | use texture_size    | float   | r: 4,12    | r: 10 |
-|health_bar_rect  | use flying_altitude + texture_size | Vector2 | (-9, -27) | (-9, -50) |
-|name_label_position | use flying_altitude + texture_size | Vector 2 | (-50, -38) | (-50, -60) |
-|soft_collision_position | use texture_size | Vector 2 | (0, 0) | (0, 0) |
-|soft_collision_radius | use texture_size | float | r: 5 | r: 10 | 
+|hitbox_position  |$Hitbox.position     | Vector2 | (0, -14)   | (3, -19) | use flying_altitude
+|hitbox_radius    |$Hitbox.set_radius   | float   | r: 4       | r: 15    |
+|hurtbox_position |$Hurtbox.position    | Vector2 | (0, -13)   | (3, -19) | 
+|hurtbox_size     |$Hurtbox.set_radius  | Vector2 | r: 7, h: 6 | r: 15, h:6 |
+|collision_radius |$Collision.set_radius| float   | r: 4,12    | r: 10    |
+|health_bar_rect  |$HealthBar.set_position| Vector2 | (-9, -27) | (-9, -50) |
+|name_label_position | $NameLabel_set_position | Vector 2 | (-50, -38) | (-50, -60) |
+|soft_collision_radius | $SoftCollision.set_radius | float | r: 5 | r: 10 | 
 
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * Exercise draw base shapes
