@@ -15,21 +15,21 @@
 
 
 # To-Dos
-* changed for Wyvern
-  * Sprite: Position
-    * name:  => 
-|Resource Property|Scene Property       | Type    |Bat      | Wyvern |
-|-----------------|---------------------|---------|---------|--------|
-|flying_altitude  |$Sprite.position     | Vector2 |(0, -12) |
-|shadow_sprite    |$ShadowSprite.texture|
 
-  * Shadow Sprite: Large Shadow
-  * Hitbox - Collision Shape: Size and Position
-  * Hurtbox - Collision Shape: Size and Position
-  * Collision Shape: Size
-  * SoftCollision - Collision Shape: Size
-  * HealthBar: Position
-  * NameLabel: Position
+|Resource Property|Scene Property       | Type    |Bat       | Wyvern |
+|-----------------|---------------------|---------|----------|--------|
+|texture          |$Sprite.texture      | Texture |
+|flying_altitude  |$Sprite.position     | Vector2 | (0, -12) |
+|shadow_sprite    |$ShadowSprite.texture| Texture | SmallShadow | LargeShadow |
+|hitbox_size      | use texture_size
+|hitbox_position  | use flying_altitude
+|hurtbox_size     | use texture_size
+|hurtbox_position | use flying_altitude
+|collision_size   | use texture_size
+|health_bar_position | use flying_altitude + texture_size
+|name_label_position | use flying_altitude + texture_size
+|soft_collision_size | use texture_size 
+
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
   * Exercise draw base shapes
   * Exercise draw tree
