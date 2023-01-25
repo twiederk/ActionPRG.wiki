@@ -15,16 +15,14 @@
 
 
 # To-Dos
-* Display Shadow
-* Use editable children and duplicate
-  * pro: see proper texture
-  * con: edit children
-* Use Resource and code
-  * pro: no edit children
-  * con: wrong texture
-* Wyvern must fly above the ground (expand sprite) or use a hovering_size (fly_height) and remove ground from bats?
 * changed for Wyvern
   * Sprite: Position
+    * name:  => 
+|Resource Property|Scene Property       | Type    |Bat      | Wyvern |
+|-----------------|---------------------|---------|---------|--------|
+|flying_altitude  |$Sprite.position     | Vector2 |(0, -12) |
+|shadow_sprite    |$ShadowSprite.texture|
+
   * Shadow Sprite: Large Shadow
   * Hitbox - Collision Shape: Size and Position
   * Hurtbox - Collision Shape: Size and Position
