@@ -16,6 +16,9 @@
 
 # To-Dos
 * Add proper sound to red flower
+* Health bar is a few pixels to low
+* boss name is overlapped by health bar
+* Blue dragon must attack player earlier
 
 
 
