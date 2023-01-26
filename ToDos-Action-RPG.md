@@ -2,7 +2,7 @@
 ## Business
 * Add graphics created by kids to game
   * [DONE] christmas tree
-  * flower
+  * [DONE] flower
   * brown dragon
 
 
@@ -16,6 +16,9 @@
 
 
 # To-Dos
+* Place red flower in village
+* Add proper sound to red flower
+* Change type of ItemResource.pickup_sfx from String to Resource
 
 
 
