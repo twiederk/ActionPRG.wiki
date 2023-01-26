@@ -30,4 +30,5 @@
 # Ideas
 * Change type of ItemResource.pickup_sfx from String to Resource
 * Improve texture of christmas tree, door, healing well and red flower
+* Player should pick up crystals in cave (UF)
 
