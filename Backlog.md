@@ -1,5 +1,6 @@
 _!!!Add new feature at the top of lists!!!_
 
+
 # User Feedback
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -7,9 +8,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Add graphics created by kids to game (christmas tree, bat with crown, flower, brown dragon)
 * Add load and save game
-* Trap: When player triggers the trap an arrow is shot
 * Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
@@ -24,6 +23,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
+* Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
 * Add stairs in church to go down to crypt below church (3rd level)
 * Display opened doors different from closed doors
@@ -33,22 +33,17 @@ _!!!Add new feature at the top of lists!!!_
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
-  * Draw new monster together with kids
 
 
 # Technical
-* Fill walls of HouseTileSet with FloorTileSet
-* Structure images in Assests/Graphics directory (ask chatGPT)
-* Publish release at Github
 * Ask Frank, Mischa, Markus, Enrico for Feedback
-* Understand IgnoreBits for tilesets and uses them in cave tileset
 * Use village tileset for all tilemaps of village
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * Rename KeyEvents to UIEvents
-* move player movement to separate class
+* Move player movement to separate class
 * Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
 * Try GitHub copilot with Godot
 * Decrease file size of HealingWellHeal.ogg
