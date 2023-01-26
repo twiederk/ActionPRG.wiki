@@ -1,6 +1,9 @@
 # Requirements
 ## Business
-* Add graphics created by kids to game (christmas tree, bat with crown, flower, brown dragon)
+* Add graphics created by kids to game
+  * [DONE] christmas tree
+  * flower
+  * brown dragon
 
 
 
