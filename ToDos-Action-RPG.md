@@ -11,12 +11,6 @@
 * [DONE] Fill walls of HouseTileSet with FloorTileSet
 * [DONE] Structure images in Assests/Graphics directory
 * [DONE] Understand IgnoreBits for tilesets and uses them in cave tileset
-* Publish release at Github
-  * `git tag -a v1.0.0 <commit-hash> -m "Initial release"`
-  * `git tag -a v1.0.0 -m "Initial release"`
-  * `git push origin v1.0.0`
-
-
 
 
 
