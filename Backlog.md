@@ -7,6 +7,9 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Add graphics created by kids to game (christmas tree, bat with crown, flower, brown dragon)
+* Add load and save game
+* Trap: When player triggers the trap an arrow is shot
 * Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
@@ -34,6 +37,10 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Fill walls of HouseTileSet with FloorTileSet
+* Structure images in Assests/Graphics directory (ask chatGPT)
+* Publish release at Github
+* Ask Frank, Mischa, Markus, Enrico for Feedback
 * Understand IgnoreBits for tilesets and uses them in cave tileset
 * Use village tileset for all tilemaps of village
 * Create script to export project to create release artifact
@@ -54,6 +61,10 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Learning
+* [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
+  * Exercise draw tree
+  * Exercise create palette
+* [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
   * Ruler
   * var2str, str2var
@@ -61,6 +72,4 @@ _!!!Add new feature at the top of lists!!!_
   * Vector.LEFT, Vector.RIGHT, Vector.UP, Vector.DOWN, Vector.ZERO
   * Search: `godot csv reader/parser`
   * [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
-* learn pixel art
-  * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
 
