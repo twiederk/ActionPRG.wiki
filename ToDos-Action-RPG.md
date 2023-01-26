@@ -16,9 +16,7 @@
 
 
 # To-Dos
-* Place red flower in village
 * Add proper sound to red flower
-* Change type of ItemResource.pickup_sfx from String to Resource
 
 
 
@@ -27,4 +25,6 @@
 
 
 # Ideas
+* Change type of ItemResource.pickup_sfx from String to Resource
+* Improve texture of christmas tree, door, healing well and red flower
 
