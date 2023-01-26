@@ -15,6 +15,11 @@
 
 
 # To-Dos
+* Check EnemieResource vs bat.gd
+* Set texture of Giant Bat, Blue Bat and Blue Dragon
+* Structure files in Enemies folder
+* Place Wyvern to chest in church
+
 
 |Resource Property|Scene Property       | Type    |Bat         | Wyvern   | Formula    |
 |-----------------|---------------------|---------|------------|----------|------------|
