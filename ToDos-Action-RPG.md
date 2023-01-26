@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Structure files in Enemies folder
 
 
 
