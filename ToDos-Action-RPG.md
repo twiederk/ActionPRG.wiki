@@ -10,8 +10,8 @@
 ## Technical
 * [DONE] Fill walls of HouseTileSet with FloorTileSet
 * [DONE] Structure images in Assests/Graphics directory
+* [DONE] Understand IgnoreBits for tilesets and uses them in cave tileset
 * Publish release at Github
-* Understand IgnoreBits for tilesets and uses them in cave tileset
 
 
 
