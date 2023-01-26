@@ -1,14 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Add a new Monster
-* [DONE] Add pause game
-* [DONE] Remove background music (UF)
-* [DONE] Fix Restart game
 
 
 
 ## Technical
-* [DONE] Add pick up sound for gems
 
 
 
