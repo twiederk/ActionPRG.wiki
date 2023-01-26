@@ -1,3 +1,10 @@
+# Version 2.4.0 (26.01.2023)
+* Added Blue Dragon
+* Added GamePauseUI
+* Removed background music
+* Restructured enemie files
+
+
 # Version 2.3.0 (23.01.2023)
 * Added cave entry to village
 * Added background music
