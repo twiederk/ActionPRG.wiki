@@ -1,18 +1,14 @@
 # Requirements
 ## Business
-* [DONE] Add graphics created by kids to game (christmas tree, flower)
 
 
 
 ## Technical
-* [DONE] Fill walls of HouseTileSet with FloorTileSet
-* [DONE] Structure images in Assests/Graphics directory
-* [DONE] Understand IgnoreBits for tilesets and uses them in cave tileset
 
 
 
 # To-Dos
-
+* exported project to create release artifact
 
 
 # Know-How
