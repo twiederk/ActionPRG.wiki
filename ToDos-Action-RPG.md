@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* Health bar is a few pixels to low
-* boss name is overlapped by health bar
 
 
 
@@ -34,5 +32,5 @@
 * Add more and better armor to levels
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
 * Improve pickup sound for red flower
-
+* Improve position of health bar and name label of enemie
 
