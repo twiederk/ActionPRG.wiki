@@ -24,12 +24,8 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
-* Add secret room to church. The room is visible to the player in the village, but it can only be reached through a underground passage through cave or dungeon.
-* Add more and better armor to levels
-* Remove the healing well from the village, place a few healing flowers instead.
-* Player should pick up crystals in cave (UF)
-* Improve texture of christmas tree, door, healing well
-* Add brown dragon to game
+* Add dungeon tilesets from Humble Bundle
+* Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
 * Add stairs in church to go down to crypt below church (3rd level)
@@ -43,14 +39,11 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Improve texture of christmas tree, door, healing well
 * Improve pickup sound for red flower
 * Improve position of health bar and name label of enemie
 * Add treasure chest to ItemSheet.png
-* How to add outline with Aesprite (ask ChatGPT)
-* Change type of ItemResource.pickup_sfx from String to Resource
-* Bug: Play doesn't start after restart from pause menu
 * Ask Frank, Mischa, Markus, Enrico for Feedback
-* Use village tileset for all tilemaps of village
 * Create script to export project to create release artifact
 * Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
