@@ -36,4 +36,6 @@
 * Remove the healing well from the village, place a few healing flowers instead.
 * Add treasure chest to ItemSheet.png
 * Add more and better armor to levels
+* Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
+
 
