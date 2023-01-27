@@ -1,3 +1,7 @@
+# Version 2.5.0 (27.01.2023)
+* Added christmas tree and red flower
+
+
 # Version 2.4.0 (26.01.2023)
 * Added Blue Dragon
 * Added GamePauseUI
