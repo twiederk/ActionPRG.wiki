@@ -9,7 +9,7 @@
   * The room is only reachabel through an underground passage through the cave.
   * The treasure chest can only be opend by a key found in the cave
 * Add brown dragon to game
-* Bug: Play doesn't start after restart from pause menu
+* [DONE] Bug: Play doesn't start after restart from pause menu
 
 
 
