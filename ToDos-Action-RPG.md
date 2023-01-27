@@ -12,10 +12,9 @@
 
 
 # To-Dos
-* Add proper pickup sound to red flower
+* Blue dragon must attack player earlier
 * Health bar is a few pixels to low
 * boss name is overlapped by health bar
-* Blue dragon must attack player earlier
 
 
 
@@ -35,5 +34,6 @@
 * Add treasure chest to ItemSheet.png
 * Add more and better armor to levels
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
+* Improve pickup sound for red flower
 
 
