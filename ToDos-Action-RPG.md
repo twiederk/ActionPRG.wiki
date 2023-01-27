@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* Add graphics created by kids to game
-  * [DONE] christmas tree
-  * [DONE] flower
+* [DONE] Add graphics created by kids to game (christmas tree, flower)
 
 
 
