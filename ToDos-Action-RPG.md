@@ -3,7 +3,6 @@
 * Add graphics created by kids to game
   * [DONE] christmas tree
   * [DONE] flower
-  * brown dragon
 
 
 
@@ -15,11 +14,10 @@
 
 
 # To-Dos
-* Add proper sound to red flower
+* Add proper pickup sound to red flower
 * Health bar is a few pixels to low
 * boss name is overlapped by health bar
 * Blue dragon must attack player earlier
-* Play doesn't start after restart from pause menu
 
 
 
@@ -28,7 +26,14 @@
 
 
 # Ideas
+* Add brown dragon to game
+* Bug: Play doesn't start after restart from pause menu
 * Change type of ItemResource.pickup_sfx from String to Resource
 * Improve texture of christmas tree, door, healing well and red flower
 * Player should pick up crystals in cave (UF)
+* How to add outline with Aesprite (ask ChatGPT)
+* Add secret room to church. The room is visible to the player in the village, but it can only be reached through a underground passage through cave or dungeon.
+* Remove the healing well from the village, place a few healing flowers instead.
+* Add treasure chest to ItemSheet.png
+* Add more and better armor to levels
 
