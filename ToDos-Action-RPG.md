@@ -14,13 +14,12 @@
 
 
 ## Technical
-* How to add outline with Aesprite (ask ChatGPT)
 * Change type of ItemResource.pickup_sfx from String to Resource
 
 
 
 # To-Dos
-* exported project to create release artifact
+
 
 
 # Know-How
