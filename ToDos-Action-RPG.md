@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Blue dragon must attack player earlier
 * Health bar is a few pixels to low
 * boss name is overlapped by health bar
 
