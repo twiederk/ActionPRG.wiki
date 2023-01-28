@@ -30,5 +30,10 @@
 
 # Ideas
 * Add armor class to enemies
+* Dino Zoo
+  * Bilder von Dino Bingo einscannen
+  * Dinos wie bei KidsCanCode Tutorial herumlaufen lassen
+  * Dinos mit Hilfe der Maus einzäunen
+  * Godot 4
 
 
