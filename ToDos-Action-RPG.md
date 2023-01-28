@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* Player should pick up crystals in cave (UF)
 * Add more and better armor to levels
 * Remove the healing well from the village, place a few healing flowers instead.
 * Add secret room to church. 
@@ -8,6 +7,7 @@
   * The room contains a treasure chest and stairs
   * The room is only reachabel through an underground passage through the cave.
   * The treasure chest can only be opend by a key found in the cave
+* [DONE] Player should pick up crystals in cave (UF)
 * [DONE] Add brown dragon to game
 * [DONE] Bug: Play doesn't start after restart from pause menu
 
