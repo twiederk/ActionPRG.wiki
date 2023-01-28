@@ -19,7 +19,9 @@
 
 
 # To-Dos
-
+* Create Item.aesprite file
+* Create World.aesprite file
+* Fix animation of blue dragon
 
 
 # Know-How
@@ -27,5 +29,6 @@
 
 
 # Ideas
+* Add armor class to enemies
 
 
