@@ -1,3 +1,11 @@
+# Version 2.6.0 (28.01.2023)
+* Added brown dragon
+* Added more armor
+* Added crystal as gems
+* GlobalAudioStreamPlayer now support play_stream
+* Fixed bug after restart from pause menu
+
+
 # Version 2.5.0 (27.01.2023)
 * Added christmas tree and red flower
 
