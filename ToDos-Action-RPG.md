@@ -19,7 +19,6 @@
 
 
 # To-Dos
-* Create Item.aesprite file
 * Create World.aesprite file
 * Fix animation of blue dragon
 
