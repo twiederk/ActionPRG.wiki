@@ -8,7 +8,7 @@
   * The room contains a treasure chest and stairs
   * The room is only reachabel through an underground passage through the cave.
   * The treasure chest can only be opend by a key found in the cave
-* Add brown dragon to game
+* [DONE] Add brown dragon to game
 * [DONE] Bug: Play doesn't start after restart from pause menu
 
 
