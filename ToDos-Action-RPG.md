@@ -20,7 +20,7 @@
 
 # To-Dos
 * Create World.aesprite file
-* Fix animation of blue dragon
+
 
 
 # Know-How
