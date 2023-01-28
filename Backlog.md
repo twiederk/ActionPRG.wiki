@@ -5,6 +5,7 @@ _!!!Add new feature at the top of lists!!!_
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
+* It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
 
 
 # Game Design
