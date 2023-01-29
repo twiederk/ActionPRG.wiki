@@ -9,17 +9,9 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
-* Add secret room to church. 
-  * The room is visible to the player in the village
-  * The room contains a treasure chest and stairs
-  * The room is only reachabel through an underground passage through the cave.
-  * The treasure chest can only be opend by a key found in the cave
-* Add more and better armor to levels
-* Add dungeon tilesets from Humble Bundle
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
-* Add stairs in church to go down to crypt below church (3rd level)
 * Display opened doors different from closed doors
 * create a castle the player must enter
 * add a river with bridge
