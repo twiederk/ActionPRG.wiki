@@ -8,23 +8,6 @@ _!!!Add new feature at the top of lists!!!_
 * It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
 
 
-# Game Design
-* Add armor class to enemies
-* Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
-* Add load and save game
-* Inflicted Damage should influnce knockback of bats
-* Support critical hit => show red hit animation
-* Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
-* Boss monster should drop treasure
-* Add quests like: Bring me an item from the cave.
-* Add level completed GUI (display number of killed bats, display number of collected items)
-* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
-* Add level up (increase hit points, increase size of hit box)
-* Add duration to strength potion so it is limited in time
-* Add fog of war
-* Add lighting to tilemap
-
-
 # Level Design
 * Add secret room to church. 
   * The room is visible to the player in the village
@@ -44,6 +27,24 @@ _!!!Add new feature at the top of lists!!!_
 * doors in buildings could be closed by other keys
 * chest could contain traps
 * Add secret doors (textures that look like colliding textures, but could be passed)
+
+
+# Game Design
+* Dragons can breath fire
+* Add armor class to enemies
+* Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
+* Add load and save game
+* Inflicted Damage should influnce knockback of bats
+* Support critical hit => show red hit animation
+* Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
+* Boss monster should drop treasure
+* Add quests like: Bring me an item from the cave.
+* Add level completed GUI (display number of killed bats, display number of collected items)
+* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
+* Add level up (increase hit points, increase size of hit box)
+* Add duration to strength potion so it is limited in time
+* Add fog of war
+* Add lighting to tilemap
 
 
 # Technical
