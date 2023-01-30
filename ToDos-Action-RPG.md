@@ -1,13 +1,12 @@
 # Requirements
 ## Business
-* Add dungeon tilesets from Humble Bundle
-* Add stairs in church to go down to crypt below church (3rd level)
+* [DONE] Add dungeon tilesets from Humble Bundle
+* [DONE] Add stairs in church to go down to crypt below church (3rd level)
 * Add secret room to church. 
-  * The room is visible to the player in the village
-  * The room contains a treasure chest and stairs
-  * The room is only reachabel through an underground passage through the cave.
-  * The treasure chest can only be opend by a key found in the cave
-* Add more and better armor to levels
+  * [DONE] The room is visible to the player in the village
+  * The room contains weapon and armor and stairs
+  * [DONE] The room is only reachabel through an underground passage through the crypt.
+* [DONE] Add more and better armor to levels
 
 
 
@@ -16,10 +15,9 @@
 
 
 # To-Dos
-* Add stairs to church
-* Add portals to stairs (2x Village, 2x Crypt)
-* Add furniture of dungeon tileset
-* Improve collision of corners
+* Add walls and furniture to new rooms in crypt
+* Add weapon to secret chamber in church
+
 
 
 
