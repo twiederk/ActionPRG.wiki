@@ -2,17 +2,12 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # User Feedback
-* Bush right of christmas tree stalls the player!!! (UF)
-* Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
 * It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
 
 
 # Level Design
-* Missing collision of large water barrels in dungeon
-* Change entrance of house with golden key (Georg)
-* The stairs in the secrect chamber of the church must go down
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
@@ -26,8 +21,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Secret door should be destoryed with attack
-* The secret passage should only be shown when the player opens the secret door
 * Dragons can breath fire
 * Add armor class to enemies
 * Add enhancement to weapons and armor
