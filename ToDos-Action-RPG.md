@@ -19,6 +19,7 @@
 * Add stairs to church
 * Add portals to stairs (2x Village, 2x Crypt)
 * Add furniture of dungeon tileset
+* Improve collision of corners
 
 
 
