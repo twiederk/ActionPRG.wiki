@@ -2,6 +2,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # User Feedback
+* Bush right of christmas tree stalls the player!!! (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
@@ -9,6 +10,9 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
+* Missing collision of large water barrels in dungeon
+* Change entrance of house with golden key (Georg)
+* The stairs in the secrect chamber of the church must go down
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
@@ -22,8 +26,10 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* The secret passage should only be shown when the player opens the secret door
 * Dragons can breath fire
 * Add armor class to enemies
+* Add enhancement to weapons and armor
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
 * Add load and save game
 * Inflicted Damage should influnce knockback of bats
