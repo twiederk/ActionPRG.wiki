@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Add walls and furniture to new rooms in crypt
 * Add weapon to secret chamber in church
 
 
