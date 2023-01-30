@@ -1,3 +1,9 @@
+# Version 3.0.0 (30.01.2023)
+* Created Crypt level
+* Created DungeonTileset
+* Added secret treasure chamber to church
+
+
 # Version 2.6.0 (28.01.2023)
 * Added brown dragon
 * Added more armor
