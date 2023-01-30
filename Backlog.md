@@ -26,6 +26,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Secret door should be destoryed with attack
 * The secret passage should only be shown when the player opens the secret door
 * Dragons can breath fire
 * Add armor class to enemies
