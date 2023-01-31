@@ -38,7 +38,7 @@ _!!!Add new feature at the top of lists!!!_
 * Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
 * Add level up (increase hit points, increase size of hit box)
 * Add duration to strength potion so it is limited in time
-* Add fog of war
+* Add fog of war (search: `godot fog of war 2d tilemap`, ask ChatGPT)
 * Add lighting to tilemap
 
 
