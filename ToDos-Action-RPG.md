@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * [DONE] Change entrance of house with golden key (Georg)
-* Secret door should be destoryed with attack (UF)
-* The secret passage should only be shown when the player opens the secret door
+* [DONE] Secret door should be destroyed with attack (UF)
+* [DONE] The secret passage should only be shown when the player opens the secret door
 
 
 
@@ -14,9 +14,8 @@
 
 
 # To-Dos
-* Create SecretDoor scene
-* Opened secret doors must remain open
-* Do we need a separate tilemap to show secret stairs?
+* DoD
+
 
 
 # Know-How
@@ -26,4 +25,5 @@
 # Ideas
 * Allow to enter lorry and drive around (UF)
 * Fill empty area in village (maybe better tileset)
-
+* Implement tests for Main._handle_visited_node
+* Do we need a separate tilemap to show secret stairs?
