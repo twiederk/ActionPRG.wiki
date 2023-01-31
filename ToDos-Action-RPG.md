@@ -8,8 +8,8 @@
 
 ## Technical
 * [DONE] Bush right of christmas tree stalls the player!!! (UF)
+* [DONE] The stairs in the secrect chamber of the church must go down
 * Missing collision of large water barrels in dungeon
-* The stairs in the secrect chamber of the church must go down
 
 
 
