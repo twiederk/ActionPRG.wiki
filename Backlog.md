@@ -1,13 +1,16 @@
 _!!!Add new feature at the top of lists!!!_
 
 
+
 # User Feedback
+* Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
 * It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
 
 
 # Level Design
+* Fill empty area in village (maybe better tileset)
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
@@ -40,6 +43,9 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Do we need a separate tilemap to show secret stairs?
+* Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
+* Implement tests for Main._handle_visited_node
 * Search: `ultima 4 tileset`
 * Create World.aesprite (Tree, Bush, Grass)
 * Improve texture of christmas tree, door, healing well
