@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Change entrance of house with golden key (Georg)
+* [DONE] Change entrance of house with golden key (Georg)
 * Secret door should be destoryed with attack (UF)
 * The secret passage should only be shown when the player opens the secret door
 
