@@ -1,3 +1,8 @@
+# Version 3.1.0 (31.01.2023)
+* Added SecretDoor, which can be destroy with attack.
+* Added secret passage, which is shown when secret door is opened
+
+
 # Version 3.0.0 (30.01.2023)
 * Created Crypt level
 * Created DungeonTileset
