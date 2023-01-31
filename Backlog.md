@@ -15,12 +15,11 @@ _!!!Add new feature at the top of lists!!!_
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
 * Display opened doors different from closed doors
-* create a castle the player must enter
-* add a river with bridge
+* Create a castle the player must enter
+* Add a river with bridge
 * doors/chests could require more than one key
 * doors in buildings could be closed by other keys
 * chest could contain traps
-* Add secret doors (textures that look like colliding textures, but could be passed)
 
 
 # Game Design
