@@ -14,7 +14,9 @@
 
 
 # To-Dos
-
+* Create SecretDoor scene
+* Opened secret doors must remain open
+* Do we need a separate tilemap to show secret stairs?
 
 
 # Know-How
