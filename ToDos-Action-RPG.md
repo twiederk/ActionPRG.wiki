@@ -27,3 +27,4 @@
 * Fill empty area in village (maybe better tileset)
 * Implement tests for Main._handle_visited_node
 * Do we need a separate tilemap to show secret stairs?
+* Show EnemieDeathEffect and play sound when SecretDoor collapses
