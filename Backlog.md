@@ -23,6 +23,14 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Display damage and armor class in HUD in small digits
+* Fox can learn spells (by picking up a scroll)
+  * spells can equiped like weapons
+  * equiped spell is played in HUD right of weapon
+  * spells require spell points
+  * spell cast by pressing key
+  * spell hits enemie with highest max_health in spell range
+  * spells: acid arrow, magic missile, etc
 * Dragons can breath fire
 * Add armor class to enemies
 * Add enhancement to weapons and armor
