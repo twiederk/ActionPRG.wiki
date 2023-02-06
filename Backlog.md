@@ -10,6 +10,9 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
+* Change entrance to house of George
+* Collect pickaxe to destroy fench an enter new mine tunnel
+* Use IslandTileset
 * Fill empty area in village (maybe better tileset)
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
