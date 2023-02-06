@@ -10,6 +10,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
+* underground river block passage, secret door must be found
 * Fill empty area in village (maybe better tileset)
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
@@ -23,6 +24,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Enlargement and reduction potion
 * Fox can learn spells (by picking up a scroll)
   * spells can equiped like weapons
   * equiped spell is played in HUD right of weapon
