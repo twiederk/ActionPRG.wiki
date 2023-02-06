@@ -14,6 +14,7 @@
 # To-Dos
 * create tunnel after fence
 * hide weapon, armor and potion behind fence
+* fix chain mail problem once
 
 
 # Know-How
