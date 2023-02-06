@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Check shadow of dragons
+* [DONE] Check shadow of dragons
 
 
 
