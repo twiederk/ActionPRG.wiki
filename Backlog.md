@@ -1,10 +1,5 @@
 _!!!Add new feature at the top of lists!!!_
 
-* Change entrance to house of George
-* Display damage and armor class in HUD in small digits
-* It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
-* Check shadow of dragons
-
 
 # User Feedback
 * Collect pickaxe to destroy fench an enter new mine tunnel (UF)
