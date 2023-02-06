@@ -1,18 +1,20 @@
 _!!!Add new feature at the top of lists!!!_
 
+* Change entrance to house of George
+* Display damage and armor class in HUD in small digits
+* It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
+* Check shadow of dragons
 
 
 # User Feedback
+* Collect pickaxe to destroy fench an enter new mine tunnel (UF)
+* Use IslandTileset (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
-* It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
 
 
 # Level Design
-* Change entrance to house of George
-* Collect pickaxe to destroy fench an enter new mine tunnel
-* Use IslandTileset
 * Fill empty area in village (maybe better tileset)
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
@@ -26,7 +28,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Display damage and armor class in HUD in small digits
 * Fox can learn spells (by picking up a scroll)
   * spells can equiped like weapons
   * equiped spell is played in HUD right of weapon
@@ -53,12 +54,10 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
-* Check shadow of dragons
 * Check drawing of chest and dragon
 * Do we need a separate tilemap to show secret stairs?
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Implement tests for Main._handle_visited_node
-* Search: `ultima 4 tileset`
 * Create World.aesprite (Tree, Bush, Grass)
 * Improve texture of christmas tree, door, healing well
 * Improve pickup sound for red flower
