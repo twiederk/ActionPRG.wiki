@@ -12,7 +12,11 @@
 
 
 # To-Dos
-
+* Add key to cave
+* Allow to open fence door with key
+* create tunnel after fence
+* change floor after fence
+* hide weapon, armor and potion behind fence
 
 
 # Know-How
