@@ -12,11 +12,6 @@
 
 
 # To-Dos
-* Create aesprite files for tilesets
-* Add open fence door to tileset
-* Door script controls tilemap
-* Add key to cave
-* Allow to open fence door with key
 * create tunnel after fence
 * hide weapon, armor and potion behind fence
 
@@ -27,4 +22,5 @@
 
 # Ideas
 * Display damage containing strength and weapon damage die in hud
+* Replace deprecated Door with NormalDoor
 
