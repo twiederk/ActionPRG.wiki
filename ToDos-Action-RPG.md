@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
+* [DONE] Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * [DONE] Remove inheritance from ItemResource the Godot Editor has a bug!!!
 * [DONE] Move all item scenes to their resource folders
