@@ -1,3 +1,9 @@
+# Version 3.2.0 (07.02.2023)
+* Added display of damage and armor class in HUD
+* Added new tunnel to cave
+* Fixed rendering of shadow of enemies
+
+
 # Version 3.1.0 (31.01.2023)
 * Added SecretDoor, which can be destroy with attack.
 * Added secret passage, which is shown when secret door is opened
