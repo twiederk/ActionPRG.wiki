@@ -24,4 +24,5 @@
 # Ideas
 * Display damage containing strength and weapon damage die in hud
 * Replace deprecated Door with NormalDoor
+* Add IronKey to open fence door in cave
 
