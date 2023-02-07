@@ -24,7 +24,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Add IronKey to open fence door in cave
 * Display damage containing strength and weapon damage die in hud
 * Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
 * Enlargement and reduction potion
@@ -65,8 +64,6 @@ _!!!Add new feature at the top of lists!!!_
 * Add treasure chest to ItemSheet.png
 * Ask Frank, Mischa, Markus, Enrico for Feedback
 * Create script to export project to create release artifact
-* Replace TextureRect in KeyUI with Sprite to reuse Item.png and delete key textures
-* Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * Rename KeyEvents to UIEvents
 * Move player movement to separate class
