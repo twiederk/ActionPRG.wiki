@@ -2,7 +2,7 @@
 ## Business
 * [DONE] Change entrance to house of George
 * [DONE] Display damage and armor class in HUD in small digits
-* It should be possible to open/destroy the fence in cave and then you can explore the area behind it (UF)
+* [DONE] It should be possible to open the fence in cave (UF)
 
 
 
@@ -12,8 +12,6 @@
 
 
 # To-Dos
-* create tunnel after fence
-* hide weapon, armor and potion behind fence
 
 
 
