@@ -1,8 +1,8 @@
 _!!!Add new feature at the top of lists!!!_
 
 
+
 # User Feedback
-* Collect pickaxe to destroy fench an enter new mine tunnel (UF)
 * Use IslandTileset (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -24,6 +24,8 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Add IronKey to open fence door in cave
+* Display damage containing strength and weapon damage die in hud
 * Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
 * Enlargement and reduction potion
 * Fox can learn spells (by picking up a scroll)
@@ -52,7 +54,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
-* Clean root directory of unnecessary files
 * Check drawing of chest and dragon
 * Do we need a separate tilemap to show secret stairs?
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
