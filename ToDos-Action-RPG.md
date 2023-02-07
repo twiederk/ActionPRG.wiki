@@ -12,10 +12,8 @@
 
 
 # To-Dos
-* Fix frame coord of rubin sword
-* Add collectable crytals to Zyxels treasure hort
-* Add armor to chest in hildegards house
-
+* Test game manually
+* DoD
 
 # Know-How
 
@@ -26,4 +24,5 @@
 * Replace deprecated Door with NormalDoor
 * Add IronKey to open fence door in cave
 * Remove inheritance from ItemResource the Godot Editor has a bug!!!
+* Move all item scenes to their resource folders
 
