@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Test game manually
 * DoD
 
 # Know-How
