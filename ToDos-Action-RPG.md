@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* Fix frame coord of full plate
 * Add armor to chest in hildegards house
 
 
