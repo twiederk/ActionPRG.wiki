@@ -13,6 +13,7 @@
 
 # To-Dos
 * Fix frame coord of full plate
+* Fix frame coord of rubin sword
 * Add armor to chest in hildegards house
 
 
