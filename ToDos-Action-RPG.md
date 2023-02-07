@@ -14,6 +14,7 @@
 # To-Dos
 * Fix frame coord of full plate
 * Fix frame coord of rubin sword
+* Add collectable crytals to Zyxels treasure hort
 * Add armor to chest in hildegards house
 
 
