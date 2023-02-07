@@ -12,7 +12,7 @@
 
 
 # To-Dos
-
+* Add armor to chest in hildegards house
 
 
 # Know-How
