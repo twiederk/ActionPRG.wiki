@@ -24,6 +24,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
+* Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
 * Enlargement and reduction potion
 * Fox can learn spells (by picking up a scroll)
   * spells can equiped like weapons
