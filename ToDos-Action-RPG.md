@@ -21,8 +21,8 @@
 | 1     |    0 |                         |
 | 2     |  100 | +5 health               |
 | 3     |  300 | +5 health, +1 strength  |
-| 4     |  600 | +5 health, +1 dexterity |
-| 5     | 1000 | +5 spell,  +1 wisdom    |
+| 4     |  600 | +5 health               |
+| 5     | 1000 | +5 health, +1 strength  |
 
 
 * set XP for enemies
@@ -35,12 +35,8 @@
 | Dragon brown | 100 |
 | Dragono blue | 100 |
 
-* display progress bar for XP
-* animate level up
-* level up contains
-  * max_health + 5
-  * health + 5
-  * strength + 1
+* display XP
+* implement level up
 
 
 
@@ -49,5 +45,7 @@
 
 
 # Ideas
-
+* add more attributes to stats (dexterity, wisdom, ...)
+* animate level up
+* display progress bar for XP
 
