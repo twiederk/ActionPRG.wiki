@@ -37,6 +37,7 @@
 
 * display XP
 * implement level up
+* player starts with 10 hit points
 
 
 
