@@ -1,5 +1,6 @@
 _!!!Add new feature at the top of lists!!!_
 
+
 # User Feedback
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -50,27 +51,20 @@ _!!!Add new feature at the top of lists!!!_
 # Technical
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Check drawing of chest and dragon
-* Do we need a separate tilemap to show secret stairs?
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
-* Implement tests for Main._handle_visited_node
 * Create World.aesprite (Tree, Bush, Grass)
 * Improve texture of christmas tree, healing well
 * Improve pickup sound for red flower
 * Improve position of health bar and name label of enemie
 * Add treasure chest to ItemSheet.png
-* Ask Frank, Mischa, Markus, Enrico for Feedback
 * Create script to export project to create release artifact
-* Add Nodes for houses and add everything below them (backgrounds, bats, door, key, armor)
 * Rename KeyEvents to UIEvents
-* Move player movement to separate class
-* Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
-* Try GitHub copilot with Godot
-* Decrease file size of HealingWellHeal.ogg
-* Migrate to Godot 4
-* Godot and Intellij: Search for `godot intelliJ`
-* Create a list of Godot tips videos and name the tips in contained in the video
+* Do we need a separate tilemap to show secret stairs?
 * Do we still need Camera and RemoteTransform2D solution?
+* Create a list of Godot tips videos and name the tips in contained in the video
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
+* Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
+* Migrate to Godot 4
 
 
 # Learning
