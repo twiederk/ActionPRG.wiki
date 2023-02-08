@@ -6,7 +6,7 @@
 
 
 ## Technical
-* Implement tests for Main._handle_visited_node
+* [DONE] Implement tests for Main._handle_visited_node
 
 
 
