@@ -54,7 +54,7 @@ _!!!Add new feature at the top of lists!!!_
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Implement tests for Main._handle_visited_node
 * Create World.aesprite (Tree, Bush, Grass)
-* Improve texture of christmas tree, door, healing well
+* Improve texture of christmas tree, healing well
 * Improve pickup sound for red flower
 * Improve position of health bar and name label of enemie
 * Add treasure chest to ItemSheet.png
