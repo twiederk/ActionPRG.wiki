@@ -1,9 +1,6 @@
 _!!!Add new feature at the top of lists!!!_
 
-
-
 # User Feedback
-* Use IslandTileset (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
@@ -11,7 +8,6 @@ _!!!Add new feature at the top of lists!!!_
 
 # Level Design
 * underground river block passage, secret door must be found
-* Fill empty area in village (maybe better tileset)
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
@@ -24,7 +20,6 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Game Design
-* Display damage containing strength and weapon damage die in hud
 * Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
 * Enlargement and reduction potion
 * Fox can learn spells (by picking up a scroll)
@@ -46,7 +41,7 @@ _!!!Add new feature at the top of lists!!!_
 * Add quests like: Bring me an item from the cave.
 * Add level completed GUI (display number of killed bats, display number of collected items)
 * Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
-* Add level up (increase hit points, increase size of hit box)
+* Add level up (increase size of hit box, increase hit points)
 * Add duration to strength potion so it is limited in time
 * Add fog of war (search: `godot fog of war 2d tilemap`, ask ChatGPT)
 * Add lighting to tilemap
