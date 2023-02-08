@@ -1,3 +1,10 @@
+# Version 3.4.0 (08.02.2023)
+* Added quit button to pause menu 
+* Added strength as part of damage in HUD
+* Added IslandTileset
+* Added small stream to village
+
+
 # Version 3.3.0 (08.02.2023)
 * Add BronzeKey to open fence door in cave. Added all keys as resource
 * Removed inheritance from ItemResource. Refactured directory structure of items.
