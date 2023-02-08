@@ -14,7 +14,8 @@
 * export project to create release artifact
 * DoR
 * use TDD for XP system
-* create XP table
+* XP table
+
 | Level | XP   | Bonus                   |
 |------:|-----:|:------------------------|
 | 1     |    0 |                         |
