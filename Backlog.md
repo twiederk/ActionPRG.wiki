@@ -35,6 +35,10 @@ _!!!Add new feature at the top of lists!!!_
 * Add enhancement to weapons and armor
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
 * Add load and save game
+  * "Godot 3.2 Saving and Loading Game Progress Tutorial" by HeartBeast: https://www.youtube.com/watch?v=X9RU5kZfNxk
+  * "Godot Engine Tutorial - Saving and Loading Game Data" by Game Development: https://www.youtube.com/watch?v=fnCmQLZmFp0
+  * "Godot 3.2: Saving and Loading Highscores Tutorial" by Minions Art: https://www.youtube.com/watch?v=Ld_pR0jK9Xc
+  * "Godot Engine Tutorial - Saving and Loading with JSON and Godot's Built-in Tools" by Brackeys: https://www.youtube.com/watch?v=l0ZmKzR1W0E
 * Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
