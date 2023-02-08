@@ -8,7 +8,7 @@
 
 
 ## Technical
-
+* Add test for InventoryUI._get_damage_text()
 
 
 
