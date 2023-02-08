@@ -1,3 +1,10 @@
+# Version 3.3.0 (08.02.2023)
+* Add BronzeKey to open fence door in cave. Added all keys as resource
+* Removed inheritance from ItemResource. Refactured directory structure of items.
+* Replaced Door with NormalDoor in village
+* Cleaned root directory of unnecessary files
+
+
 # Version 3.2.0 (07.02.2023)
 * Added display of damage and armor class in HUD
 * Added new tunnel to cave
