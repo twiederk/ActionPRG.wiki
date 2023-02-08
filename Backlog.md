@@ -53,6 +53,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Technical
+* Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Check drawing of chest and dragon
 * Do we need a separate tilemap to show secret stairs?
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
