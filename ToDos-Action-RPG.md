@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-
+* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
+* Add level up (increase size of hit box, increase hit points)
 
 
 
