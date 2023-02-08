@@ -12,6 +12,25 @@
 
 # To-Dos
 * export project to create release artifact
+* DoR
+* use TDD for XP system
+* create XP table
+* set XP for enemies
+
+| Enemie       | XP  |
+|:-------------|----:|
+| Blue Bat     |  10 |
+| Red Bat      |  20 |
+| Giant Bat    |  50 |
+| Dragon brown | 100 |
+| Dragono blue | 100 |
+
+* display progress bar for XP
+* animate level up
+* level up contains
+  * max_health + 5
+  * health + 5
+  * strength + 1
 
 
 
