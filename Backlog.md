@@ -45,6 +45,10 @@ _!!!Add new feature at the top of lists!!!_
 * Add level up (increase size of hit box, increase hit points)
 * Add duration to strength potion so it is limited in time
 * Add fog of war (search: `godot fog of war 2d tilemap`, ask ChatGPT)
+  * "Godot Tutorial - How to Make a Fog of War System" by HeartBeast: https://www.youtube.com/watch?v=U6uvnU6MV8E
+  * "Godot Engine - Fog of War Tutorial" by Game Development: https://www.youtube.com/watch?v=8Wc6oUEv_7s
+  * "Godot 3.2: Fog of War and Line of Sight System" by Minions Art: https://www.youtube.com/watch?v=YfrjKzdvGOQ
+  * "Godot 3.2: Fog of War Tutorial" by HeartBeast: https://www.youtube.com/watch?v=q9tZbNtOj5M
 * Add lighting to tilemap
 
 
