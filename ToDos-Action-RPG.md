@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
-* Add level up (increase size of hit box, increase hit points)
+* Add exp to the game to allow player to level up (exp for killing enemies)
+* Add level up (increase hit points, increase strength)
 
 
 
@@ -12,7 +12,6 @@
 
 # To-Dos
 * export project to create release artifact
-* DoR
 * use TDD for XP system
 * XP table
 
@@ -46,7 +45,9 @@
 
 
 # Ideas
-* add more attributes to stats (dexterity, wisdom, ...)
-* animate level up
-* display progress bar for XP
+* Add more attributes to stats (dexterity, wisdom, ...)
+* Animate level up
+* Display progress bar for XP
+* Add exp for finding treasure/items, exp for solving quests
+* Add level up increase size of hit box
 
