@@ -35,6 +35,7 @@ _!!!Add new feature at the top of lists!!!_
 * Add enhancement to weapons and armor
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
 * Add load and save game
+  * "Godot Tutorial: Saving & Loading Games" by KidsCanCode: https://www.youtube.com/watch?v=h5b6j5U6r5U
   * "Godot 3.2 Saving and Loading Game Progress Tutorial" by HeartBeast: https://www.youtube.com/watch?v=X9RU5kZfNxk
   * "Godot Engine Tutorial - Saving and Loading Game Data" by Game Development: https://www.youtube.com/watch?v=fnCmQLZmFp0
   * "Godot 3.2: Saving and Loading Highscores Tutorial" by Minions Art: https://www.youtube.com/watch?v=Ld_pR0jK9Xc
