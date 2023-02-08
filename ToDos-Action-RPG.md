@@ -15,6 +15,15 @@
 * DoR
 * use TDD for XP system
 * create XP table
+| Level | XP   | Bonus                   |
+|------:|-----:|:------------------------|
+| 1     |    0 |                         |
+| 2     |  100 | +5 health               |
+| 3     |  300 | +5 health, +1 strength  |
+| 4     |  600 | +5 health, +1 dexterity |
+| 5     | 1000 | +5 spell,  +1 wisdom    |
+
+
 * set XP for enemies
 
 | Enemie       | XP  |
