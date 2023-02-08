@@ -42,8 +42,6 @@ _!!!Add new feature at the top of lists!!!_
 * Boss monster should drop treasure
 * Add quests like: Bring me an item from the cave.
 * Add level completed GUI (display number of killed bats, display number of collected items)
-* Add exp to the game to allow player to level up (exp for killing enemies, exp for finding treasure/items, exp for solving quests)
-* Add level up (increase size of hit box, increase hit points)
 * Add duration to strength potion so it is limited in time
 * Add fog of war (search: `godot fog of war 2d tilemap`, ask ChatGPT)
   * "Godot Tutorial - How to Make a Fog of War System" by HeartBeast: https://www.youtube.com/watch?v=U6uvnU6MV8E
