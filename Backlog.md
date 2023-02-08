@@ -7,6 +7,7 @@ _!!!Add new feature at the top of lists!!!_
 
 
 # Level Design
+* Fill empty area in village
 * underground river block passage, secret door must be found
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
