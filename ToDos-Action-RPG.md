@@ -5,6 +5,7 @@
 
 
 ## Technical
+* Implement tests for Main._handle_visited_node
 
 
 
