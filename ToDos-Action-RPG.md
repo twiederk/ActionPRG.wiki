@@ -29,7 +29,7 @@
 | Enemie       | XP  |
 |:-------------|----:|
 | Blue Bat     |  10 |
-| Red Bat      |  20 |
+| Purple Bat   |  20 |
 | Giant Bat    |  50 |
 | Dragon brown | 100 |
 | Dragono blue | 100 |
