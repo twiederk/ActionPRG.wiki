@@ -69,7 +69,6 @@ _!!!Add new feature at the top of lists!!!_
 * Migrate to Godot 4
 * Godot and Intellij: Search for `godot intelliJ`
 * Create a list of Godot tips videos and name the tips in contained in the video
-* Replace GrassBackground with Tilemap using an Autotile with different priorities for more variaties
 * Do we still need Camera and RemoteTransform2D solution?
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
