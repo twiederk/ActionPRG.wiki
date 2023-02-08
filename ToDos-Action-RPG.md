@@ -13,6 +13,7 @@
 # To-Dos
 * export project to create release artifact
 * use TDD for XP system
+* Implement PlayerEvents with signal enemie_killed to send experience points to PlayerStats
 * XP table
 
 | Level | XP   | Bonus                   |
@@ -45,6 +46,7 @@
 
 
 # Ideas
+* LevelStats should use Global Signal Channel (LevelEvents) to reduce coupling
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Animate level up
 * Display progress bar for XP
