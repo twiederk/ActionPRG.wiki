@@ -1,5 +1,7 @@
 # Requirements
 ## Business
+* Add progress bar to display for XP
+* Add level up animation
 
 
 
