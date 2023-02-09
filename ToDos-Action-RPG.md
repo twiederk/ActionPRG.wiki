@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Remove PlayerStatsEvents and user PlayerStats directly
 * Add more asserts to ExperienceUI tests about max_value and value
 * Add level up animation
 
