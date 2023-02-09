@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add progress bar to display for XP
-* Add level up animation
+* [DONE] Add level up animation
 
 
 
@@ -10,7 +10,7 @@
 
 
 # To-Dos
-* Add level up animation
+
 
 
 
