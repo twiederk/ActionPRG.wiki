@@ -22,6 +22,11 @@
 
 
 # Game Design
+* Add more attributes to stats (dexterity, wisdom, ...)
+* Add progress bar to display for XP
+* Add level up animation
+* Add exp for finding treasure/items, exp for solving quests
+* Add level up increase size of hit box
 * Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
 * Enlargement and reduction potion
 * Fox can learn spells (by picking up a scroll)
@@ -53,6 +58,8 @@
 
 
 # Technical
+* Add test for Enemie.die()
+* LevelStats should use Global Signal Channel (LevelEvents) to reduce coupling
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
