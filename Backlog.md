@@ -23,8 +23,6 @@
 
 # Game Design
 * Add more attributes to stats (dexterity, wisdom, ...)
-* Add progress bar to display for XP
-* Add level up animation
 * Add exp for finding treasure/items, exp for solving quests
 * Add level up increase size of hit box
 * Summoner as enemie. Summoner is running away from player, while summoning monster all the time, which attack the player
