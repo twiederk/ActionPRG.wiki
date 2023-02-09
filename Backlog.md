@@ -2,7 +2,6 @@
 * The colors of the IslandTileset are to bright (UF)
 * The fence door is missing the lock (UF)
 * Why is a fence accross the rails (UF)
-* The CliffTileset should be filled (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
@@ -22,8 +21,6 @@
 
 
 # Game Design
-* Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
-* Support 100 hp with HealthUI (use TDD)
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Add exp for finding treasure/items, exp for solving quests
 * Add level up increase size of hit box
@@ -58,7 +55,6 @@
 
 
 # Technical
-* Add test for Enemie.die()
 * LevelStats should use Global Signal Channel (LevelEvents) to reduce coupling
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Check drawing of chest and dragon
