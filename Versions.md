@@ -1,3 +1,8 @@
+# Version 4.1.0 (09.02.2023)
+* Added ExperienceUI
+* Added level up animation
+
+
 # Version 4.0.0 (09.02.2023)
 * Added XP system
 
