@@ -11,7 +11,7 @@
 
 
 # To-Dos
-* display XP
+
 
 
 # Know-How
@@ -19,10 +19,11 @@
 
 
 # Ideas
+* Add test for Enemie.die()
 * LevelStats should use Global Signal Channel (LevelEvents) to reduce coupling
 * Add more attributes to stats (dexterity, wisdom, ...)
-* Animate level up
-* Display progress bar for XP
+* Add progress bar to display for XP
+* Add level up animation
 * Add exp for finding treasure/items, exp for solving quests
 * Add level up increase size of hit box
 
