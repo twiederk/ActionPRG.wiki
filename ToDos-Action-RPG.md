@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * [DONE] The CliffTileset should be filled (UF)
+* [DONE] Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
 * Support 100 hp with HealthUI (use TDD)
-* Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
 
 
 
