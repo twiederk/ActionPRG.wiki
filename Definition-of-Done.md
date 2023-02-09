@@ -1,5 +1,5 @@
 * committed all code to VCS
-* passed Tests: 57
+* passed Tests: 71
 * squashed to one commit
 * merged into master branch
 * released version from master branch
