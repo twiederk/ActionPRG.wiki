@@ -22,6 +22,8 @@
 
 
 # Game Design
+* Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
+* Support 100 hp with HealthUI (use TDD)
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Add exp for finding treasure/items, exp for solving quests
 * Add level up increase size of hit box
