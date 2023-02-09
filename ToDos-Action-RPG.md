@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Fix 11 warnings in tests 
 * Add level up animation
 
 
