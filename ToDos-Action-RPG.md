@@ -11,6 +11,7 @@
 
 # To-Dos
 * Add more asserts to ExperienceUI tests about max_value and value
+* Fix 11 warnings in tests 
 * Add level up animation
 
 
