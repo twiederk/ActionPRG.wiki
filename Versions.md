@@ -1,3 +1,7 @@
+# Version 4.0.0 (09.02.2023)
+* Added XP system
+
+
 # Version 3.4.0 (08.02.2023)
 * Added quit button to pause menu 
 * Added strength as part of damage in HUD
