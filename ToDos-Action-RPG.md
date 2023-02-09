@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Add progress bar to display for XP
-* [DONE] Add level up animation
 
 
 
@@ -20,5 +18,4 @@
 
 
 # Ideas
-* Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
-* Support 100 hp with HealthUI (use TDD)
+
