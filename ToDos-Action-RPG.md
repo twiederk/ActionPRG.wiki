@@ -11,7 +11,6 @@
 
 # To-Dos
 * Add more asserts to ExperienceUI tests about max_value and value
-* Find sound for level up
 * Add level up animation
 
 
