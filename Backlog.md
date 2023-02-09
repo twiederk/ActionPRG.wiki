@@ -1,7 +1,8 @@
-_!!!Add new feature at the top of lists!!!_
-
-
 # User Feedback
+* The colors of the IslandTileset are to bright (UF)
+* The fence door is missing the lock (UF)
+* Why is a fence accross the rails (UF)
+* The CliffTileset should be filled (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
