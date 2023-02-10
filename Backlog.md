@@ -1,4 +1,7 @@
 # User Feedback
+* The swipe in the attack animation should be in the color of the sword (UF)
+* Fixed display artifacts in cave (vertical black lines) (UF)
+* Display current level (UF)
 * The colors of the IslandTileset are to bright (UF)
 * The fence door is missing the lock (UF)
 * Why is a fence accross the rails (UF)
