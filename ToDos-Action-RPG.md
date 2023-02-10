@@ -7,7 +7,6 @@
 
 
 ## Technical
-* Fix test_HeartRow
 * Add test for Enemie.die()
 
 
