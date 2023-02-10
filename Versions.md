@@ -1,3 +1,8 @@
+# Version 4.3.0 (10.02.2023)
+* Added display of level
+* Replaced direct calls of LevelStats with signals
+
+
 # Version 4.2.0 (10.02.2023)
 * Added CliffFilledTileset
 * Added HealthBar support for 50 hit points
