@@ -22,10 +22,15 @@
   * ItemSheet: frame_coords: (11, 73)
 * rotate graphic in proper direction
 * create fire odem
+  * calc global_position
+  * calc velocity
 * destory fire odem
 * hit player
 
+
+
 # Know-How
+
 
 
 # Ideas
