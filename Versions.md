@@ -1,3 +1,8 @@
+# Version 4.2.0 (10.02.2023)
+* Added CliffFilledTileset
+* Added HealthBar support for 50 hit points
+
+
 # Version 4.1.0 (09.02.2023)
 * Added ExperienceUI
 * Added level up animation
