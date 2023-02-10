@@ -55,6 +55,9 @@
 
 
 # Technical
+* Create separate scene for key_label and key_texture and use it in KeyUI scene
+* Migrate to Godot 4
+  * requires Gut for Godot 4
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
@@ -69,7 +72,6 @@
 * Create a list of Godot tips videos and name the tips in contained in the video
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 * Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
-* Migrate to Godot 4
 
 
 # Learning
