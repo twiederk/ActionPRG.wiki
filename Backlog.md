@@ -1,9 +1,7 @@
 # User Feedback
 * The swipe in the attack animation should be in the color of the sword (UF)
 * Fixed display artifacts in cave (vertical black lines) (UF)
-* Display current level (UF)
 * The colors of the IslandTileset are to bright (UF)
-* The fence door is missing the lock (UF)
 * Why is a fence accross the rails (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
@@ -48,7 +46,6 @@
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
 * Boss monster should drop treasure
 * Add quests like: Bring me an item from the cave.
-* Add level completed GUI (display number of killed bats, display number of collected items)
 * Add duration to strength potion so it is limited in time
 * Add fog of war (search: `godot fog of war 2d tilemap`, ask ChatGPT)
   * "Godot Tutorial - How to Make a Fog of War System" by HeartBeast: https://www.youtube.com/watch?v=U6uvnU6MV8E
@@ -59,8 +56,6 @@
 
 
 # Technical
-* LevelStats should use Global Signal Channel (LevelEvents) to reduce coupling
-* Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
