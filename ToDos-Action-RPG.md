@@ -1,13 +1,9 @@
 # Requirements
 ## Business
-* [DONE] The CliffTileset should be filled (UF)
-* [DONE] Bug: Empty heart is shown in 2nd line of heards when player has max 10 hp (HealthUI)
-* [DONE] Support 50 hp with HealthUI (use TDD)
 
 
 
 ## Technical
-* [DONE] Add test for Enemie.die()
 
 
 
