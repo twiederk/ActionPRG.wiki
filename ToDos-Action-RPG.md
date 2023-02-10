@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Add test for Enemie.die()
+* [DONE] Add test for Enemie.die()
 
 
 
