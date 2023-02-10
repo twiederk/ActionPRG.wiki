@@ -24,6 +24,7 @@
 
 
 # Game Design
+* Add shops (armory, weaponary, equipment)
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Add exp for finding treasure/items, exp for solving quests
 * Add level up increase size of hit box
