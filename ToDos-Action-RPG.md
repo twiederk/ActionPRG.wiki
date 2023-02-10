@@ -17,7 +17,9 @@
 * inherit vom Enemie?
 * add cool down
 * use player detection to start breathing of fire
-* use graphic for breathing fire: ItemSheet: frame_coords: (11, 73)
+  * EnemieState.CHASE
+* use graphic for breathing fire
+  * ItemSheet: frame_coords: (11, 73)
 * rotate graphic in proper direction
 * create fire odem
 * destory fire odem
