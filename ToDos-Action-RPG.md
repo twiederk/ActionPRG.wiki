@@ -17,4 +17,4 @@
 
 
 # Ideas
-* Add shops (armory, weaponary, equipment)
+
