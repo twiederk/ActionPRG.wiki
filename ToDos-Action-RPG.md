@@ -15,6 +15,7 @@
 # To-Dos
 * use tdd
 * inherit vom Enemie?
+  * or have a bullet resource as property and only shoot when this exists?
 * add cool down
 * use player detection to start breathing of fire
   * EnemieState.CHASE
