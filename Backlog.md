@@ -35,7 +35,6 @@
   * spell cast by pressing key
   * spell hits enemie with highest max_health in spell range
   * spells: acid arrow, magic missile, etc
-* Dragons can breath fire
 * Add armor class to enemies
 * Add enhancement to weapons and armor
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
