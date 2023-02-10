@@ -10,6 +10,7 @@
 
 
 # To-Dos
+* exported project to create release artifact
 * use tdd
 * inherit vom Enemie?
   * or have a bullet resource as property and only shoot when this exists?
