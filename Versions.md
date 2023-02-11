@@ -1,3 +1,7 @@
+# Version 4.4.0 (11.02.2023)
+* Added breathing of fireballs to dragons
+
+
 # Version 4.3.0 (10.02.2023)
 * Added display of level
 * Replaced direct calls of LevelStats with signals
