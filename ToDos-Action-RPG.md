@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Dragons breathes fire
+* [DONE] Dragons breath fire
 
 
 
@@ -10,8 +10,6 @@
 
 
 # To-Dos
-* shoot only if no obstacle is between the enemie and the player
-* Projectile should read frame_coords from RangedWeaponResource
 
 
 
@@ -20,6 +18,8 @@
 
 
 # Ideas
+* Dragon breath only if no obstacle is between the enemie and the player
+* Projectile should read frame_coords from RangedWeaponResource
 * Flip fireball depending on moving direction
 * Remove direction from Projectile
 * Removed fireballs from game which leave the screen
