@@ -1,7 +1,5 @@
 # User Feedback
-* The swipe in the attack animation should be in the color of the sword!!! (UF)
 * Gems can't be used for anything. What are the for?
-* Start with 6 hit points. Add 2 or 3 hit points per level. (UF)
 * Bug: Fix attack through wall
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
@@ -25,6 +23,10 @@
 
 
 # Game Design
+* Dragon breath only if no obstacle is between the enemie and the player
+* Add EnemieState.RANGE_ATTACK
+* Dragons of different color should breath different fires (acid, cold)
+* Dragons can breath fire in different shapes (cone, line, balls)
 * Only pick up better weapons and armor
 * Add shops (armory, weaponary, equipment)
 * Add more attributes to stats (dexterity, wisdom, ...)
