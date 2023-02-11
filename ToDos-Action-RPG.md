@@ -12,12 +12,10 @@
 # To-Dos
 * use tdd
 * create fire odem
-  * calc velocity
-* hit player
-* hit obstacle
-* destory fire odem
-* remove print statement from shoot
+* hit obstacle => destory projectile
+* hit player => damage, destory projectile
 * create class for range attack properties
+* shoot only if no obstacle is between the enemie and the player
 
 
 
