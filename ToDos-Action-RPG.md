@@ -12,10 +12,7 @@
 # To-Dos
 * use tdd
 * create fire odem
-  * calc global_position
-  * use graphic for breathing fire: ItemSheet: frame_coords: (11, 73)
   * calc velocity
-  * rotate graphic in proper direction
 * hit player
 * hit obstacle
 * destory fire odem
