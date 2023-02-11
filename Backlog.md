@@ -1,6 +1,9 @@
 # User Feedback
-* The swipe in the attack animation should be in the color of the sword (UF)
-* Fixed display artifacts in cave (vertical black lines) (UF)
+* The swipe in the attack animation should be in the color of the sword!!! (UF)
+* Gems can't be used for anything. What are the for?
+* Start with 6 hit points. Add 2 or 3 hit points per level. (UF)
+* Bug: Fix attack through wall
+* Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
 * Why is a fence accross the rails (UF)
 * Allow to enter lorry and drive around (UF)
@@ -22,6 +25,7 @@
 
 
 # Game Design
+* Only pick up better weapons and armor
 * Add shops (armory, weaponary, equipment)
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Add exp for finding treasure/items, exp for solving quests
