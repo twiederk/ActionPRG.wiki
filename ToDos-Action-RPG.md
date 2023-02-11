@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* exported project to create release artifact
 * use tdd
 * create fire odem
   * calc global_position
