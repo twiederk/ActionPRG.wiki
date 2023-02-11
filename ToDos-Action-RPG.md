@@ -10,12 +10,8 @@
 
 
 # To-Dos
-* use tdd
-* create fire odem
-* hit obstacle => destory projectile
-* hit player => damage, destory projectile
-* create class for range attack properties
 * shoot only if no obstacle is between the enemie and the player
+* Projectile should read frame_coords from RangedWeaponResource
 
 
 
