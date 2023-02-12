@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Start with 6 hit points. Add 2 or 3 hit points per level. (UF)
+* [DONE] Start with 6 hit points. Add 2 or 3 hit points per level. (UF)
 * [DONE] The swipe in the attack animation should be in the color of the sword!!! (UF)
 
 
