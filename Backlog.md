@@ -1,6 +1,6 @@
 # User Feedback
-* Gems can't be used for anything. What are the for?
-* Bug: Fix attack through wall
+* Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
+* Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
 * Why is a fence accross the rails (UF)
@@ -61,6 +61,8 @@
 
 
 # Technical
+* Check trees at cave entrance, if the player can get stuck
+* Bug: Fix attack through wall
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Migrate to Godot 4
   * requires Gut for Godot 4
