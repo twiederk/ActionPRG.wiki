@@ -16,6 +16,12 @@
 
 
 # To-Dos
+* Added test to seek_player
+  * when player is in PlayerDetectionZone => EnemieState.CHASE
+  * when player is in RangedWeaponDetectionZone => EnemieState.SHOOT
+* when player leaves PlayerDetectionZone and player has no ranged_weapon => EnemieState.IDLE
+* when player leaves PlayerDetectionZone and player has ranged_weapon => EnemieState.SHOOT
+* when player leaves RangedWeaponDetecionZone => EnemieState.IDLE
 
 
 
