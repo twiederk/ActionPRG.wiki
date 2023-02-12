@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Projectile should read frame_coords from RangedWeaponResource
+* [DONE] Projectile should read frame_coords from RangedWeaponResource
 * Flip fireball depending on moving direction
 * Removed fireballs from game which leave the screen
 * Add RangedAttackDetectionArea to start ranged attack
