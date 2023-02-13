@@ -2,10 +2,7 @@
 ## Business
 * [DONE] Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
 * [DONE] Only pick up better weapons and armor
-* Zycel problem
-  * dungeon walls vs dungeon height differences
-  * Where are the collision layers set? In tilemap or tileset?
-    * Try to add a tilemap with different collision layer to solve the problem
+* [DONE] Solve Zycel problem
 
 
 
