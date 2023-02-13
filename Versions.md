@@ -1,3 +1,8 @@
+# Version 4.5.0 (13.02.2023)
+* Added EnemieState.SHOOT
+* Added red swipe for rubin sword
+
+
 # Version 4.4.0 (11.02.2023)
 * Added breathing of fireballs to dragons
 
