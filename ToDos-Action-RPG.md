@@ -18,7 +18,6 @@
 # To-Dos
 * Implement SHOOT state
 * Implement transition from SHOOT to CHASE
-* rename PlayerDetectionZone with ChaseDetectionZone
 * replace RangedWeaponDetectionZone scene by PlayerDetectionZone scene
 * document EnemieState transitions in wiki
 
