@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
+* [DONE] Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
 * Only pick up better weapons and armor
 * Zycel problem
   * dungeon walls vs dungeon height differences
