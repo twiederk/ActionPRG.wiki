@@ -16,14 +16,11 @@
 
 
 # To-Dos
-* Added test to seek_player
-  * when player is in PlayerDetectionZone => EnemieState.CHASE
-  * when player is in RangedWeaponDetectionZone => EnemieState.SHOOT
-* when player leaves PlayerDetectionZone and player has no ranged_weapon => EnemieState.IDLE
-* when player leaves PlayerDetectionZone and player has ranged_weapon => EnemieState.SHOOT
-* when player leaves RangedWeaponDetecionZone => EnemieState.IDLE
+* Implement SHOOT state
+* Implement transition from SHOOT to CHASE
 * rename PlayerDetectionZone with ChaseDetectionZone
 * replace RangedWeaponDetectionZone scene by PlayerDetectionZone scene
+* document EnemieState transitions in wiki
 
 
 
