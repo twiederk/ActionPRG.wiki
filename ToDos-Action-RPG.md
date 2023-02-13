@@ -1,17 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Start with 6 hit points. Add 2 or 3 hit points per level. (UF)
-* [DONE] The swipe in the attack animation should be in the color of the sword!!! (UF)
-
 
 
 
 ## Technical
-* [DONE] Projectile should read frame_coords from RangedWeaponResource
-* [DONE] Removed fireballs from game which leave the screen
-* [DONE] Flip fireball depending on moving direction
-* [DONE] Remove direction from Projectile
-* [DONE] Add RangedAttackDetectionArea to start ranged attack
 
 
 
