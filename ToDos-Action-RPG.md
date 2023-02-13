@@ -18,11 +18,5 @@
 
 
 # Ideas
-* Add Position2D to Enemie scene as origin of projectile
-* Rotate projectile in direction of velocity
-* Animate fireball sprite
-* Zycel problem
-  * dungeon walls vs dungeon height differences
-  * Where are the collision layers set? In tilemap or tileset?
-    * Try to add a tilemap with different collision layer to solve the problem
+
 
