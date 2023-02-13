@@ -1,5 +1,4 @@
 # User Feedback
-* Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
@@ -23,11 +22,8 @@
 
 
 # Game Design
-* Dragon breath only if no obstacle is between the enemie and the player
-* Add EnemieState.RANGE_ATTACK
 * Dragons of different color should breath different fires (acid, cold)
 * Dragons can breath fire in different shapes (cone, line, balls)
-* Only pick up better weapons and armor
 * Add shops (armory, weaponary, equipment)
 * Add more attributes to stats (dexterity, wisdom, ...)
 * Add exp for finding treasure/items, exp for solving quests
@@ -61,6 +57,10 @@
 
 
 # Technical
+* Add Position2D to Enemie scene as origin of projectile
+* Rotate projectile in direction of velocity
+* Animate fireball sprite
+* Dragon breath only if no obstacle is between the enemie and the player
 * Check trees at cave entrance, if the player can get stuck
 * Bug: Fix attack through wall
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
@@ -79,7 +79,6 @@
 * Do we still need Camera and RemoteTransform2D solution?
 * Create a list of Godot tips videos and name the tips in contained in the video
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
-* Android: Try to connect bluetooth keyboard with tablet and try to play the game with it
 
 
 # Learning
