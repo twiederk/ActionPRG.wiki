@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
-* Only pick up better weapons and armor
+* [DONE] Only pick up better weapons and armor
 * Zycel problem
   * dungeon walls vs dungeon height differences
   * Where are the collision layers set? In tilemap or tileset?
@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* DoD
 
 
 
