@@ -22,6 +22,8 @@
 
 
 # Game Design
+* Show/Hide ceiling of buildings
+* Complete game by laying in bed
 * Dragons of different color should breath different fires (acid, cold)
 * Dragons can breath fire in different shapes (cone, line, balls)
 * Add shops (armory, weaponary, equipment)
@@ -57,6 +59,9 @@
 
 
 # Technical
+* Bug: swipe of rubin sword is lost after Main.change_level
+* Improve collision of cave corners
+* Display blink animation longer for missing key
 * Add Position2D to Enemie scene as origin of projectile
 * Rotate projectile in direction of velocity
 * Animate fireball sprite
