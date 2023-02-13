@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Rename GiantBats Anastasia and Katharina to Raffnuss and Taffnuss (UF)
-* [DONE] Only pick up better weapons and armor
-* [DONE] Solve Zycel problem
 
 
 
@@ -11,7 +8,6 @@
 
 
 # To-Dos
-* DoD
 
 
 
