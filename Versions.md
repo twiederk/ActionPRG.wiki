@@ -1,3 +1,8 @@
+# Version 4.6.0 (13.02.2023)
+* Added pick up only better armor and weapon
+* Added WorldHeightLayer to fix problem of Zyxels treasure cave
+
+
 # Version 4.5.0 (13.02.2023)
 * Added EnemieState.SHOOT
 * Added red swipe for rubin sword
