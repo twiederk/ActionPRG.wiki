@@ -16,8 +16,6 @@
 
 
 # To-Dos
-* Implement SHOOT state
-* Implement transition from SHOOT to CHASE
 * document EnemieState transitions in wiki
 
 
