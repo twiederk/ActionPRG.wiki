@@ -11,12 +11,12 @@
 * [DONE] Removed fireballs from game which leave the screen
 * [DONE] Flip fireball depending on moving direction
 * [DONE] Remove direction from Projectile
-* Add RangedAttackDetectionArea to start ranged attack
+* [DONE] Add RangedAttackDetectionArea to start ranged attack
 
 
 
 # To-Dos
-* document EnemieState transitions in wiki
+* DoD
 
 
 
@@ -26,4 +26,11 @@
 
 
 # Ideas
+* Add Position2D to Enemie scene as origin of projectile
+* Rotate projectile in direction of velocity
+* Animate fireball sprite
+* Zycel problem
+  * dungeon walls vs dungeon height differences
+  * Where are the collision layers set? In tilemap or tileset?
+    * Try to add a tilemap with different collision layer to solve the problem
 
