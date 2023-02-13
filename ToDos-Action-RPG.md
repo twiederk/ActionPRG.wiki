@@ -22,6 +22,7 @@
 * when player leaves PlayerDetectionZone and player has no ranged_weapon => EnemieState.IDLE
 * when player leaves PlayerDetectionZone and player has ranged_weapon => EnemieState.SHOOT
 * when player leaves RangedWeaponDetecionZone => EnemieState.IDLE
+* replace RangedWeaponDetectionZone scene by PlayerDetectionZone scene
 
 
 
