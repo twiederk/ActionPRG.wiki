@@ -70,6 +70,8 @@
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Migrate to Godot 4
   * requires Gut for Godot 4
+  * [How To Use Visual Studio AND VS Code With Godot 4!](https://www.youtube.com/watch?v=OtfxxY4AeVQ)
+  * 
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
