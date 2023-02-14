@@ -1,4 +1,5 @@
 # User Feedback
+* Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
@@ -42,8 +43,6 @@
 * Add armor class to enemies
 * Add enhancement to weapons and armor
 * Add world map to game where the player can travel between cities, villages, islands other continents, ets (like Britiannia)
-* Add load and save game
-  * https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html
 * Inflicted Damage should influnce knockback of bats
 * Support critical hit => show red hit animation
 * Support different damage types. Fire does more damage against mummies. Bat killer sword could kill bats with one hit.
