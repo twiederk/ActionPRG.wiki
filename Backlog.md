@@ -1,4 +1,5 @@
 # User Feedback
+* Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
 * Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
@@ -58,7 +59,6 @@
 
 
 # Technical
-* Bug: swipe of rubin sword is lost after Main.change_level
 * Improve collision of cave corners
 * Display blink animation longer for missing key
 * Add Position2D to Enemie scene as origin of projectile
