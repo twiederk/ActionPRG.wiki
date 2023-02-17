@@ -1,9 +1,13 @@
 # Requirements
 ## Business
+* Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
+* Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
 
 
 
 ## Technical
+* Improve collision of cave corners
+* Display blink animation longer for missing key
 
 
 
