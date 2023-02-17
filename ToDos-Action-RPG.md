@@ -6,8 +6,8 @@
 
 
 ## Technical
-* Improve collision of cave corners
-* Display blink animation longer for missing key
+* [DONE] Improve collision of cave corners
+* [DONE] Display blink animation longer for missing key
 
 
 
