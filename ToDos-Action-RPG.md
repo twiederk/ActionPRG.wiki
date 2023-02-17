@@ -16,5 +16,5 @@
 
 
 # Ideas
-
+* Check if enemie shoots in CHASE state
 
