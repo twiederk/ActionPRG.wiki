@@ -13,33 +13,16 @@
 
 # To-Dos
 * Implement save game
-  * Store all required data from PlayerStats
-    * _keys = [0, 0, 0, 0, 0, 0]
-    * _health = _max_health
-    * _weapon : WeaponResource = DEFAULT_WEAPON
-    * _armor : ArmorResource = DEFAULT_ARMOR
-    * _strength: int = 0
-    * _experience_points: int = 0
-    * _level: int = 1
   * Store all required data from LevelStats
     * var _visited_nodes = {}
     * var _current_level = Village.NAME
-  * Store position of player
-    * position
 * Implement load game
   * Read data for PlayerStats
   * Read data for LevelStats
   * Read position of player
   * Load current scene
 
-	var save_game = File.new()
-	save_game.open("user://savegame.save", File.READ)
-	var save_game_content = []
-	while save_game.get_position() < save_game.get_len():
-		var line = save_game.get_line()
-		print(line)
-		save_game_content.append(line)
-	save_game.close()
+
 
 
 
