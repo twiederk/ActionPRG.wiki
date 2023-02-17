@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
-* Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
+* [DONE] Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
 
 
 
