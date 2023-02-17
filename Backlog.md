@@ -1,6 +1,4 @@
 # User Feedback
-* Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
-* Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * The colors of the IslandTileset are to bright (UF)
@@ -59,8 +57,6 @@
 
 
 # Technical
-* Improve collision of cave corners
-* Display blink animation longer for missing key
 * Add Position2D to Enemie scene as origin of projectile
 * Rotate projectile in direction of velocity
 * Animate fireball sprite
@@ -69,9 +65,6 @@
 * Bug: Fix attack through wall
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Migrate to Godot 4
-  * requires Gut for Godot 4
-  * [How To Use Visual Studio AND VS Code With Godot 4!](https://www.youtube.com/watch?v=OtfxxY4AeVQ)
-  * [VSCode GUT Extension](https://www.youtube.com/watch?v=pqcA8A52CMs)
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
