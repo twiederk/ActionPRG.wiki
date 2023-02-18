@@ -22,6 +22,9 @@
 
 
 # Game Design
+* Add rats to crpyt level
+* Add different characters: Fox, Wizard, Barbarian
+* Is the roll move of the fox necessary?
 * Show/Hide ceiling of buildings
 * Complete game by laying in bed
 * Dragons of different color should breath different fires (acid, cold)
