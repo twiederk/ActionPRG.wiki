@@ -18,6 +18,7 @@
   * Read position of player
   * Load current scene
   * Start the game
+* show feedback to player when game is saved
 
 
 
