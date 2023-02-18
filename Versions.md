@@ -1,5 +1,5 @@
 # Version 4.6.0 (18.02.2023)
-* Added load and save game
+* Added save and load game
 
 
 # Version 4.6.0 (13.02.2023)
