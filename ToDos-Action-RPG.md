@@ -18,6 +18,9 @@
   * Read position of player
   * Load current scene
   * Start the game
+* save_game() and load_game() should get file name as parameter
+* save_game() should get player position as vector
+* load_game() should return player position as vector
 
 
 
