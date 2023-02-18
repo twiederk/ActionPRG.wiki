@@ -12,19 +12,12 @@
 
 
 # To-Dos
-* Implement save game
-  * Store all required data from LevelStats
-    * var _visited_nodes = {}
-    * var _current_level = Village.NAME
 * Implement load game
   * Read data for PlayerStats
   * Read data for LevelStats
   * Read position of player
   * Load current scene
-
-
-
-
+  * Start the game
 
 
 
