@@ -8,6 +8,7 @@
 * Add overview map (UF)
 
 
+
 # Level Design
 * Fill empty area in village
 * underground river block passage, secret door must be found
@@ -22,6 +23,7 @@
 
 
 # Game Design
+* show feedback to player when game is saved
 * Add rats to crpyt level
 * Add different characters: Fox, Wizard, Barbarian
 * Is the roll move of the fox necessary?
@@ -60,6 +62,7 @@
 
 
 # Technical
+* Check if enemie shoots in CHASE state
 * Add Position2D to Enemie scene as origin of projectile
 * Rotate projectile in direction of velocity
 * Animate fireball sprite
