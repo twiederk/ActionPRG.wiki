@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add load and save game ([Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)) (UF)
+* [DONE] Add load and save game (UF)
 * [DONE] Bug: swipe of rubin sword is lost after Main.change_level => set texture in _ready()
 
 
@@ -12,20 +12,14 @@
 
 
 # To-Dos
-* Implement load game
-  * Read data for PlayerStats
-  * Read data for LevelStats
-  * Read position of player
-  * Load current scene
-  * Start the game
-* show feedback to player when game is saved
 
 
 
 # Know-How
-
+* [Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)
 
 
 # Ideas
 * Check if enemie shoots in CHASE state
+* show feedback to player when game is saved
 
