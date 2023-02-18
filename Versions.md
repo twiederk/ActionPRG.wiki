@@ -1,3 +1,7 @@
+# Version 4.6.0 (18.02.2023)
+* Added load and save game
+
+
 # Version 4.6.0 (13.02.2023)
 * Added pick up only better armor and weapon
 * Added WorldHeightLayer to fix problem of Zyxels treasure cave
