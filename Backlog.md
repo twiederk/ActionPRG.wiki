@@ -23,6 +23,8 @@
 
 
 # Game Design
+* Allow to save more than one game
+* Allow to choose the game to load
 * show feedback to player when game is saved
 * Add rats to crpyt level
 * Add different characters: Fox, Wizard, Barbarian
@@ -62,6 +64,7 @@
 
 
 # Technical
+* Delete saved games created by tests
 * Check if enemie shoots in CHASE state
 * Add Position2D to Enemie scene as origin of projectile
 * Rotate projectile in direction of velocity
