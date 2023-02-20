@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* Add Position2D to Enemie scene as origin of projectile (see [Velocity and Bullets](https://www.youtube.com/watch?v=p2CIEc-Lg58))
+* Add Position2D to Enemie scene as origin of projectile (see [Velocity and Bullets](https://www.youtube.com/watch?v=p2CIEc-Lg58) at 9 min)
 
 * Create concept about world map
   * Which kind of tiles are needed?
