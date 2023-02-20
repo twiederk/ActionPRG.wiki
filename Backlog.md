@@ -64,9 +64,6 @@
 
 
 # Technical
-* Delete saved games created by tests
-* Check if enemie shoots in CHASE state
-* Add Position2D to Enemie scene as origin of projectile
 * Rotate projectile in direction of velocity
 * Animate fireball sprite
 * Dragon breath only if no obstacle is between the enemie and the player
