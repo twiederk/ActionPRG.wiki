@@ -10,6 +10,7 @@
 
 
 # Level Design
+* South wall of secret passage in crypt is missing
 * Fill empty area in village
 * underground river block passage, secret door must be found
 * Add tileset with smaller walls (16x16 px)
