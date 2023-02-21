@@ -17,6 +17,7 @@
 # Level Design
 * Attacking the dragons (Dragon and Zyxel) must be more challenging
 * Fill empty area in village
+* Underground passage in the cave can lead to other side of the small river
 * underground river block passage, secret door must be found
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
