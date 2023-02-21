@@ -62,6 +62,11 @@
   * "Godot 3.2: Fog of War and Line of Sight System" by Minions Art: https://www.youtube.com/watch?v=YfrjKzdvGOQ
   * "Godot 3.2: Fog of War Tutorial" by HeartBeast: https://www.youtube.com/watch?v=q9tZbNtOj5M
 * Add lighting to tilemap
+* Create concept about world map
+  * Which kind of tiles are needed?
+  * What scale is needed?
+  * How should the player move (tile by tile or free)
+  * Check tileset tutorial of Heartbeast
 
 
 # Technical
