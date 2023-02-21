@@ -1,13 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Add Position2D to Enemie scene as origin of projectile
 
 
 
 ## Technical
-* [DONE] Delete saved games created by tests
-* [DONE] Improve collision of fence gate
-
 
 
 
