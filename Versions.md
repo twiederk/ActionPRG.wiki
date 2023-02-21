@@ -1,3 +1,7 @@
+# Version 4.8.0 (21.02.2023)
+* Replaced fireball with firesphere
+
+
 # Version 4.7.0 (18.02.2023)
 * Added save and load game
 
