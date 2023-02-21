@@ -6,7 +6,7 @@
 
 
 ## Technical
-* Delete saved games created by tests
+* [DONE] Delete saved games created by tests
 
 
 
