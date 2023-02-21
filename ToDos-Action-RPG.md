@@ -2,6 +2,7 @@
 ## Business
 * The dragon pups fireballs (UF)
   * Add Position2D to Enemie scene as origin of projectile
+  * Rotate projectile in direction of velocity
 
 
 
