@@ -7,6 +7,7 @@
 
 ## Technical
 * [DONE] Delete saved games created by tests
+* Improve collision of fence gate
 
 
 
