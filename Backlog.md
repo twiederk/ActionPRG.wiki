@@ -65,7 +65,6 @@
 
 
 # Technical
-* Rotate projectile in direction of velocity
 * Animate fireball sprite
 * Dragon breath only if no obstacle is between the enemie and the player
 * Check trees at cave entrance, if the player can get stuck
