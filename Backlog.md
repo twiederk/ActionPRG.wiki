@@ -1,8 +1,3 @@
-* Create a separated derived class for each enemie to replace collision shapes resources
-  * Remove all appearance properies of EnemieResource (center, texture, shadow, scale, body_shape, hitbox_shape, hurtbox_shape, soft_shape)
-* South wall of secret passage in crypt is missing
-
-
 # User Feedback
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
@@ -18,7 +13,7 @@
 * Attacking the dragons (Dragon and Zyxel) must be more challenging
 * Fill empty area in village
 * Underground passage in the cave can lead to other side of the small river
-* underground river block passage, secret door must be found
+* Underground river block passage, secret door must be found
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
 * Add more mine tunnels to cave
