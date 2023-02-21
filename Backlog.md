@@ -70,6 +70,7 @@
 
 
 # Technical
+* Create a separated derived class for each enemie to replace collision shapes resources
 * Animate fireball sprite
 * Dragon breath only if no obstacle is between the enemie and the player
 * Check trees at cave entrance, if the player can get stuck
