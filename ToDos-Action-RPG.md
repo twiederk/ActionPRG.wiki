@@ -8,13 +8,12 @@
 
 ## Technical
 * [DONE] Delete saved games created by tests
-* Improve collision of fence gate
+* [DONE] Improve collision of fence gate
 
 
 
 
 # To-Dos
-* Add Position2D to Enemie scene as origin of projectile (see [Velocity and Bullets](https://www.youtube.com/watch?v=p2CIEc-Lg58) at 9 min)
 
 
 
