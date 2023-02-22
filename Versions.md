@@ -1,3 +1,7 @@
+# Version 4.9.0 (22.02.2023)
+* Added inherited scenes for BatBlue, BatPurple, GiantBat, DragonBrown and DragonBlue.
+
+
 # Version 4.8.0 (21.02.2023)
 * Replaced fireball with firesphere
 
