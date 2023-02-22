@@ -8,15 +8,10 @@
 * Add overview map (UF)
 
 
-
 # Level Design
 * Attacking the dragons (Dragon and Zyxel) must be more challenging
-* Fill empty area in village
-* Underground passage in the cave can lead to other side of the small river
-* Underground river block passage, secret door must be found
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
-* Add more mine tunnels to cave
 * Create a castle the player must enter
 * Add a river with bridge
 * doors/chests could require more than one key
@@ -30,8 +25,6 @@
 * show feedback to player when game is saved
 * Add rats to crpyt level
 * Add different characters: Fox, Wizard, Barbarian
-* Is the roll move of the fox necessary?
-* Show/Hide ceiling of buildings
 * Complete game by laying in bed
 * Dragons of different color should breath different fires (acid, cold)
 * Dragons can breath fire in different shapes (cone, line, balls)
@@ -71,37 +64,23 @@
 
 
 # Technical
-* Animate fireball sprite
 * Dragon breath only if no obstacle is between the enemie and the player
-* Check trees at cave entrance, if the player can get stuck
-* Bug: Fix attack through wall
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Migrate to Godot 4
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
-* Improve texture of christmas tree, healing well
-* Improve pickup sound for red flower
-* Improve position of health bar and name label of enemie
+* Improve texture of christmas tree
 * Add treasure chest to ItemSheet.png
 * Create script to export project to create release artifact
 * Rename KeyEvents to UIEvents
-* Do we need a separate tilemap to show secret stairs?
-* Do we still need Camera and RemoteTransform2D solution?
-* Create a list of Godot tips videos and name the tips in contained in the video
 * continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
+
 
 
 # Learning
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
-  * Exercise draw tree
-  * Exercise create palette
 * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
-  * Ruler
-  * var2str, str2var
-  * is_instance_valid
-  * Vector.LEFT, Vector.RIGHT, Vector.UP, Vector.DOWN, Vector.ZERO
-  * Search: `godot csv reader/parser`
-  * [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
+* [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
 
