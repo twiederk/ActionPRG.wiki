@@ -11,9 +11,6 @@
 
 
 # To-Dos
-* place health_bar properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
-* place name_label properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
-* remove Enemie._init_health_bar_and_name_label()
 * remove center property from EnemieResource
 * place projectile position properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
 * manual walkthrough test
