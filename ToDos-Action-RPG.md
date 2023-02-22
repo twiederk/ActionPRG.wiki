@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* remove code for properties from Enemie.ready()
 * remove properties from EnemieResource
 * remove unused collision shapes
 * place health bar properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
