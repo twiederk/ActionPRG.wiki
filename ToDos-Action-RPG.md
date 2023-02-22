@@ -15,6 +15,7 @@
 * remove properties from EnemieResource
 * remove unused collision shapes
 * place health bar properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
+* remove Enemie._init_health_bar_and_name_label()
 * place projectile position properly for BatPurple, BatBlue, GiantBat, DragonBlue and DragonBrown
 
 
