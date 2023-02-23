@@ -23,4 +23,5 @@
 
 
 # Ideas
+* Add inherited scene for each item, because the proper sprite should be shown
 
