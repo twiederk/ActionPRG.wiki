@@ -12,7 +12,10 @@
 
 
 # To-Dos
-* DoR
+* Remove empty part of house charly
+* Add more bushes a path
+* Add hills
+
 
 
 # Know-How
