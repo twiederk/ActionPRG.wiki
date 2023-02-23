@@ -12,7 +12,9 @@
 
 
 # To-Dos
-
+* Add tower of wizard on island
+  * Add chest with spell
+* Add underground passage to cave that lead to other side of small river
 
 
 # Know-How
