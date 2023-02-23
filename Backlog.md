@@ -22,7 +22,7 @@
 # Game Design
 * Allow to save more than one game
 * Allow to choose the game to load
-* show feedback to player when game is saved
+* Show feedback to player when game is saved
 * Add rats to crpyt level
 * Add different characters: Fox, Wizard, Barbarian
 * Complete game by laying in bed
