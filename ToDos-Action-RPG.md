@@ -12,9 +12,6 @@
 
 
 # To-Dos
-* Add tower of wizard on island
-  * Add chest with spell
-  * Add door which requires key
 * Add key for door of wizard tower
 
 
@@ -25,4 +22,5 @@
 
 # Ideas
 * Add inherited scene for each item, because the proper sprite should be shown
+* Replace pickable with enable of item collision shape
 
