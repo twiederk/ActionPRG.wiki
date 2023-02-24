@@ -1,6 +1,7 @@
 # User Feedback
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
+* Bug: Items are not always picked up after opening a chest (UF)
 * The colors of the IslandTileset are to bright (UF)
 * Why is a fence accross the rails (UF)
 * Allow to enter lorry and drive around (UF)
@@ -8,7 +9,10 @@
 * Add overview map (UF)
 
 
+
 # Level Design
+* Add more mine tunnels to cave
+* Underground river block passage, secret door must be found
 * Attacking the dragons (Dragon and Zyxel) must be more challenging
 * Add tileset with smaller walls (16x16 px)
 * Trap: When player triggers the trap an arrow is shot
@@ -64,6 +68,8 @@
 
 
 # Technical
+* Add inherited scene for each item, because the proper sprite should be shown
+* Replace pickable with enable of item collision shape
 * Dragon breath only if no obstacle is between the enemie and the player
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
 * Migrate to Godot 4
