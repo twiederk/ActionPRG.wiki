@@ -1,9 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Fill empty area in village
-* Add more mine tunnels to cave
-* Underground passage in the cave can lead to other side of the small river
-* Underground river block passage, secret door must be found
+* [DONE] Underground passage in the cave can lead to other side of the small river
 
 
 
@@ -12,7 +10,6 @@
 
 
 # To-Dos
-* Add key for door of wizard tower
 
 
 
@@ -23,4 +20,6 @@
 # Ideas
 * Add inherited scene for each item, because the proper sprite should be shown
 * Replace pickable with enable of item collision shape
+* Add more mine tunnels to cave
+* Underground river block passage, secret door must be found
 
