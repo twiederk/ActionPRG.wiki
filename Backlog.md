@@ -1,4 +1,6 @@
 # User Feedback
+* Add table and magic wand to wizard tower
+* Add dragon with two heads
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * Bug: Items are not always picked up after opening a chest (UF)
@@ -11,6 +13,8 @@
 
 
 # Level Design
+* Add some kind of riddle to get the key of the chest in the wizard tower (maybe using the hole in the IslandTileset)
+* Boulders block fireballs of Zyxel
 * Add more mine tunnels to cave
 * Underground river block passage, secret door must be found
 * Attacking the dragons (Dragon and Zyxel) must be more challenging
