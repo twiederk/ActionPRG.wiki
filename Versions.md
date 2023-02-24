@@ -1,3 +1,8 @@
+# Version 4.10.0 (24.02.2023)
+*  Filled empty area in village
+* Added wizard tower
+
+
 # Version 4.9.0 (22.02.2023)
 * Added inherited scenes for BatBlue, BatPurple, GiantBat, DragonBrown and DragonBlue.
 
