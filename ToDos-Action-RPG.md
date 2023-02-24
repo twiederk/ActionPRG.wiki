@@ -15,7 +15,6 @@
 * Add tower of wizard on island
   * Add chest with spell
   * Add door which requires key
-* Add underground passage to cave that lead to other side of small river
 * Add key for door of wizard tower
 
 
