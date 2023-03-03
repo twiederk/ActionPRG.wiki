@@ -13,6 +13,7 @@
 
 
 # Level Design
+* Sword of Stunning: Enemie is stunned for a bit of time
 * Add some kind of riddle to get the key of the chest in the wizard tower (maybe using the hole in the IslandTileset)
 * Boulders block fireballs of Zyxel
 * Add more mine tunnels to cave
