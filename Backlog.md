@@ -77,7 +77,6 @@
 * Replace pickable with enable of item collision shape
 * Dragon breath only if no obstacle is between the enemie and the player
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
-* Migrate to Godot 4
 * Check drawing of chest and dragon
 * Replace EnemieDeathEffect with DoorCollapseEffect for SecretDoor
 * Create World.aesprite (Tree, Bush, Grass)
