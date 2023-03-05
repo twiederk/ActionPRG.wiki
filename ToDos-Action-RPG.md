@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* DoR
 * Backup to godot4
 * Write down manual test
 * Create branch
