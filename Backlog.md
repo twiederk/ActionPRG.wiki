@@ -1,6 +1,6 @@
 # User Feedback
-* Add table and magic wand to wizard tower
-* Add dragon with two heads
+* Add table and magic wand to wizard tower (UF)
+* Add dragon with two heads (UF)
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * Bug: Items are not always picked up after opening a chest (UF)
@@ -29,6 +29,7 @@
 
 
 # Game Design
+* Add Sen master which gives quests to the fox
 * Allow to save more than one game
 * Allow to choose the game to load
 * Show feedback to player when game is saved
