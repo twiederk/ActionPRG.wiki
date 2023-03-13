@@ -9,6 +9,24 @@
 
 
 # To-Dos
+
+
+
+
+
+
+* Rename World to scenery
+* Open first time in Godot4
+* Update project settings
+* Update Gut
+  * testAll
+  * testUnit
+  * testIntegration
+* Update tileset
+* Update collision layer
+* Update signals
+
+
 ## Manual test
 * Click Start in GameStartMenu
 * Pickup Silver Key
@@ -47,23 +65,6 @@
 * Leave cave
 * Attack to show animation of rubin sword again
 
-
-
-
-
-
-* Write down manual test
-* Create branch
-* Rename World to scenery
-* Open first time in Godot4
-* Update project settings
-* Update Gut
-  * testAll
-  * testUnit
-  * testIntegration
-* Update tileset
-* Update collision layer
-* Update signals
 
 
 # Know-How
