@@ -9,12 +9,7 @@
 
 
 # To-Dos
-* Open first time in Godot4
 * Update project settings
-* Update Gut
-  * testAll
-  * testUnit
-  * testIntegration
 * Update tileset
 * Update collision layer
 * Update signals
