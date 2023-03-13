@@ -9,13 +9,6 @@
 
 
 # To-Dos
-
-
-
-
-
-
-* Rename World to scenery
 * Open first time in Godot4
 * Update project settings
 * Update Gut
