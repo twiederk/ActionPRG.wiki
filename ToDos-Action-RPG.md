@@ -26,8 +26,12 @@
 * Update collision layer
 * Update signals
 
+## Tests
+* 108 automatic tests
+* Test GameStartUI, GameOverUI, GamePauseUI
+* Test save and load game
 
-## Manual test
+### Walktrough test
 * Click Start in GameStartMenu
 * Pickup Silver Key
 * Get hurt by bat
