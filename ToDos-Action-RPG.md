@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* Update project settings
 * Update tileset
 * Update collision layer
 * Update signals
