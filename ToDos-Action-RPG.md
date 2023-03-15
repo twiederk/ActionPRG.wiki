@@ -13,6 +13,7 @@
 * Update tileset
 * Update collision layer
 * Update signals
+* Character can slide while no animation is playing
 
 ## Tests
 * 108 automatic tests
