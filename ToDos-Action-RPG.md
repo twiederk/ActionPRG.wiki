@@ -9,8 +9,11 @@
 
 
 # To-Dos
-* Update tileset
-  * corners are wrong at dungeon tileset
+* Cave
+  * Fix abbys
+  * fix two tiles with larger size
+* Crypt
+* Village
 * Update collision layer
 * Update signals
 * Character can slide while no animation is playing
