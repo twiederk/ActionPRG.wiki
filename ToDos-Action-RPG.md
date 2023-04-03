@@ -16,8 +16,8 @@
 * Village
   * fix coast of river
   * fix earth terrain where it is 2 tiles wide
-  * add path
   * add wood floor
+    * replace background sprites with stone floor terrain
 * Update collision layer
 * Update signals
 * Character can slide while no animation is playing
