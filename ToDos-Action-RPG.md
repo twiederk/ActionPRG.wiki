@@ -12,7 +12,12 @@
 * Cave
   * fix two tiles with larger size
 * Crypt
+  * fix secret passage
 * Village
+  * fix coast of river
+  * fix earth terrain
+  * add path
+  * add wood floor
 * Update collision layer
 * Update signals
 * Character can slide while no animation is playing
