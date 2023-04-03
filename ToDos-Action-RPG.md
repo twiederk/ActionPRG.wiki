@@ -10,7 +10,6 @@
 
 # To-Dos
 * Cave
-  * Fix abbys
   * fix two tiles with larger size
 * Crypt
 * Village
@@ -68,5 +67,6 @@
 
 
 # Ideas
+* Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
 
 
