@@ -16,6 +16,7 @@
 * Village
   * fix coast of river
   * fix earth terrain
+  * fix collision of walls
   * add path
   * add wood floor
 * Update collision layer
