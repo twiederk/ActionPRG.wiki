@@ -15,8 +15,7 @@
   * fix secret passage
 * Village
   * fix coast of river
-  * fix earth terrain
-  * fix collision of walls
+  * fix earth terrain where it is 2 tiles wide
   * add path
   * add wood floor
 * Update collision layer
