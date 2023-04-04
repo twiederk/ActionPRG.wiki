@@ -28,6 +28,7 @@
 * Fix collision shapes
 * Update signals
 * Character can slide while no animation is playing
+* Fix display of hit points (hearts)
 
 
 ## Tests
