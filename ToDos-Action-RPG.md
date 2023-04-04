@@ -17,9 +17,11 @@
   * fix coast of river
   * fix earth terrain where it is 2 tiles wide
 * Update collision layer
+* Fix velocity in game
 * Fix collision shapes
 * Update signals
 * Character can slide while no animation is playing
+
 
 ## Tests
 * 108 automatic tests
