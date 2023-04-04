@@ -9,6 +9,14 @@
 
 
 # To-Dos
+* Replace all scripts which inherit from Item directly with Item and delete them afterwards
+  * Armor
+  * Gem
+  * Key
+  * Potion
+  * RangedWeapon
+  * Wapon
+* Update collision layer
 * Cave
   * fix two tiles with larger size
 * Crypt
@@ -16,7 +24,6 @@
 * Village
   * fix coast of river
   * fix earth terrain where it is 2 tiles wide
-* Update collision layer
 * Fix velocity in game
 * Fix collision shapes
 * Update signals
