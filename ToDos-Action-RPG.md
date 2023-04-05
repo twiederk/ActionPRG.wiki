@@ -9,21 +9,21 @@
 
 
 # To-Dos
+* Fix collision shapes of tree, bush and grass
+* Fix velocity in game
+* Fix collision shapes
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
-* Fix collision shapes of tree, bush and grass
 * Update collision layer
 * Cave
   * fix two tiles with larger size
+  * fix earth terrain where it is 2 tiles wide
 * Crypt
   * fix secret passage
 * Village
   * fix coast of river
-  * fix earth terrain where it is 2 tiles wide
-* Fix velocity in game
-* Fix collision shapes
 * Update signals
 * Character can slide while no animation is playing
 * Fix display of hit points (hearts)
