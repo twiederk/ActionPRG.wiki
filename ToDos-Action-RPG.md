@@ -9,13 +9,14 @@
 
 
 # To-Dos
-* Fix velocity in game
-* Fix hit and hurtbox
+* Fix knockback of enemie (see ToDo in enemie.gd)
+* Update collision layer
+  * Fix hit and hurtbox
+* Fix animation of enemie
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
-* Update collision layer
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
