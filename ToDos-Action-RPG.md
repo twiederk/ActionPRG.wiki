@@ -10,6 +10,7 @@
 
 # To-Dos
 * Fix velocity in game
+* Fix hit and hurtbox
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
