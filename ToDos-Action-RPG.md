@@ -12,8 +12,6 @@
 * Replace all scripts which inherit from Item directly with Item and delete them afterwards
   * Gem
   * Potion
-  * RangedWeapon
-  * Weapon
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
