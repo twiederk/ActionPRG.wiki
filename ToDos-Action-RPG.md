@@ -10,8 +10,6 @@
 
 # To-Dos
 * Fix collision shapes of enemies
-  * BatBlue
-  * BatRed
   * GiantBat
   * DragonBlue
   * DragonBrown
