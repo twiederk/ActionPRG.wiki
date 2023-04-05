@@ -9,7 +9,12 @@
 
 
 # To-Dos
-* Fix collision shapes of tree, bush and grass
+* Fix collision shapes of enemies
+  * BatBlue
+  * BatRed
+  * GiantBat
+  * DragonBlue
+  * DragonBrown
 * Fix velocity in game
 * Fix collision shapes
 * Replace different item scenes from TreasureChest script
