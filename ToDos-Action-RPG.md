@@ -12,10 +12,11 @@
 * Replace all scripts which inherit from Item directly with Item and delete them afterwards
   * Armor
   * Gem
-  * Key
   * Potion
   * RangedWeapon
-  * Wapon
+  * Weapon
+* Replace different item scenes from TreasureChest script
+  * Delete different item scenes (see const KeyScene = preload and create_node())
 * Update collision layer
 * Cave
   * fix two tiles with larger size
