@@ -9,10 +9,6 @@
 
 
 # To-Dos
-* Fix collision shapes of enemies
-  * GiantBat
-  * DragonBlue
-  * DragonBrown
 * Fix velocity in game
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
@@ -30,6 +26,9 @@
 * Character can slide while no animation is playing
 * Fix display of hit points (hearts)
 * Fix tests
+* Fix collision shapes of enemies
+  * DragonBlue
+  * DragonBrown
 * Replace all scripts which inherit from Item directly with Item and delete them afterwards
   * Crystals (9x)
 
