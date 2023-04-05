@@ -10,7 +10,6 @@
 
 # To-Dos
 * Replace all scripts which inherit from Item directly with Item and delete them afterwards
-  * Armor
   * Gem
   * Potion
   * RangedWeapon
