@@ -11,7 +11,6 @@
 # To-Dos
 * Fix knockback of enemie (see ToDo in enemie.gd)
 * Update collision layer
-  * Fix hit and hurtbox
 * Fix animation of enemie
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
