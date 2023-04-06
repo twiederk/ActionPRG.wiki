@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* Hit- and DeathEffect run endless
 * Fix animation of enemie
 * Crash when player collides with grass
 * Fix knockback of enemie (see ToDo in enemie.gd)
