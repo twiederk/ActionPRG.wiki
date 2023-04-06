@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* Fix layout of health bars
 * Enemie doesn't blick when hit (Shader?)
 * Fix knockback of enemie (see ToDo in enemie.gd)
 * Update collision layer
