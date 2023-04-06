@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* Can't enter crypt via stairs
 * Sprite of opened chest is not visible
 * Enemie doesn't blick when hit (Shader?)
 * Fix font of giant bats
