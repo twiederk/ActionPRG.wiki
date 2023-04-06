@@ -24,7 +24,6 @@
 * Village
   * fix coast of river
 * Update signals
-* Character can slide while no animation is playing
 * Fix display of hit points (hearts)
 * Fix tests
 * Fix collision shapes of enemies
