@@ -10,10 +10,9 @@
 
 # To-Dos
 * Enemie doesn't blick when hit (Shader?)
-* Fix knockback of enemie (see ToDo in enemie.gd)
 * Door can't be opened
 * PauseGameUI can't be opened by pressing ESC
-* Update collision layer
+* Fix debugger warnings appearing while playing
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
