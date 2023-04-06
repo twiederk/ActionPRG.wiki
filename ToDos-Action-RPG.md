@@ -9,9 +9,7 @@
 
 
 # To-Dos
-* Hit- and DeathEffect run endless
-* Fix animation of enemie
-* Crash when player collides with grass
+* Enemie doesn't blick when hit (Shader?)
 * Fix knockback of enemie (see ToDo in enemie.gd)
 * Update collision layer
 * Replace different item scenes from TreasureChest script
