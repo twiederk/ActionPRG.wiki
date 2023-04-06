@@ -12,6 +12,7 @@
 * Enemie doesn't blick when hit (Shader?)
 * Fix GameOverUI
 * Fix knockback of enemie (see ToDo in enemie.gd)
+* Door can't be opened
 * Update collision layer
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
