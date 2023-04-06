@@ -10,6 +10,7 @@
 
 # To-Dos
 * Enemie doesn't blick when hit (Shader?)
+* Fix GameOverUI
 * Fix knockback of enemie (see ToDo in enemie.gd)
 * Update collision layer
 * Replace different item scenes from TreasureChest script
