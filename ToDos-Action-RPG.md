@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* Treasure chest does not open
 * Enemie doesn't blick when hit (Shader?)
 * Fix font of giant bats
 * Connect signal of secret door in Crypt
