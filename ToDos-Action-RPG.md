@@ -9,9 +9,10 @@
 
 
 # To-Dos
+* Fix animation of enemie
+* Crash when player collides with grass
 * Fix knockback of enemie (see ToDo in enemie.gd)
 * Update collision layer
-* Fix animation of enemie
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
