@@ -11,6 +11,9 @@
 # To-Dos
 * Enemie doesn't blick when hit (Shader?)
 * Door can't be opened
+  * Fix set_cell call in Village._on_NormalDoor_door_opened
+* Connect signal of secret door in Crypt
+* Connect signal of fence door in Cave
 * PauseGameUI can't be opened by pressing ESC
 * Fix debugger warnings appearing while playing
 * Replace different item scenes from TreasureChest script
