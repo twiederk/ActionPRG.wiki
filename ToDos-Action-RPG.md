@@ -12,6 +12,8 @@
 * Enemie doesn't blick when hit (Shader?)
 * Connect signal of secret door in Crypt
 * Connect signal of fence door in Cave
+* Check collision north coast of river
+* Fireballs don't do damage
 * PauseGameUI can't be opened by pressing ESC
 * Fix debugger warnings appearing while playing
 * Replace different item scenes from TreasureChest script
@@ -21,8 +23,6 @@
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
-* Village
-  * fix coast of river
 * Update signals
 * Fix tests
 * Fix collision shapes of enemies
