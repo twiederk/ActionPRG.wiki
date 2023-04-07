@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* PauseGameUI can't be opened by pressing ESC
 * Test save game
 * Test load game
 * percentage is shown for Zyxel
