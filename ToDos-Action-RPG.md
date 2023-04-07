@@ -9,21 +9,22 @@
 
 
 # To-Dos
-* Wizard Tower set floor beyond door
+* PauseGameUI can't be opened by pressing ESC
+* Test save game
+* Test load game
 * percentage is shown for Zyxel
+* Fireballs don't do damage
+* Cave
+  * fix two tiles with larger size
+  * fix earth terrain where it is 2 tiles wide
+  * floor is missing
 * Enemie doesn't blick when hit (Shader?)
 * Check collision north coast of river
-* Fireballs don't do damage
-* PauseGameUI can't be opened by pressing ESC
 * Fix debugger warnings appearing while playing
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
-* Cave
-  * fix two tiles with larger size
-  * fix earth terrain where it is 2 tiles wide
-  * floor is missing
 * Update signals
 * Fix tests
 * Fix collision shapes of enemies
@@ -32,12 +33,6 @@
 * Replace all scripts which inherit from Item directly with Item and delete them afterwards
   * Crystals (9x)
 
-
-## Tests
-* 108 automatic tests
-* Test GamePauseUI
-* Test save and load game
-* Test save and load game
 
 ### Walktrough test
 * Click Start in GameStartMenu
