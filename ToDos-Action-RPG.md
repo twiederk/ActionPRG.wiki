@@ -12,8 +12,7 @@
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
-  * floor is missing
-  * collision of abbeys are missing
+  * bats are colliding with collision of abbys are missing
   * Fireballs of Zyxel are blocked
 * Fix tests  
 * Enemie doesn't blick when hit (Shader?)
