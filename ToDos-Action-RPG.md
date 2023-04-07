@@ -10,8 +10,6 @@
 
 # To-Dos
 * Enemie doesn't blick when hit (Shader?)
-* Connect signal of secret door in Crypt
-* Connect signal of fence door in Cave
 * Check collision north coast of river
 * Fireballs don't do damage
 * PauseGameUI can't be opened by pressing ESC
