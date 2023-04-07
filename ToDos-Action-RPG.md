@@ -9,8 +9,6 @@
 
 
 # To-Dos
-* Can't enter crypt via stairs
-* Sprite of opened chest is not visible
 * Enemie doesn't blick when hit (Shader?)
 * Fix font of giant bats
 * Connect signal of secret door in Crypt
@@ -24,12 +22,9 @@
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
-* Crypt
-  * fix secret passage
 * Village
   * fix coast of river
 * Update signals
-* Fix display of hit points (hearts)
 * Fix tests
 * Fix collision shapes of enemies
   * DragonBlue
