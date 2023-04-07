@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* Fireballs don't do damage
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
