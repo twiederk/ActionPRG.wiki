@@ -9,8 +9,6 @@
 
 
 # To-Dos
-* Test save game
-* Test load game
 * percentage is shown for Zyxel
 * Fireballs don't do damage
 * Cave
