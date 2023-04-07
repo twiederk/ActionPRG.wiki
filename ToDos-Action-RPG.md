@@ -10,7 +10,6 @@
 
 # To-Dos
 * Enemie doesn't blick when hit (Shader?)
-* Fix font of giant bats
 * Connect signal of secret door in Crypt
 * Connect signal of fence door in Cave
 * PauseGameUI can't be opened by pressing ESC
