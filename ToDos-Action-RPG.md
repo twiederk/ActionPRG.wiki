@@ -9,6 +9,8 @@
 
 
 # To-Dos
+* Wizard Tower set floor beyond door
+* percentage is shown for Zyxel
 * Enemie doesn't blick when hit (Shader?)
 * Check collision north coast of river
 * Fireballs don't do damage
@@ -21,6 +23,7 @@
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
+  * floor is missing
 * Update signals
 * Fix tests
 * Fix collision shapes of enemies
@@ -32,7 +35,8 @@
 
 ## Tests
 * 108 automatic tests
-* Test GameStartUI, GameOverUI, GamePauseUI
+* Test GamePauseUI
+* Test save and load game
 * Test save and load game
 
 ### Walktrough test
