@@ -9,26 +9,27 @@
 
 
 # To-Dos
-* percentage is shown for Zyxel
 * Fireballs don't do damage
 * Cave
   * fix two tiles with larger size
   * fix earth terrain where it is 2 tiles wide
   * floor is missing
+  * collision of abbeys are missing
+  * Fireballs of Zyxel are blocked
+* Fix tests  
 * Enemie doesn't blick when hit (Shader?)
 * Check collision north coast of river
 * Fix debugger warnings appearing while playing
+* Replace all scripts which inherit from Item directly with Item and delete them afterwards
+  * Crystals (9x)
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
 * Update signals
-* Fix tests
 * Fix collision shapes of enemies
   * DragonBlue
   * DragonBrown
-* Replace all scripts which inherit from Item directly with Item and delete them afterwards
-  * Crystals (9x)
 
 
 ### Walktrough test
