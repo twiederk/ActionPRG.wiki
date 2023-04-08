@@ -10,7 +10,6 @@
 
 # To-Dos
 * Cave
-  * add collision of boxes and wagons in CaveTileSet4
   * Fireballs of Zyxel are blocked
 * Fix tests  
 * Enemie doesn't blick when hit (Shader?)
