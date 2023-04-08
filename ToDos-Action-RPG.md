@@ -23,9 +23,6 @@
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
 * Update signals
-* Fix collision shapes of enemies
-  * DragonBlue
-  * DragonBrown
 
 
 ### Walktrough test
