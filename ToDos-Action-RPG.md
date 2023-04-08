@@ -11,7 +11,6 @@
 # To-Dos
 * Cave
   * add collision of boxes and wagons in CaveTileSet4
-  * bats are colliding with collision of abbys are missing
   * Fireballs of Zyxel are blocked
 * Fix tests  
 * Enemie doesn't blick when hit (Shader?)
