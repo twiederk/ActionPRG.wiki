@@ -10,8 +10,7 @@
 
 # To-Dos
 * Cave
-  * fix two tiles with larger size
-  * fix earth terrain where it is 2 tiles wide
+  * add collision of boxes and wagons in CaveTileSet4
   * bats are colliding with collision of abbys are missing
   * Fireballs of Zyxel are blocked
 * Fix tests  
