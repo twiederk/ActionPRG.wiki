@@ -18,8 +18,6 @@
 * Enemie doesn't blick when hit (Shader?)
 * Check collision north coast of river
 * Fix debugger warnings appearing while playing
-* Replace all scripts which inherit from Item directly with Item and delete them afterwards
-  * Crystals (9x)
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
