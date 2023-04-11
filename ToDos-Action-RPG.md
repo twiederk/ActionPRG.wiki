@@ -9,13 +9,35 @@
 
 
 # To-Dos
+* Fix tests
+  * Integration\test_EnemieScene.gd
+  * Integration\test_ProjectileScene.gd
+  * Unit\test_ArmorResource.gd
+  * Unit\test_Die.gd
+  * Unit\test_Enemie.gd
+  * Unit\test_Enemie_StateTransition.gd
+  * Unit\test_ExperienceUI.gd
+  * Unit\test_HeartRow.gd
+  * Unit\test_Hitbox.gd
+  * Unit\test_InventoryUI.gd
+  * Unit\test_Item.gd
+  * Unit\test_KeyResource.gd
+  * Unit\test_LevelStats.gd
+  * Unit\test_Main.gd
+  * Unit\test_NormalDoor.gd
+  * Unit\test_Player.gd
+  * Unit\test_PlayerHitbox.gd
+  * Unit\test_PlayerStats.gd
+  * Unit\test_PotionResource.gd
+  * Unit\test_Projectile.gd
+  * Unit\test_SecretDoor.gd
+  * Unit\test_TreasureChest.gd
+  * Unit\test_WeaponResource.gd
 * Cave
   * Fireballs of Zyxel are blocked
-* Fix tests  
 * Fix debugger warnings appearing while playing
   * LevelStats: The function 'load' has the same name as a built-in function.
   * PlayerStats: The function 'load' has the same name as a built-in function.
-this resource (or scene which contains it) in order for it to continue working in future versions.
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
