@@ -10,7 +10,6 @@
 
 # To-Dos
 * Fix tests
-  * Integration\test_EnemieScene.gd
   * Integration\test_ProjectileScene.gd
   * Unit\test_ArmorResource.gd
   * Unit\test_Die.gd
