@@ -13,7 +13,6 @@
   * Fireballs of Zyxel are blocked
 * Fix tests  
 * Enemie doesn't blick when hit (Shader?)
-* Check collision north coast of river
 * Fix debugger warnings appearing while playing
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
