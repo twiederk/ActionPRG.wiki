@@ -15,7 +15,7 @@
 * Fix debugger warnings appearing while playing
   * LevelStats: The function 'load' has the same name as a built-in function.
   * PlayerStats: The function 'load' has the same name as a built-in function.
-  * _set: This material (containing shader with path: 'res://Shaders/WhiteColor.gdshader') uses an old deprecated parameter names. Consider re-saving this resource (or scene which contains it) in order for it to continue working in future versions.
+this resource (or scene which contains it) in order for it to continue working in future versions.
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
