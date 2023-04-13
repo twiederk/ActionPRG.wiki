@@ -11,7 +11,6 @@
 # To-Dos
 * Fix tests
   * Unit\test_Enemie_StateTransition.gd
-  * Unit\test_NormalDoor.gd
 * Cave
   * Fireballs of Zyxel are blocked
 * Fix debugger warnings appearing while playing
