@@ -13,7 +13,6 @@
   * Unit\test_Enemie_StateTransition.gd
   * Unit\test_Main.gd
   * Unit\test_NormalDoor.gd
-  * Unit\test_TreasureChest.gd
 * Cave
   * Fireballs of Zyxel are blocked
 * Fix debugger warnings appearing while playing
