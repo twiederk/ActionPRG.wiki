@@ -12,13 +12,13 @@
 * Cave
   * Fireballs of Zyxel are blocked
 * Fix debugger warnings appearing while playing
-  * LevelStats: The function 'load' has the same name as a built-in function.
-  * PlayerStats: The function 'load' has the same name as a built-in function.
+  * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
 * Update signals
+
 
 
 ### Walktrough test
