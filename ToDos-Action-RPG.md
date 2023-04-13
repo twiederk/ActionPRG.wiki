@@ -10,28 +10,10 @@
 
 # To-Dos
 * Fix tests
-  * Integration\test_ProjectileScene.gd
-  * Unit\test_ArmorResource.gd
-  * Unit\test_Die.gd
-  * Unit\test_Enemie.gd
   * Unit\test_Enemie_StateTransition.gd
-  * Unit\test_ExperienceUI.gd
-  * Unit\test_HeartRow.gd
-  * Unit\test_Hitbox.gd
-  * Unit\test_InventoryUI.gd
-  * Unit\test_Item.gd
-  * Unit\test_KeyResource.gd
-  * Unit\test_LevelStats.gd
   * Unit\test_Main.gd
   * Unit\test_NormalDoor.gd
-  * Unit\test_Player.gd
-  * Unit\test_PlayerHitbox.gd
-  * Unit\test_PlayerStats.gd
-  * Unit\test_PotionResource.gd
-  * Unit\test_Projectile.gd
-  * Unit\test_SecretDoor.gd
   * Unit\test_TreasureChest.gd
-  * Unit\test_WeaponResource.gd
 * Cave
   * Fireballs of Zyxel are blocked
 * Fix debugger warnings appearing while playing
