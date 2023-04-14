@@ -9,6 +9,8 @@
 
 
 # To-Dos
+* Fix game crashes when player got hurt by blue dragon
+* Check if brown dragon can hurt player
 * Fix layout errors of CliffFilledTileSet
 * Fix duration of blicking when enemie is hit
 * Fix large crystal, only upper part is visible
