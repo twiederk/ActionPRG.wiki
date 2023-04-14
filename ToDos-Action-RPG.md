@@ -9,9 +9,6 @@
 
 
 # To-Dos
-* Fix duration of blicking when enemie is hit
-* Fix debugger warnings appearing while playing
-  * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
@@ -66,5 +63,7 @@
 
 # Ideas
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
+* Fix debugger warnings appearing while playing
+  * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 
 
