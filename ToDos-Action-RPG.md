@@ -9,6 +9,7 @@
 
 
 # To-Dos
+* Fix layout errors of CliffFilledTileSet
 * Fix debugger warnings appearing while playing
   * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 * Replace different item scenes from TreasureChest script
