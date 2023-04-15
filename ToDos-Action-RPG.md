@@ -9,12 +9,12 @@
 
 
 # To-Dos
-* Update signals
-  * check for emit_signal function calls
+* Test whole game
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
 * Move enum in Key script to KeyResource script and delete Key script
+* Test whole game
 
 
 
