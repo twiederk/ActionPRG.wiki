@@ -9,8 +9,8 @@
 
 
 # To-Dos
-* Test whole game
-* Barrels in lower left room aren't properly arranged
+* Crypt: Barrels in lower left room aren't properly arranged
+* Village: Cave in upper left corner isn't correct
 * Has sword the proper pickup sound?
 * Below the walls of the church the grass is visible, put grey floor there instead
   * check all houses
