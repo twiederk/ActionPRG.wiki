@@ -10,6 +10,8 @@
 
 # To-Dos
 * Test whole game
+* Barrels in lower left room aren't properly arranged
+* Has sword the proper pickup sound?
 * Replace different item scenes from TreasureChest script
   * Delete different item scenes (see const KeyScene = preload and create_node())
 * Delete difference item scripts, but retain Key script
