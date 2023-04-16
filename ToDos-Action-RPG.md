@@ -10,7 +10,7 @@
 
 # To-Dos
 * Test whole game
-
+* DoD
 
 
 ### Walktrough test
