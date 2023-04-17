@@ -9,47 +9,7 @@
 
 
 # To-Dos
-* Test whole game
 * DoD
-
-
-### Walktrough test
-* Click Start in GameStartMenu
-* Pickup Silver Key
-* Get hurt by bat
-* Kill bat
-* Pickup Gold Key
-* Kill two bats before door
-* Open door with Gold Key
-* Kill two bats before healing potion => level up
-* Pickup healing potion
-* Kill all bats in house of Hildegard => level up
-* Open chest and pick up sword, armor and Gold key
-* Go to church
-* Enter crypt
-* Open secret door
-* Pick up sword and armor in secret chamber
-* Kill all bats in church
-* Open chest and pick up gems
-* Kill bats in front of cave entry
-* Kill bats in cave
-* Kill brown dragon 
-* Pick up crystals
-* Pick up bronze key
-* Open fence gate
-* Pick up gold key
-* Kill bats before cave exit
-* Leave cave to island
-* Open door of wizard tower
-* Kill all bats
-* Try to open chest => display animation of missing key
-* Go back to cave
-* Kill blue dragon
-* Pick up rubin sword and armor
-* Pick up crystals
-* Attack to show animation of rubin sword
-* Leave cave
-* Attack to show animation of rubin sword again
 
 
 
@@ -63,5 +23,6 @@
   * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 * Deploy on Nintendo Switch
 * Update GUT
-
+* Improve collision shape of fence gate, boulders, barrels (pyramid)
+* Place silver key for chest in wizard tower at a place a wizard would place it
 
