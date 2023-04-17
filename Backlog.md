@@ -30,6 +30,8 @@
 
 
 # Game Design
+* Improve collision shape of fence gate, boulders, barrels (pyramid)
+* Place silver key for chest in wizard tower at a place a wizard would place it
 * Add Sen master which gives quests to the fox
 * Allow to save more than one game
 * Allow to choose the game to load
@@ -75,7 +77,11 @@
 
 
 # Technical
-* Add inherited scene for each item, because the proper sprite should be shown
+* Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
+* Fix debugger warnings appearing while playing
+  * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
+* Deploy on Nintendo Switch
+* Update GUT
 * Replace pickable with enable of item collision shape
 * Dragon breath only if no obstacle is between the enemie and the player
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
