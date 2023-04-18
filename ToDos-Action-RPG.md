@@ -4,6 +4,8 @@
 
 
 ## Technical
+* [DONE] Update GUT
+
 
 
 
