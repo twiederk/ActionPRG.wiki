@@ -3,7 +3,6 @@
 * Add table and magic wand to wizard tower (UF)
 * Add dragon with two heads (UF)
 * Gems can't be used for anything. What are the for? (UF)
-* Bug: Fix display artifacts in cave (vertical black lines) (UF)
 * Bug: Items are not always picked up after opening a chest (UF)
 * The colors of the IslandTileset are to bright (UF)
 * Why is a fence accross the rails (UF)
