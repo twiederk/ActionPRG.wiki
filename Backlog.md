@@ -81,7 +81,6 @@
 * Fix debugger warnings appearing while playing
   * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
 * Deploy on Nintendo Switch
-* Update GUT
 * Replace pickable with enable of item collision shape
 * Dragon breath only if no obstacle is between the enemie and the player
 * Create separate scene for key_label and key_texture and use it in KeyUI scene
