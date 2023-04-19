@@ -29,8 +29,9 @@
 
 
 # Game Design
+* Crypt should have same floor plan like church above
 * Improve collision shape of fence gate, boulders, barrels (pyramid)
-* Place silver key for chest in wizard tower at a place a wizard would place it
+* Silver key for chest in wizard tower must be near the wizard tower
 * Add Sen master which gives quests to the fox
 * Allow to save more than one game
 * Allow to choose the game to load
