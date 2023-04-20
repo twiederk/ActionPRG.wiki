@@ -1,9 +1,13 @@
+# Version 5.1.0 (20.04.2023)
+* Updated to GUT 9.0.1
+
+
 # Version 5.0.0 (17.04.2023)
 * Migration Godot 4
 
 
 # Version 4.10.0 (24.02.2023)
-*  Filled empty area in village
+* Filled empty area in village
 * Added wizard tower
 
 
