@@ -29,6 +29,8 @@
 
 
 # Game Design
+* In the village the north walls of each building should be double to avoid the player attacking through the wall
+* Bug: In dungeon the player can walk in the abbys, when you cross the bridge to Zyxel and turn to the right
 * Crypt should have same floor plan like church above
 * Improve collision shape of fence gate, boulders, barrels (pyramid)
 * Silver key for chest in wizard tower must be near the wizard tower
