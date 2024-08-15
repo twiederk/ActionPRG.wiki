@@ -80,6 +80,7 @@
 
 
 # Technical
+* Add translation support for German and English
 * Add controller support to play in living room
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
 * Fix debugger warnings appearing while playing
