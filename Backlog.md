@@ -1,5 +1,6 @@
 # User Feedback
-* Add boxes which can be destroyed and contain items
+* Add 2nd player (UF)
+* Add boxes which can be destroyed and contain items (UF)
 * Add organ to church (UF)
 * Add table and magic wand to wizard tower (UF)
 * Add dragon with two heads (UF)
