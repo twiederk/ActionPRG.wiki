@@ -10,7 +10,7 @@
 
 # To-Dos
 * !!! Attack of player an monsters is always active => check collision layers !!!
-* Support menu selection with controller in default settings
+* Support pause menu with controller
 
 
 
