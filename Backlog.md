@@ -82,7 +82,6 @@
 
 # Technical
 * Add translation support for German and English
-* Add controller support to play in living room
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
 * Fix debugger warnings appearing while playing
   * _compatibility_conversion: Could not convert 3.x autotiles to 4.x. This operation cannot be done automatically, autotiles must be re-created using the terrain system.
