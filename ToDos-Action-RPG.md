@@ -12,7 +12,7 @@
 * !!! Attack of player an monsters is always active => check collision layers !!!
 * Separate UI actions form game actions
   * [DONE] ui_accept => attack: Space
-  * ui_cancel => pause: Escape
+  * [DONE] ui_cancel => pause: Escape
   * ui_left => move_left: Left
   * ui_right => move_right: Right
   * ui_up => move_up: Up
@@ -20,7 +20,6 @@
 * Existing actions
   * attack: Space
   * roll: R
-  * heal: 7
   * pause: Escape
 
 
