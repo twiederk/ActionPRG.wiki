@@ -1,3 +1,8 @@
+# Version 5.2.0 (18.08.2024)
+* Added controller support
+* Upgraded to Godot 4.3
+
+
 # Version 5.1.0 (20.04.2023)
 * Updated to GUT 9.0.1
 
