@@ -27,4 +27,5 @@
   * move_right: Right
   * move_up: Up
 * Support analog sticks of controller
+* Fix: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
 
