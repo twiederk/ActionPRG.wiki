@@ -31,8 +31,14 @@
 
 
 # Game Design
-* In the village the north walls of each building should be double to avoid the player attacking through the wall
-* Bug: In dungeon the player can walk in the abbys, when you cross the bridge to Zyxel and turn to the right
+* Add help screen to explain controls
+  * attack: Space
+  * roll: R
+  * pause: Escape
+  * move_down: Down
+  * move_left: Left
+  * move_right: Right
+  * move_up: Up
 * Crypt should have same floor plan like church above
 * Improve collision shape of fence gate, boulders, barrels (pyramid)
 * Silver key for chest in wizard tower must be near the wizard tower
@@ -81,6 +87,7 @@
 
 
 # Technical
+* Support analog sticks of controller
 * Add translation support for German and English
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
 * Fix debugger warnings appearing while playing
@@ -96,7 +103,6 @@
 * Add treasure chest to ItemSheet.png
 * Create script to export project to create release artifact
 * Rename KeyEvents to UIEvents
-* continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
 
 
@@ -104,5 +110,5 @@
 * [Learn to Create Pixel Art for your Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/85113)
 * [Create Stunning Pixel Art Tilesets for Games](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/363109)
 * [Things about Godot you should know](https://www.youtube.com/watch?v=UqnwfxaMxBU&list=PLIPN1rqO-3eHRuQI_zNbHMGB7Tj8UvM7p)
-* [How to Read CSV Files in Godot Engine - Godot Read CSV Files](https://www.youtube.com/watch?v=iBP6qiRhQT0)
+* Continue with [1-bit-Godot course](https://heartbeast-gamedev-school.teachable.com/courses/enrolled/640592)
 
