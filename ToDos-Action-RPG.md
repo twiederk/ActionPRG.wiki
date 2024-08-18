@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add controller support to play in living room
+* [DONE] Add controller support to play in living room
 
 
 
@@ -9,7 +9,6 @@
 
 
 # To-Dos
-* !!! Attack of player an monsters is always active => check collision layers !!!
 
 
 
