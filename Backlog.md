@@ -1,4 +1,7 @@
 # User Feedback
+* It is annoying that you need to go back through the cave again, when you want to go back from the tower to the village (UF)
+  * A boat to cross the river would be great.
+* What is the effect of the blue potion? (UF)
 * Add 2nd player (UF)
 * Add boxes which can be destroyed and contain items (UF)
 * Add organ to church (UF)
@@ -15,6 +18,8 @@
 
 
 # Level Design
+* Bug: Collision of barrels in crypt is wrong
+* Bug: Floor texture in upper left room in crypt is wrong
 * Sword of Stunning: Enemie is stunned for a bit of time
 * Add some kind of riddle to get the key of the chest in the wizard tower (maybe using the hole in the IslandTileset)
 * Boulders block fireballs of Zyxel
@@ -87,6 +92,8 @@
 
 
 # Technical
+* Check size of Hitbox of player. It looked to large on attack to the south
+* Open game in fullscreen exclusive mode in prod release
 * Support analog sticks of controller
 * Add translation support for German and English
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
