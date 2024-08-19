@@ -21,3 +21,4 @@
 
 
 # Ideas
+* Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
