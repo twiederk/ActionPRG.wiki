@@ -1,3 +1,9 @@
+# Version 5.3.0 (19.08.2024)
+* Bug fix: The player could attack through the wall
+* Bug fix: In cave the player could walk in the abbys
+* Replaced TileMap nodes with TileMapLayer nodes
+
+
 # Version 5.2.0 (18.08.2024)
 * Added controller support
 * Upgraded to Godot 4.3
