@@ -10,7 +10,6 @@
 * Gems can't be used for anything. What are the for? (UF)
 * Bug: Items are not always picked up after opening a chest (UF)
 * The colors of the IslandTileset are to bright (UF)
-* Why is a fence accross the rails (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
 * Add overview map (UF)
@@ -22,6 +21,7 @@
 * Bug: Floor texture in upper left room in crypt is wrong
 * Sword of Stunning: Enemie is stunned for a bit of time
 * Add some kind of riddle to get the key of the chest in the wizard tower (maybe using the hole in the IslandTileset)
+* Silver key for chest in wizard tower must be near the wizard tower
 * Boulders block fireballs of Zyxel
 * Add more mine tunnels to cave
 * Underground river block passage, secret door must be found
@@ -37,16 +37,15 @@
 
 # Game Design
 * Add help screen to explain controls
-  * attack: Space
-  * roll: R
-  * pause: Escape
-  * move_down: Down
-  * move_left: Left
-  * move_right: Right
-  * move_up: Up
+  * attack: Space, controller-a
+  * roll: R, controller-b
+  * pause: Escape, controller-x
+  * move_down: Down, D-Pad down
+  * move_left: Left, D-Pad left
+  * move_right: Right, D-Pad right
+  * move_up: Up, , D-Pad up
 * Crypt should have same floor plan like church above
 * Improve collision shape of fence gate, boulders, barrels (pyramid)
-* Silver key for chest in wizard tower must be near the wizard tower
 * Add Sen master which gives quests to the fox
 * Allow to save more than one game
 * Allow to choose the game to load
@@ -92,6 +91,8 @@
 
 
 # Technical
+* Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
+* Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
 * Open game in fullscreen exclusive mode in prod release
 * Support analog sticks of controller
 * Add translation support for German and English
