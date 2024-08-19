@@ -8,7 +8,6 @@
 ## Technical
 * [DONE] Replace TileMap node with TileMapLayer node (Village, Crypt, Cave)
 * [DONE] Check size of Hitbox of player. It looked to large on attack to the south
-* Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
 
 
 
@@ -22,3 +21,4 @@
 
 # Ideas
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
+* Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
