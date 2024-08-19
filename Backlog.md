@@ -92,7 +92,6 @@
 
 
 # Technical
-* Check size of Hitbox of player. It looked to large on attack to the south
 * Open game in fullscreen exclusive mode in prod release
 * Support analog sticks of controller
 * Add translation support for German and English
