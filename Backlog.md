@@ -1,11 +1,15 @@
 # User Feedback
-* The controller is using the wrong buttons. Instead it should be x for attack and b to roll.
+* Add overview map (2x UF)
+* Add boxes which can be destroyed and contain items (2x UF)
 * Gems can't be used for anything. What are the for? (2x UF)
+* Secret passage more obvious (blood stain) (UF)
+* Improve collision at fence (UF)
+* Big gems can be broken (smashed) in small gems (UF)
+* The controller is using the wrong buttons. Instead it should be x for attack and b to roll. (UF)
 * It is annoying that you need to go back through the cave again, when you want to go back from the tower to the village (UF)
   * A boat to cross the river would be great.
 * What is the effect of the blue potion? (UF)
 * Add 2nd player (UF)
-* Add boxes which can be destroyed and contain items (UF)
 * Add organ to church (UF)
 * Add table and magic wand to wizard tower (UF)
 * Add dragon with two heads (UF)
@@ -13,7 +17,6 @@
 * The colors of the IslandTileset are to bright (UF)
 * Allow to enter lorry and drive around (UF)
 * Add more items to collect (UF)
-* Add overview map (UF)
 
 
 
