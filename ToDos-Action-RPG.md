@@ -4,7 +4,7 @@
 * Secret passage more obvious (blood stain) (UF)
 * [DONE] Improve collision at fence (UF)
 * Bug: Collision of barrels in crypt is wrong
-* Bug: Floor texture in upper left room in crypt is wrong
+* [DONE] Bug: Floor texture in upper left room in crypt is wrong
 * Publish it to the web
 
 
