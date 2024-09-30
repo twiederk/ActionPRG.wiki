@@ -1,5 +1,11 @@
 # Requirements
 ## Business
+* The controller is using the wrong buttons. Instead it should be x for attack and b to roll. (UF)
+* Secret passage more obvious (blood stain) (UF)
+* Improve collision at fence (UF)
+* Bug: Collision of barrels in crypt is wrong
+* Bug: Floor texture in upper left room in crypt is wrong
+* Add overview map (2x UF)
 
 
 
