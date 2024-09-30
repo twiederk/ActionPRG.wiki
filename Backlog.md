@@ -1,11 +1,7 @@
 # User Feedback
-* Add overview map (2x UF)
 * Add boxes which can be destroyed and contain items (2x UF)
 * Gems can't be used for anything. What are the for? (2x UF)
-* Secret passage more obvious (blood stain) (UF)
-* Improve collision at fence (UF)
 * Big gems can be broken (smashed) in small gems (UF)
-* The controller is using the wrong buttons. Instead it should be x for attack and b to roll. (UF)
 * It is annoying that you need to go back through the cave again, when you want to go back from the tower to the village (UF)
   * A boat to cross the river would be great.
 * What is the effect of the blue potion? (UF)
@@ -21,8 +17,6 @@
 
 
 # Level Design
-* Bug: Collision of barrels in crypt is wrong
-* Bug: Floor texture in upper left room in crypt is wrong
 * Sword of Stunning: Enemie is stunned for a bit of time
 * Add some kind of riddle to get the key of the chest in the wizard tower (maybe using the hole in the IslandTileset)
 * Silver key for chest in wizard tower must be near the wizard tower
