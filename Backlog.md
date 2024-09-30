@@ -1,4 +1,5 @@
 # User Feedback
+* Add overview map (2x UF)
 * Add boxes which can be destroyed and contain items (2x UF)
 * Gems can't be used for anything. What are the for? (2x UF)
 * Big gems can be broken (smashed) in small gems (UF)
@@ -89,6 +90,7 @@
 
 
 # Technical
+* Deploy game to github pages
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
 * Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
 * Open game in fullscreen exclusive mode in prod release
