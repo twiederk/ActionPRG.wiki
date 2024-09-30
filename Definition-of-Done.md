@@ -4,4 +4,3 @@
 * exported project to create release artifact
 * [Create release](https://github.com/twiederk/ActionPRG/releases) on GitHub and upload release artifact
 * moved ideas to [backlog](https://github.com/twiederk/ActionPRG/wiki/Backlog)
-* sent Know-How links to OnlineKnowHowList project
