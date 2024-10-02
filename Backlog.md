@@ -92,7 +92,6 @@
 * Deploy game to github pages
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
 * Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
-* Open game in fullscreen exclusive mode in prod release
 * Support analog sticks of controller
 * Add translation support for German and English
 * Replace separate Godot 3 TileMaps with one Godot 4 TileMaps using layers
