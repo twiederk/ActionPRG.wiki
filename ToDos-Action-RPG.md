@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Open game in fullscreen exclusive mode in prod release
+* [DONE] Open game in fullscreen exclusive mode in prod release
 
 
 
