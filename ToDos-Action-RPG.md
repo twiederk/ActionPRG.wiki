@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* Deploy game to github pages
 
 
 
