@@ -34,6 +34,7 @@
 
 
 # Game Design
+* Bug: Overview map isn't displayed in proper position in fullscreen exclusive mode
 * Add help screen to explain controls
   * attack: Space, controller-a
   * roll: R, controller-b
@@ -89,7 +90,6 @@
 
 
 # Technical
-* Deploy game to github pages
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
 * Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
 * Support analog sticks of controller
