@@ -1,4 +1,5 @@
 # User Feedback
+* The blood splash in front of the secret passage should be replaced by an water splash or light stripes showing the secrect door (UF)
 * Add boxes which can be destroyed and contain items (2x UF)
 * Gems can't be used for anything. What are the for? (2x UF)
 * Big gems can be broken (smashed) in small gems (UF)
