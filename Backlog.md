@@ -91,6 +91,7 @@
 
 
 # Technical
+* Bug: GamePauseUI and Overview can be active at the same time
 * Deploy game to github pages
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
 * Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
