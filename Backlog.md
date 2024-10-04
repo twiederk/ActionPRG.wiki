@@ -35,15 +35,6 @@
 
 
 # Game Design
-* Bug: Overview map isn't displayed in proper position in fullscreen exclusive mode
-* Add help screen to explain controls
-  * attack: Space, controller-a
-  * roll: R, controller-b
-  * pause: Escape, controller-x
-  * move_down: Down, D-Pad down
-  * move_left: Left, D-Pad left
-  * move_right: Right, D-Pad right
-  * move_up: Up, , D-Pad up
 * Crypt should have same floor plan like church above
 * Improve collision shape of fence gate, boulders, barrels (pyramid)
 * Add Sen master which gives quests to the fox
@@ -91,7 +82,6 @@
 
 
 # Technical
-* Bug: GamePauseUI and Overview can be active at the same time
 * Deploy game to github pages
 * Player sprite needs to start with frame: 18, this is gone with upgrade to Godot 4.3
 * Bug: `E 0:00:03:0801   _find: Found the key outside the animation range. Consider using the clean-up option in AnimationTrackEditor to fix it.`
